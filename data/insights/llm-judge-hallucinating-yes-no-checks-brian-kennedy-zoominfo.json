@@ -1,0 +1,70 @@
+{
+  "slug": "llm-judge-hallucinating-yes-no-checks-brian-kennedy-zoominfo",
+  "sections": [
+    {
+      "title": "Why the judge failed",
+      "items": [
+        {
+          "e": "🤥",
+          "q": "What did ZoomInfo's agent report that never happened?",
+          "a": "It claimed it had **scheduled an email**, though the Salesforce call **failed** and it had **no email tool** at all."
+        },
+        {
+          "e": "🪙",
+          "q": "How accurate was ZoomInfo's LLM judge on 500 labeled steps?",
+          "a": "Right only **65% of the time**, and it accepted **118 steps** it should have sent back."
+        },
+        {
+          "e": "📖",
+          "q": "Why did the judge accept the fabricated email?",
+          "a": "It trusted the agent's **confident story** over the **receipts**, the actual tool results showing errors."
+        }
+      ]
+    },
+    {
+      "title": "Yes/no checks instead",
+      "items": [
+        {
+          "e": "✅",
+          "q": "What replaced the single 'is this good?' question?",
+          "a": "The **same short list of yes/no questions** for every step, each answerable **from the receipts**."
+        },
+        {
+          "e": "📦",
+          "q": "What four inputs does the decision-model judge get?",
+          "a": "The **instructions**, the **input**, the **receipts** (every tool call and its status) and the **agent's report**."
+        },
+        {
+          "e": "🎚️",
+          "q": "How does ZoomInfo turn probabilities into decisions?",
+          "a": "Accept at **30% or more**, redo or stop at **5% or less**, and **escalate the middle** to an LLM judge."
+        },
+        {
+          "e": "🔌",
+          "q": "What are post-condition checks?",
+          "a": "Tool-specific questions like **was the message delivered?** or **does the record exist?**"
+        }
+      ]
+    },
+    {
+      "title": "Results and how to start",
+      "items": [
+        {
+          "e": "🕵️",
+          "q": "What did 37,000 shadow-mode decisions show?",
+          "a": "The decision model caught **623 of 728** failed tool steps versus **294** for the LLM judge."
+        },
+        {
+          "e": "⚡",
+          "q": "How much faster and cheaper was the decision-model judge?",
+          "a": "About **10x faster** and **40x cheaper** than the LLM judge."
+        },
+        {
+          "e": "🧪",
+          "q": "What three steps does Brian Kennedy suggest for your own judge?",
+          "a": "Rewrite one judgment as **a few yes/no questions**, **build it**, then run it in **shadow mode** and read the disagreements."
+        }
+      ]
+    }
+  ]
+}
