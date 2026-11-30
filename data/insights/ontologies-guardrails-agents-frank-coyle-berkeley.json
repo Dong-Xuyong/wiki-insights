@@ -1,0 +1,65 @@
+{
+  "slug": "ontologies-guardrails-agents-frank-coyle-berkeley",
+  "sections": [
+    {
+      "title": "Why agents need guardrails",
+      "items": [
+        {
+          "e": "🎲",
+          "q": "Why does Coyle call hallucination part of the system?",
+          "a": "LLMs **don't store facts**; they reason in an **embedding space**, so being **probabilistic** means they will sometimes make things up."
+        },
+        {
+          "e": "🧬",
+          "q": "What is neurosymbolic AI in one line?",
+          "a": "**Probabilistic reasoning on the inside, logical constraints on the outside**: LLM agents wrapped in formal logic from ontologies."
+        },
+        {
+          "e": "🔁",
+          "q": "Why are loops what make LLMs powerful and risky?",
+          "a": "With **sequence, conditionals and loops** a system is **Turing complete**, so an LLM that controls loops can, in principle, do anything computable."
+        }
+      ]
+    },
+    {
+      "title": "Guardrails in the loop",
+      "items": [
+        {
+          "e": "🗺️",
+          "q": "How should you draw an agent loop to find guardrail points?",
+          "a": "As a **data flow diagram**: every arrow between steps is a **guardrail opportunity**."
+        },
+        {
+          "e": "🪝",
+          "q": "Which Claude Code hooks act as built-in guardrail points?",
+          "a": "**PreToolUse** and **PostToolUse**, plus **UserPromptSubmit**, session and permission events, so you add checks **without changing agent code**."
+        },
+        {
+          "e": "🧰",
+          "q": "Which tool checks what in Coyle's guardrail stack?",
+          "a": "**Pydantic** checks well-formed data, **SHACL** the shape, **SPARQL** whether a claim is true in the graph, **SWRL** the policy rules."
+        }
+      ]
+    },
+    {
+      "title": "Building the ontology",
+      "items": [
+        {
+          "e": "🌭",
+          "q": "What does 'is a hot dog a sandwich?' teach about ontologies?",
+          "a": "Start by getting everyone to **agree on definitions**: a shared **taxonomy and glossary** comes before anything else."
+        },
+        {
+          "e": "🪜",
+          "q": "What are the rungs of Coyle's ontology ladder?",
+          "a": "**Taxonomy**, then **ontology** (classes and properties), then **knowledge graph** (facts), then **guardrails** (constraints and rules)."
+        },
+        {
+          "e": "🏀",
+          "q": "What is the 'ontology pick and roll'?",
+          "a": "**Pick terms from existing ontologies** like schema.org, FOAF, SKOS and PROV-O, then **roll** them into your own domain."
+        }
+      ]
+    }
+  ]
+}

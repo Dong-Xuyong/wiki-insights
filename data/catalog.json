@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 553,
-  "insightsCount": 540,
-  "conceptCount": 3615,
+  "videoCount": 555,
+  "insightsCount": 542,
+  "conceptCount": 3627,
   "sections": [
     {
       "id": "architecture",
@@ -52,12 +52,12 @@
   ],
   "sectionCounts": {
     "architecture": 6,
-    "agents": 150,
+    "agents": 151,
     "systems": 33,
     "build": 65,
     "human": 27,
     "performance": 68,
-    "mind": 47,
+    "mind": 48,
     "relationships": 73,
     "other": 84
   },
@@ -43333,6 +43333,158 @@
       ],
       "conceptCount": 6,
       "added": "2026-11-29"
+    },
+    {
+      "slug": "ontologies-guardrails-agents-frank-coyle-berkeley",
+      "title": "Ontologies as Guardrails for Agents — Frank Coyle, UC Berkeley",
+      "video_id": "438fSpJ-FjE",
+      "platform": "youtube",
+      "url": "https://youtu.be/438fSpJ-FjE",
+      "duration_min": 27,
+      "creator": "ai-engineer",
+      "updated": "2026-11-30",
+      "created": "2026-11-30",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "guardrails",
+        "ontology",
+        "knowledge-graph",
+        "neurosymbolic"
+      ],
+      "keywords": [
+        "agents",
+        "guardrails",
+        "ontology",
+        "knowledge-graph",
+        "neurosymbolic",
+        "knowledge graph",
+        "ai engineer",
+        "Harness-Owned Agent Loop",
+        "Neurosymbolic Agent Guardrails",
+        "Ontology Ladder: Taxonomy to Guardrails",
+        "Semantic Guardrail Tool Stack",
+        "Unattended Agent Guardrail Stack"
+      ],
+      "summary": "frank coyle of uc berkeley frames two AI lineages, agents and ontologies (Gruber: 'a formal specification of a shared conceptualization'), meeting in neurosymbolic AI: probabilistic reasoning on the inside, logical constraints on the outside. LLMs don't store facts; they work in an embedding space, so hallucination is part of the system, not a bug. What makes them powerful is that they can loop: with sequence, conditionals and loops they are Turing complete (the Böhm–Jacopini result), which is why 'my job is to write loops' (Boris Cherny, peter steinberger).\n\nInside the loop, the code sends the prompt plus available tools, the LLM picks a tool and parameters, the code runs it and feeds results back, and the stop reason tells you whether a tool call is wanted. Draw that loop as a data flow diagram and every arrow becomes a guardrail opportunity: validate the shape of the tool input before the call and the meaning of the output after it (neurosymbolic agent guardrails). claude code exposes these points as hooks (session start/end, UserPromptSubmit, permission request, PreToolUse, PostToolUse), so you can add checks without changing the agent code.\n\nTo get the knowledge for those checks, climb the ontology ladder taxonomy to guardrails: agree a taxonomy/glossary first ('is a hot dog a sandwich?' shows why definitions must be shared), then an ontology of classes, hierarchies and properties (RDFS domain/range inference, OWL transitive, inverse and functional properties, owl:sameAs), then a knowledge graph of facts, where each relation can carry its own provenance, and finally guardrails. Don't start from zero: borrow terms from schema.org, FOAF, SKOS and PROV-O (his Onto Explorer suggests matching ontologies). The semantic guardrail tool stack: Pydantic (is the data well formed?), SHACL (does it fit the shape?), SPARQL (is the claim true in the graph?), SWRL (policy rules), plus ODRL for policy and PROV-O for provenance.",
+      "key_insights": [
+        "Neurosymbolic AI: probabilistic reasoning on the inside, logical constraints on the outside.",
+        "LLMs don't store facts; hallucination is a built-in property of probabilistic models, so guardrails must live outside them.",
+        "Loops give LLMs their power (sequence, conditionals, loops = Turing complete), and loops are where control belongs.",
+        "Draw the agent loop as a data flow diagram: every step boundary is a guardrail opportunity.",
+        "Validate tool input shape before the call and output meaning after it; Claude Code hooks (PreToolUse, PostToolUse) do this without touching agent code.",
+        "Climb the ladder: shared taxonomy, then ontology (classes, properties), then knowledge graph, then guardrails.",
+        "Borrow terms from existing ontologies (schema.org, FOAF, SKOS, PROV-O) instead of inventing names.",
+        "Guardrail tools: Pydantic for well-formed data, SHACL for shape, SPARQL for truth checks, SWRL for rules."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "harness-owned-agent-loop",
+          "title": "Harness-Owned Agent Loop",
+          "e": "🧭"
+        },
+        {
+          "slug": "neurosymbolic-agent-guardrails",
+          "title": "Neurosymbolic Agent Guardrails"
+        },
+        {
+          "slug": "ontology-ladder-taxonomy-to-guardrails",
+          "title": "Ontology Ladder: Taxonomy to Guardrails"
+        },
+        {
+          "slug": "semantic-guardrail-tool-stack",
+          "title": "Semantic Guardrail Tool Stack"
+        },
+        {
+          "slug": "unattended-agent-guardrail-stack",
+          "title": "Unattended Agent Guardrail Stack"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-11-30"
+    },
+    {
+      "slug": "true-cost-ai-coding-mental-health-scott-tolinski-syntax",
+      "title": "The True Cost of AI Coding — Scott Tolinski, Syntax",
+      "video_id": "6zJIyE-Wy_8",
+      "platform": "youtube",
+      "url": "https://youtu.be/6zJIyE-Wy_8",
+      "duration_min": 27,
+      "creator": "ai-engineer",
+      "updated": "2026-11-30",
+      "created": "2026-11-30",
+      "section": "mind",
+      "tags": [
+        "agents",
+        "ai-coding",
+        "mental-health",
+        "habits",
+        "burnout"
+      ],
+      "keywords": [
+        "agents",
+        "ai-coding",
+        "mental-health",
+        "habits",
+        "burnout",
+        "ai coding",
+        "mental health",
+        "ai engineer",
+        "Agent Parallelism Decision Fatigue",
+        "AI Coding Slot-Machine Loop",
+        "AI Productivity Pressure Burnout",
+        "Human Attention Paces Agents",
+        "Intermittent Dopamine Schedules",
+        "Nature Brain Break",
+        "Neuroplasticity Mechanisms"
+      ],
+      "summary": "scott tolinski, co-host of syntax fm, came back from a bad concussion just as frontier models got good enough to trust, started prompting heavily, and felt his post-concussion stress symptoms (insomnia, muscle twitches) return. After a viral story of a developer hospitalized from stress while racing to use up tokens, he ran a five-question survey that drew over 4,000 developer responses and 1,000+ free-text comments.\n\nFindings: 52% prompt past the time they meant to stop, and people who struggle to stop also report worse sleep. Many describe the work as a slot machine: an almost-right result pulls you into 'just one more prompt', the ai coding slot machine loop built on Intermittent Dopamine Schedules. 71% feel they must produce more simply because AI makes it possible (ai productivity pressure burnout): companies expect a major ship every day, and breaks feel 'borderline illegal'. Running many agents at once multiplies questions to answer, causing agent parallelism decision fatigue; people running four or more agents also had more trouble stopping. Mark Erikson's line sums it up: if I can run one agent I can run two, then four, eight, infinity.\n\nSkills: 63% say their coding skills are diminishing (only about 120 say sharpening), which fits Neuroplasticity Mechanisms: unused pathways weaken. Tolinski reframes part of it: many forgotten skills (IE5 hacks, Angular 1) were already irrelevant, and new pathways form for new ways of working. Fixes: build habits and systems instead of relying on self-control, run fewer agents in parallel (just watching one agent is calmer), make time for grounded hobbies (Microsoft's Sarah Bird does Japanese pottery), go outside (nature brain break), and keep downtime free of checking agents on your phone. Status-reporting tools help because you stop constantly checking in.",
+      "key_insights": [
+        "In a 4,000+ developer survey, 52% kept prompting past the time they intended to stop.",
+        "Developers who struggle to stop prompting also report worse sleep.",
+        "Almost-right AI output works like a variable-reward slot machine: 'just one more prompt'.",
+        "71% feel they must produce more because AI makes it possible; some companies punish flat productivity.",
+        "Many parallel agents each asking questions cause decision fatigue; 4+ agents correlated with trouble stopping.",
+        "63% feel their coding skills are diminishing; unused neural pathways weaken, but many lost skills were already obsolete.",
+        "Self-control is not enough: build systems (stop times, fewer parallel agents, no agent checking in downtime).",
+        "Grounded hobbies and going outside are becoming necessary, not nice-to-have, for people working with AI all day."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-parallelism-decision-fatigue",
+          "title": "Agent Parallelism Decision Fatigue"
+        },
+        {
+          "slug": "ai-coding-slot-machine-loop",
+          "title": "AI Coding Slot-Machine Loop"
+        },
+        {
+          "slug": "ai-productivity-pressure-burnout",
+          "title": "AI Productivity Pressure Burnout"
+        },
+        {
+          "slug": "human-attention-paces-agents",
+          "title": "Human Attention Paces Agents"
+        },
+        {
+          "slug": "intermittent-dopamine-schedules",
+          "title": "Intermittent Dopamine Schedules",
+          "e": "🎰"
+        },
+        {
+          "slug": "nature-brain-break",
+          "title": "Nature Brain Break"
+        },
+        {
+          "slug": "neuroplasticity-mechanisms",
+          "title": "Neuroplasticity Mechanisms",
+          "e": "🧠"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2026-11-30"
     }
   ]
 }

@@ -1,0 +1,65 @@
+{
+  "slug": "true-cost-ai-coding-mental-health-scott-tolinski-syntax",
+  "sections": [
+    {
+      "title": "What the survey found",
+      "items": [
+        {
+          "e": "⏰",
+          "q": "What share of 4,000+ developers kept prompting past their intended stop time?",
+          "a": "**52%** said they prompted past when they meant to stop, and those who struggled to stop also reported **worse sleep**."
+        },
+        {
+          "e": "🎰",
+          "q": "Why does AI coding feel like a slot machine?",
+          "a": "Almost-right output gives a **variable reward**, so you keep pulling for **'just one more prompt'**, like a loot box."
+        },
+        {
+          "e": "📈",
+          "q": "How many developers feel pressure to produce more because of AI?",
+          "a": "**71%** feel they must produce more **just because AI makes it possible**, and some companies now expect a **major ship every day**."
+        }
+      ]
+    },
+    {
+      "title": "Agents, attention and skills",
+      "items": [
+        {
+          "e": "🤹",
+          "q": "What happens when you run many coding agents at once?",
+          "a": "Each one asks questions, so you hit **decision fatigue**; people running **four or more agents** also had more trouble stopping."
+        },
+        {
+          "e": "🧠",
+          "q": "How many developers feel their coding skills are diminishing?",
+          "a": "**63%** feel their skills are diminishing, only about **120** say sharpening, because **unused pathways weaken**."
+        },
+        {
+          "e": "🗑️",
+          "q": "Why is some lost coding skill not a loss?",
+          "a": "Many forgotten skills, like **IE5 hacks or Angular 1**, were **already obsolete**, and new pathways form for new ways of working."
+        }
+      ]
+    },
+    {
+      "title": "What helps",
+      "items": [
+        {
+          "e": "🧱",
+          "q": "Why isn't self-control enough to stop over-prompting?",
+          "a": "Because the pull is built in, you need **systems**: fixed stop times, **fewer parallel agents** and status tools so you stop checking."
+        },
+        {
+          "e": "🌳",
+          "q": "What does Tolinski recommend when you feel off or stuck?",
+          "a": "**Go outside** and get away from screens, agents and questions; **grounded hobbies** like pottery are now necessary."
+        },
+        {
+          "e": "📵",
+          "q": "Why keep coding agents off your phone in downtime?",
+          "a": "Checking agents while relaxing turns **downtime into work time**, a slippery slope back into the loop."
+        }
+      ]
+    }
+  ]
+}
