@@ -1,0 +1,40 @@
+{
+  "slug": "gta-vi-pc-port-vibe-coders-fireship",
+  "sections": [
+    {
+      "title": "How the port works",
+      "items": [
+        {
+          "e": "🎮",
+          "q": "Why can Xbox games run on PC without CPU emulation?",
+          "a": "Xbox Series X is an **x86 Zen 2 PC** with a trimmed Windows kernel, so the executable can run in a **normal Windows process**."
+        },
+        {
+          "e": "🧩",
+          "q": "What did Project Leonida's loader do?",
+          "a": "A **Claude-built custom loader** answered the game's Xbox function calls with **replacement functions**."
+        },
+        {
+          "e": "🖥️",
+          "q": "What is the hardest part of the port?",
+          "a": "Translating **26,503 shaders precompiled to AMD machine code** into something **Vulkan drivers** can run."
+        }
+      ]
+    },
+    {
+      "title": "Business and legal",
+      "items": [
+        {
+          "e": "💰",
+          "q": "Why are big games console-exclusive at launch?",
+          "a": "So people **buy the game twice** when the PC version arrives later."
+        },
+        {
+          "e": "⚖️",
+          "q": "What did 3,000+ DMCA takedowns fail to stop?",
+          "a": "Forks and new projects, because **you can't DMCA a skill set**."
+        }
+      ]
+    }
+  ]
+}

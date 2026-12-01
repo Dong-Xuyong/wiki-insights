@@ -1,0 +1,60 @@
+{
+  "slug": "male-female-differences-memory-larry-cahill-huberman",
+  "sections": [
+    {
+      "title": "How memory works",
+      "items": [
+        {
+          "e": "📼",
+          "q": "Is memory like a video recording?",
+          "a": "No: it is an **active constructive process**, mostly accurate but it **fills gaps**, so we can be sure of things that never happened."
+        },
+        {
+          "e": "🧠",
+          "q": "Why do we remember emotional events so well?",
+          "a": "**Stress hormones feed back to the amygdala**, which **strengthens memory** for what just happened."
+        },
+        {
+          "e": "💊",
+          "q": "What did Cahill's 1994 beta-blocker study show?",
+          "a": "People on a beta blocker felt normal emotions but **lost the memory boost** for the emotional story."
+        }
+      ]
+    },
+    {
+      "title": "Using arousal",
+      "items": [
+        {
+          "e": "🧊",
+          "q": "How can arousal after learning help memory?",
+          "a": "A spike **right after learning** (adrenaline, an **ice-water arm dunk**) boosts **consolidation** of what you just encoded."
+        },
+        {
+          "e": "⚠️",
+          "q": "Can stress hurt memory?",
+          "a": "Yes: **too much stress** can **fragment** memory, leaving only snippets."
+        }
+      ]
+    },
+    {
+      "title": "Sex differences",
+      "items": [
+        {
+          "e": "⚖️",
+          "q": "How do men and women differ in emotional memory, on average?",
+          "a": "Women retain more **details** (left amygdala), men more **gist** (right amygdala), **on average** only."
+        },
+        {
+          "e": "🌙",
+          "q": "When is women's emotional detail memory strongest?",
+          "a": "In the **high-progesterone** second half of the cycle; **hormonal contraception blunts** the effect."
+        },
+        {
+          "e": "🐀",
+          "q": "Why did research long study only male animals?",
+          "a": "An unexamined assumption that females were **males with pesky hormones**; it **hid real sex differences**."
+        }
+      ]
+    }
+  ]
+}

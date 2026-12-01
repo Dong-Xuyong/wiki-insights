@@ -1,0 +1,65 @@
+{
+  "slug": "proactive-agent-engineering-sydney-runkle-langchain",
+  "sections": [
+    {
+      "title": "From reactive to proactive",
+      "items": [
+        {
+          "e": "⏰",
+          "q": "What makes an agent proactive?",
+          "a": "It responds to **events** (a new email) or **schedules** (set by you or by the agent itself) instead of waiting for a prompt."
+        },
+        {
+          "e": "🎯",
+          "q": "What changes when you give an agent a goal instead of a task?",
+          "a": "The agent starts **giving you work**, approvals and clarifications, so **your attention** becomes the bottleneck."
+        },
+        {
+          "e": "🔕",
+          "q": "What are the four outcomes of a proactive ping decision?",
+          "a": "**Relevant notification**, **noise**, **missed opportunity** and **useful silence**, which is often the best case."
+        }
+      ]
+    },
+    {
+      "title": "Memory",
+      "items": [
+        {
+          "e": "🌱",
+          "q": "Which three signals build a personal agent's memory?",
+          "a": "A **memory seed** from precedent, **human feedback** in the loop and **real-world outcomes** of its actions."
+        },
+        {
+          "e": "✏️",
+          "q": "Why are edited or unsent drafts valuable?",
+          "a": "Heavy edits, rejections and even **drafts you never send** are signal about **your voice and what not to send**."
+        },
+        {
+          "e": "🌙",
+          "q": "What is a dreaming job for agents?",
+          "a": "A nightly pass that reviews traces, feedback and outcomes and **distils them into memory files**."
+        }
+      ]
+    },
+    {
+      "title": "UX and autonomy",
+      "items": [
+        {
+          "e": "💬",
+          "q": "Where should personal agents live?",
+          "a": "**Where you already work** (Slack for Sydney), async by default, **interrupting only when urgent**."
+        },
+        {
+          "e": "🪜",
+          "q": "What is progressive disclosure of autonomy?",
+          "a": "Start with approval on everything, then **grant more autonomy as memory earns trust**."
+        },
+        {
+          "e": "🗂️",
+          "q": "How should agent memory types map to storage?",
+          "a": "**Procedural to skills**, **semantic to files**, **episodic to searching past threads**; **org memory overrides personal**."
+        }
+      ]
+    }
+  ]
+}

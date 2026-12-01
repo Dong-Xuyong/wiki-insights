@@ -1,0 +1,60 @@
+{
+  "slug": "pythons-zen-master-tim-peters-primetime",
+  "sections": [
+    {
+      "title": "The Zen of Python",
+      "items": [
+        {
+          "e": "🐍",
+          "q": "Where did the Zen of Python come from?",
+          "a": "A **joking mailing-list reply** by Tim Peters about Python's guiding principles; it later shipped as **`import this`** after winning the Python 10 slogan contest."
+        },
+        {
+          "e": "🤔",
+          "q": "Which Zen line does The PrimeTime call the best advice for the AI era?",
+          "a": "**In the face of ambiguity, refuse the temptation to guess**: don't tell the agent 'just pick what's best'; take the time to **understand the problem** first."
+        },
+        {
+          "e": "🔍",
+          "q": "Why does 'explicit is better than implicit' matter in everyday code?",
+          "a": "Hidden failure paths, like **JSON parsing that can throw**, take down servers; make risks **visible in the code**."
+        }
+      ]
+    },
+    {
+      "title": "Timsort",
+      "items": [
+        {
+          "e": "⚡",
+          "q": "What made Timsort better than textbook sorts?",
+          "a": "It is merge sort with many **special cases for real-world data**, shrinking the **constant factor** that big-O ignores."
+        },
+        {
+          "e": "🌍",
+          "q": "Where is Timsort used today?",
+          "a": "It became the default in **Java, V8, Swift, Android, Spark and NumPy**."
+        }
+      ]
+    },
+    {
+      "title": "Doctest and examples",
+      "items": [
+        {
+          "e": "📘",
+          "q": "What problem did doctest solve?",
+          "a": "Docstring examples **rot**; doctest runs `>>>` examples **as tests in the build**, so docs can't drift from code."
+        },
+        {
+          "e": "💎",
+          "q": "What did Peters say about examples?",
+          "a": "**Examples are priceless**, and **examples that don't work are worse than worthless**."
+        },
+        {
+          "e": "🤖",
+          "q": "Why do working examples matter even more with agents?",
+          "a": "Agents and humans both **learn your code from examples**, so good ones make every later task faster."
+        }
+      ]
+    }
+  ]
+}

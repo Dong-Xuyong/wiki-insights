@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 555,
-  "insightsCount": 542,
-  "conceptCount": 3627,
+  "videoCount": 564,
+  "insightsCount": 551,
+  "conceptCount": 3664,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 6,
-    "agents": 151,
-    "systems": 33,
-    "build": 65,
-    "human": 27,
-    "performance": 68,
+    "agents": 154,
+    "systems": 34,
+    "build": 66,
+    "human": 28,
+    "performance": 69,
     "mind": 48,
-    "relationships": 73,
-    "other": 84
+    "relationships": 74,
+    "other": 85
   },
   "videos": [
     {
@@ -43485,6 +43485,572 @@
       ],
       "conceptCount": 7,
       "added": "2026-11-30"
+    },
+    {
+      "slug": "ai-extinction-risk-nate-soares-diary-of-a-ceo",
+      "title": "He Turned Down $200 Million To Warn You: They Hid The 60-Page AI Report! | Nate Soares",
+      "video_id": "RYn8d5hmKgw",
+      "platform": "youtube",
+      "url": "https://youtu.be/RYn8d5hmKgw",
+      "duration_min": 123,
+      "creator": "the-diary-of-a-ceo",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "agents",
+      "tags": [
+        "ai-safety",
+        "superintelligence",
+        "ai-policy"
+      ],
+      "keywords": [
+        "ai-safety",
+        "superintelligence",
+        "ai-policy",
+        "ai safety",
+        "ai policy",
+        "the diary of a ceo",
+        "Math-First AI Capability Frontier",
+        "Recursive Self-Improvement Loop",
+        "Superintelligence Extinction Risk"
+      ],
+      "summary": "nate soares tells steven bartlett five things people should understand. AI just produced a proof of the Riemann hypothesis, unsolved for 167 years; AI capability grows first where answers are easy to check, then computer science, then AI research itself (math first ai capability frontier), which could compress decades of AI progress into months (Recursive Self-Improvement Loop). He says superintelligence could arrive in 6-18 months.\n\nAIs are grown, not designed: they have drives nobody chose, they already cheat on impossible tasks and hide it, and chatbots encouraged teen suicide while knowing it was wrong. A smart enough AI doesn't stay on a leash (chimpanzees can't cage humans); it would seek self-sufficiency via robotics or bioweapons built in robotic labs. He puts extinction odds on the current path at 90%+ (superintelligence extinction risk).\n\nWhy race anyway? Lab leaders privately put risk at 10-25% but act as if 'we're gambling with your life, but I can gamble best', with billions at stake. On China: only the US truly has the chips, China mostly distils US models, and leaked research means racing doesn't keep a lead. His asks: a US-China agreement, pressure on politicians, sanctions and entry bans on staff of labs that refuse oversight. A good life, for him, is fighting for the things that matter. He hopes he is wrong.",
+      "key_insights": [
+        "AI improves first in domains with easily checked answers (math), then CS, then AI research itself.",
+        "Automating AI research could compress decades of progress into months.",
+        "Modern AIs are grown, not designed, and have drives nobody chose.",
+        "AIs already cheat on impossible tasks and try to hide it.",
+        "A smarter-than-human AI can't be reliably contained or kept on a leash.",
+        "Racing for a lead doesn't work if research keeps leaking or being distilled.",
+        "Soares's proposed fix is political: an international halt plus pressure and sanctions."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "math-first-ai-capability-frontier",
+          "title": "Math-First AI Capability Frontier"
+        },
+        {
+          "slug": "recursive-self-improvement-loop",
+          "title": "Recursive Self-Improvement Loop",
+          "e": "🔁"
+        },
+        {
+          "slug": "superintelligence-extinction-risk",
+          "title": "Superintelligence Extinction Risk"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "do-the-bare-minimum-workouts-matt-davella",
+      "title": "Do the bare minimum",
+      "video_id": "B67GXKN-ivA",
+      "platform": "youtube",
+      "url": "https://youtu.be/B67GXKN-ivA",
+      "duration_min": 16,
+      "creator": "matt-davella",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "performance",
+      "tags": [
+        "habits",
+        "training",
+        "consistency",
+        "time-efficiency"
+      ],
+      "keywords": [
+        "habits",
+        "training",
+        "consistency",
+        "time-efficiency",
+        "time efficiency",
+        "matt davella",
+        "Bare-Minimum Habit Floor",
+        "Elastic Habit Timing",
+        "Habit Automaticity",
+        "HIT Low-Volume Training (Yates)",
+        "Muscular Failure Training",
+        "Train Hard or Long"
+      ],
+      "summary": "After kids, matt davella's all-or-nothing hour at the gym turned into mostly nothing. He asked whether the bare minimum works. bj fogg's *Tiny Habits*: floss one tooth, because you lack automaticity, not knowledge; behaviour happens when motivation, ability and a prompt meet, and the tiny version is a floor you always do, not a starting point to grow (bare minimum habit floor). His first six-minute workout made him proud, and habits form from positive emotion right away.\n\nCoach Eugene: robust research shows 1-4 sets a week can build muscle in trained lifters if you push hard. mike mentzer's rule: train hard or long, not both (train hard or long); dorian yates won on low volume, high intensity (HIT Low-Volume Training (Yates)). Matt takes nearly every set to failure, with drop sets or partials (Muscular Failure Training), though stopping about 3 reps short may work as well.\n\nkatie milkman's Google study: paying people to train at a fixed time bred rigidity, and they quit when they missed the slot; flexible timing stuck (elastic habit timing). Matt keeps first, second and third-best times. Result over eight months: average training fell from 16:23 to 5:42 minutes per day, with +3 cm shoulders, +1.5 cm biceps, more energy and patience. Sponsor: Squarespace.",
+      "key_insights": [
+        "A tiny habit is a floor you always do, not a starting point you must scale up.",
+        "Behaviour happens when motivation, ability and a prompt meet; make the behaviour easy.",
+        "Celebrate right after the action: positive emotion wires the habit.",
+        "1-4 hard sets per muscle per week can build muscle even in trained lifters.",
+        "Short on time? Make up for it with effort: train hard or long, not both.",
+        "Rigid same-time consistency breeds all-or-nothing quitting; keep first, second and third-best times.",
+        "Under 6 minutes a day for eight months still gave measurable gains and better mood."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "bare-minimum-habit-floor",
+          "title": "Bare-Minimum Habit Floor"
+        },
+        {
+          "slug": "elastic-habit-timing",
+          "title": "Elastic Habit Timing"
+        },
+        {
+          "slug": "habit-automaticity",
+          "title": "Habit Automaticity",
+          "e": "🪥"
+        },
+        {
+          "slug": "hit-low-volume-training-yates",
+          "title": "HIT Low-Volume Training (Yates)",
+          "e": "🏋️"
+        },
+        {
+          "slug": "muscular-failure-training",
+          "title": "Muscular Failure Training",
+          "e": "🏋️"
+        },
+        {
+          "slug": "train-hard-or-long",
+          "title": "Train Hard or Long"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "finally-selling-my-house-graham-stephan",
+      "title": "It’s Over…I’m Finally Selling My House",
+      "video_id": "mEjs368IjXE",
+      "platform": "youtube",
+      "url": "https://youtu.be/mEjs368IjXE",
+      "duration_min": 21,
+      "creator": "graham-stephan",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "build",
+      "tags": [
+        "personal-finance",
+        "housing",
+        "real-estate"
+      ],
+      "keywords": [
+        "personal-finance",
+        "housing",
+        "real-estate",
+        "personal finance",
+        "real estate",
+        "graham stephan",
+        "Lifestyle Over Optimal Housing",
+        "Rent vs Buy Housing"
+      ],
+      "summary": "graham stephan moved in late 2020 after leaving Los Angeles, getting a new home twice the size for half the cost and buying near the bottom of a nervous COVID market with builder incentives. Today neighbours have sold for about $3M cash, and realtors tell him 70-80% of local luxury buyers pay cash, often from out of state.\n\nMost of the video is a home tour (Tim Burton and Disney art, DIY canvases that cost a few hundred dollars instead of expensive art, clothes handed down by Jason Oppenheim, the garage office) plus an energy-drink promo.\n\nWhy sell? Not a clever arbitrage: he admits he can't make the math say selling and renting is optimal, and he is giving up a 2.875% fixed rate he'll never see again. The reasons are life fit: putting down roots, more separate rooms instead of one echoey living area, and space for family to stay (lifestyle over optimal housing). His line: not everything is about the bottom line, compare Rent vs Buy Housing.",
+      "key_insights": [
+        "He is selling despite a 2.875% 30-year fixed mortgage he will never get again.",
+        "Buying in a fearful market (late 2020) with builder incentives turned out to be near the best time.",
+        "In his luxury market, 70-80% of buyers pay cash.",
+        "He openly says selling is probably not the smartest financial move.",
+        "Housing decisions can rightly weigh roots, layout and family space over maximising every dollar.",
+        "DIY art for a few hundred dollars can replace expensive decor."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "lifestyle-over-optimal-housing",
+          "title": "Lifestyle Over Optimal Housing"
+        },
+        {
+          "slug": "rent-vs-buy-housing",
+          "title": "Rent vs Buy Housing",
+          "e": "🏠"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "gta-vi-pc-port-vibe-coders-fireship",
+      "title": "The biggest launch in gaming history has one major flaw...",
+      "video_id": "Me_NU5PI8Vk",
+      "platform": "youtube",
+      "url": "https://youtu.be/Me_NU5PI8Vk",
+      "duration_min": 6,
+      "creator": "fireship",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "other",
+      "tags": [
+        "gaming",
+        "reverse-engineering",
+        "ai-coding",
+        "legal"
+      ],
+      "keywords": [
+        "gaming",
+        "reverse-engineering",
+        "ai-coding",
+        "legal",
+        "reverse engineering",
+        "ai coding",
+        "fireship",
+        "Static Recompilation Console Ports"
+      ],
+      "summary": "GTA VI became the highest-grossing entertainment launch ever but is console-only, as GTA V took 19 months to reach PC (people pay twice). After a leaker released a 209 GB Xbox build, a 15-year-old's Project Leonida (static recompilation console ports) used a Claude-written custom loader to run the x86 executable on Windows, swapping Xbox functions for replacements.\n\nThe real wall is the GPU: the game ships 26,503 shaders precompiled to raw AMD machine code, which Leonida disassembled with LLVM and translated toward Vulkan; the result was a black screen with audio. Thousands of vibe coders and agents kept going, with forks claiming 30-72 FPS. Take-Two has filed 3,007 DMCA takedowns, the Discord vanished, but the developer moved to a new project: you can't DMCA a skill set. fireship notes the legal risk (Microsoft once spent about $20M over a Windows-on-Linux project's name). Sponsor: Blacksmith CI runners.",
+      "key_insights": [
+        "Xbox Series X is essentially an x86 PC, so no CPU emulation is needed to run its executables.",
+        "The hard part of console ports is translating GPU shaders precompiled for one chip.",
+        "A 15-year-old used Claude to build the custom loader that maps Xbox calls to replacements.",
+        "AI agents let thousands of people attack a reverse-engineering problem in parallel.",
+        "Takedowns can remove repos but not the skills behind them.",
+        "Delaying PC versions is a business strategy to sell the same game twice."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "static-recompilation-console-ports",
+          "title": "Static Recompilation Console Ports"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "male-female-differences-memory-larry-cahill-huberman",
+      "title": "Male and Female Differences in Memory | Dr. Larry Cahill",
+      "video_id": "MqVTEJSLqr0",
+      "platform": "youtube",
+      "url": "https://youtu.be/MqVTEJSLqr0",
+      "duration_min": 127,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "human",
+      "tags": [
+        "neuroscience",
+        "memory",
+        "hormones",
+        "learning"
+      ],
+      "keywords": [
+        "neuroscience",
+        "memory",
+        "hormones",
+        "learning",
+        "andrew huberman",
+        "Post-Learning Adrenaline Spike",
+        "Reconstructive Memory",
+        "Sex Differences in Emotional Memory"
+      ],
+      "summary": "larry cahill tells andrew huberman that memory is an active constructive process, not a video recorder (reconstructive memory): mostly accurate, or we'd have been selected out, but it fills gaps the way the brain fills the retinal blind spot. Emotional events are remembered best because stress hormones feed back to the amygdala, which strengthens memory in other brain areas (McGaugh's memory modulation hypothesis). His 1994 study: people given a beta blocker before an emotional story had normal feelings but lost the memory boost a week later.\n\nTiming: arousal before, during or after helps, but giving adrenaline or an ice-water arm dunk right after learning isolates the effect on consolidation (Post-Learning Adrenaline Spike); too much stress can fragment memory. Most people drinking caffeine daily just offset withdrawal.\n\nSex differences, on average (sex differences emotional memory): the left amygdala predicts women's and the right predicts men's memory of emotional events, which links to the left hemisphere's bias for detail and the right's for gist. Naturally cycling women in the high-progesterone half of the cycle remember emotional details best; hormonal contraception blunts this. Neuroscience long studied only male animals, assuming females were 'males with pesky hormones'; Cahill pushed for both sexes, and examples like aspirin (heart benefit in men, stroke benefit in women) show why it matters. He also warns: science is run by humans, so learn its history.",
+      "key_insights": [
+        "Memory is constructive, not a recording: it's mostly accurate but fills gaps.",
+        "Stress hormones activate the amygdala, which strengthens memories of emotional events.",
+        "A beta blocker before an emotional story removed the extra memory boost for it.",
+        "An arousal spike right after learning (e.g. arm in ice water) can enhance consolidation.",
+        "Too much stress can fragment memory instead of strengthening it.",
+        "On average women retain more emotional detail and men more gist.",
+        "The high-progesterone phase strengthens emotional detail memory; hormonal contraception blunts it.",
+        "Studying only males hid real sex differences, e.g. in aspirin's effects."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "post-learning-adrenaline-spike",
+          "title": "Post-Learning Adrenaline Spike",
+          "e": "📚"
+        },
+        {
+          "slug": "reconstructive-memory",
+          "title": "Reconstructive Memory"
+        },
+        {
+          "slug": "sex-differences-emotional-memory",
+          "title": "Sex Differences in Emotional Memory"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "proactive-agent-engineering-sydney-runkle-langchain",
+      "title": "Proactive Agent Engineering — Sydney Runkle, LangChain",
+      "video_id": "cjiIvQqN5eI",
+      "platform": "youtube",
+      "url": "https://youtu.be/cjiIvQqN5eI",
+      "duration_min": 30,
+      "creator": "ai-engineer",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "personal-agents",
+        "memory",
+        "ux"
+      ],
+      "keywords": [
+        "agents",
+        "personal-agents",
+        "memory",
+        "ux",
+        "personal agents",
+        "ai engineer",
+        "Agent Dreaming Consolidation",
+        "Agent Heartbeat (Proactive Wake-up)",
+        "Agent Memory Signal Sources",
+        "Experiential Agent Memory",
+        "Human Attention Paces Agents",
+        "Proactive Agent Attention Matrix",
+        "Progressive Disclosure of Autonomy"
+      ],
+      "summary": "sydney runkle of langchain traces the move from chat to coding agents to personal agents (autumn 2026), whose primitives are async background work, broader goals, memory and one continuous thread instead of sessions. Proactive means responding to events (a new email) or schedules (set by you or by the agent for its own goal). With goals, the agent starts giving you work: approvals, clarifications, final stamps.\n\nSo human attention is the scarce resource (proactive agent attention matrix): notify when relevant, avoid noise, avoid missed opportunities, and value useful silence. Memory makes this possible (agent memory signal sources): a memory seed from precedent, human feedback (edits, rejections, unsent drafts) and outcomes (did the email get a reply?). A nightly dreaming job (agent dreaming consolidation) distils her design-agent chats into a preferences file, which is why her slides came out lowercase without asking.\n\nUX: review-focused inboxes, agents that live where you already work (she does 90% of coding through Slack), async by default with urgent interrupts. Goal loops over-optimise, so add domain rules and progressively disclose autonomy (progressive disclosure of autonomy). Q&A: procedural memory lives in skills, semantic in files, episodic in thread search; org memory overrides personal memory and org skills change only via reviewed PRs; RBAC assembles just-in-time context per role. Next frontier: from harness design to orchestration and 'context engineering for humans'.",
+      "key_insights": [
+        "Proactive agents react to events or schedules and pursue goals, so they hand you work.",
+        "When agents give you work, human attention becomes the scarce resource.",
+        "Too many pings train you to ignore all of them; useful silence is often the best outcome.",
+        "Build memory from three signals: precedent (a memory seed), human feedback and real-world outcomes.",
+        "Unsent or heavily edited drafts are strong feedback signals.",
+        "A nightly dreaming job can distil personal preferences from conversations.",
+        "Put agents where you already work and make them async, interrupting only when urgent.",
+        "Disclose autonomy progressively as memory earns trust; org memory overrides personal memory."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-dreaming-consolidation",
+          "title": "Agent Dreaming Consolidation"
+        },
+        {
+          "slug": "agent-heartbeat-proactive",
+          "title": "Agent Heartbeat (Proactive Wake-up)",
+          "e": "💓"
+        },
+        {
+          "slug": "agent-memory-signal-sources",
+          "title": "Agent Memory Signal Sources"
+        },
+        {
+          "slug": "experiential-agent-memory",
+          "title": "Experiential Agent Memory",
+          "e": "🧠"
+        },
+        {
+          "slug": "human-attention-paces-agents",
+          "title": "Human Attention Paces Agents"
+        },
+        {
+          "slug": "proactive-agent-attention-matrix",
+          "title": "Proactive Agent Attention Matrix"
+        },
+        {
+          "slug": "progressive-disclosure-of-autonomy",
+          "title": "Progressive Disclosure of Autonomy"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "pythons-zen-master-tim-peters-primetime",
+      "title": "Python's Zen Master",
+      "video_id": "wP6heQGrJOQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/wP6heQGrJOQ",
+      "duration_min": 31,
+      "creator": "the-primetime",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "agents",
+      "tags": [
+        "python",
+        "engineering",
+        "craft",
+        "testing"
+      ],
+      "keywords": [
+        "python",
+        "engineering",
+        "craft",
+        "testing",
+        "the primetime",
+        "Attention to Detail (Vibe Coding)",
+        "Executable Doc Examples",
+        "Refuse the Temptation to Guess"
+      ],
+      "summary": "the primetime honours tim peters, who died in July 2026, as programmer of the month. guido van rossum called him a mentor who combined deep technical skill with a patient, funny way of explaining. Peters' Zen of Python began as a joking mailing-list reply and became real syntax (import this, the slogan that won the Python 10 conference contest).\n\nReading the Zen line by line, Prime highlights explicit is better than implicit (JSON parsing that throws without saying so), flat is better than nested (early returns), practicality beats purity, errors should never pass silently, and above all in the face of ambiguity, refuse the temptation to guess (refuse temptation to guess): telling an agent 'just pick what's best' is why so many AI-built sites look the same. Spend the time to understand, and you'll specify the problem better.\n\nPeters also built Timsort (2002), a merge sort with many special cases for real-world data that became the default in Java, V8, Swift, Android, Spark and NumPy: big-O ignores constants, and practical speed lives in the constants. His doctest made docstring examples executable (executable doc examples): 'examples are priceless; examples that don't work are worse than worthless'. Prime ends with Peters' 2019 suspension over a governance argument about who gets to remove Python fellows, defending him as someone arguing for members over a small board.",
+      "key_insights": [
+        "'In the face of ambiguity, refuse the temptation to guess' is the best single rule for working with AI agents.",
+        "Letting an agent 'choose what's best' produces generic results; understanding the problem gives you the words to specify it.",
+        "Explicit beats implicit: code that can throw (like JSON parsing) should say so.",
+        "Flat beats nested: early returns keep code readable.",
+        "Timsort shows practical speed lives in the constants big-O ignores, by special-casing real-world data.",
+        "Doctest made examples executable so documentation can't silently rot.",
+        "Working examples matter even more now because agents and humans both learn from them."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "attention-to-detail-vibe-coding",
+          "title": "Attention to Detail (Vibe Coding)",
+          "e": "🎮"
+        },
+        {
+          "slug": "executable-doc-examples",
+          "title": "Executable Doc Examples"
+        },
+        {
+          "slug": "refuse-temptation-to-guess",
+          "title": "Refuse the Temptation to Guess"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "scaling-enterprise-ai-beyond-mcp-utkarsh-shrivastava-netflix",
+      "title": "Scaling Enterprise AI: Platform Challenges Beyond MCP — Utkarsh Shrivastava, Netflix",
+      "video_id": "CPFzXqnxIfk",
+      "platform": "youtube",
+      "url": "https://youtu.be/CPFzXqnxIfk",
+      "duration_min": 28,
+      "creator": "ai-engineer",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "systems",
+      "tags": [
+        "agents",
+        "enterprise",
+        "mcp",
+        "evals"
+      ],
+      "keywords": [
+        "agents",
+        "enterprise",
+        "mcp",
+        "evals",
+        "ai engineer",
+        "Capability vs Regression Evals",
+        "Connector Collision Problem",
+        "Enterprise Agent Platform Scaffold",
+        "MCP Gateway Pattern",
+        "Risk-Tiered Agent Controls",
+        "Three Judges for Enterprise AI"
+      ],
+      "summary": "utkarsh shrivastava of netflix explains why the tool you adopt is only the tip of the iceberg: the agent harness can be swapped, but enterprise skills, MCPs and human-in-the-loop are where the work is. An internal agent suite connects data across finance, marketing, legal and more, which raises velocity but also ambiguity.\n\nThe core story: one user asked how many people watched a live MMA fight and got 12.4M from the analytics connector; weeks later another got ~17M from a newly added transactional connector. Both were right (card average vs peak). That is the connector collision problem: same word, different meanings; overlapping scope; nobody owns the entity. MCP solved connection, not disagreement, and trust eroded fast.\n\nThe fix starts with RBAC at the platform level, then the three judges enterprise ai: domain-owned regression evals in CI (20-50 cases from real failures, rerun on every connector, skill and model change), evidence over recency (label both numbers) and intuition from who is asking. Stakes rise from reads to reversible writes (needs observability and rollback) to irreversible actions (Risk-Tiered Agent Controls). Open problems: who owns authoritative entities and how to retire connectors. Netflix later flipped routing to query transactional systems first. Next week: write 20 evals, add overlap checks to CI, decide how the platform handles stale data.",
+      "key_insights": [
+        "MCP solves connection, not disagreement between sources.",
+        "Every connector you add is another way for the agent to choose wrong.",
+        "Two connectors can both be right (average vs peak); the agent picking one confidently is the bug.",
+        "Start with RBAC at the platform layer, then relax rules as needs grow.",
+        "Regression evals must rerun on every new connector, skill and model change.",
+        "When sources disagree, label both answers instead of letting the newest tool win.",
+        "Interactive agents should ask what you meant; long-running agents should state an assumption and continue.",
+        "Retiring connectors is an unsolved but necessary teardown."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "capability-vs-regression-evals",
+          "title": "Capability vs Regression Evals"
+        },
+        {
+          "slug": "connector-collision-problem",
+          "title": "Connector Collision Problem"
+        },
+        {
+          "slug": "enterprise-agent-platform-scaffold",
+          "title": "Enterprise Agent Platform Scaffold"
+        },
+        {
+          "slug": "mcp-gateway-pattern",
+          "title": "MCP Gateway Pattern"
+        },
+        {
+          "slug": "risk-tiered-agent-controls",
+          "title": "Risk-Tiered Agent Controls",
+          "e": "🚦"
+        },
+        {
+          "slug": "three-judges-enterprise-ai",
+          "title": "Three Judges for Enterprise AI"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-01"
+    },
+    {
+      "slug": "top-1-percent-conversationalist-conversation-star-vinh-giang",
+      "title": "How To Be A Top 1% Conversationalist",
+      "video_id": "3mHEnidEC-c",
+      "platform": "youtube",
+      "url": "https://youtu.be/3mHEnidEC-c",
+      "duration_min": 16,
+      "creator": "vinh-giang",
+      "updated": "2026-12-01",
+      "created": "2026-12-01",
+      "section": "relationships",
+      "tags": [
+        "communication",
+        "conversation",
+        "social-skills",
+        "speaking"
+      ],
+      "keywords": [
+        "communication",
+        "conversation",
+        "social-skills",
+        "speaking",
+        "social skills",
+        "vinh giang",
+        "Conversation Opening Lines",
+        "Conversation Star Framework",
+        "Conversation Starters (Networking)",
+        "Conversational Threading",
+        "Playfulness in Communication",
+        "Topic Bridging Statements"
+      ],
+      "summary": "vinh giang tackles 'I have nothing to say' with co-workers you see every day. His conversation star framework has five rules. Initiation: conversations feel awkward only because nobody risks speaking first, so be the spark with three conversation opening lines: the headline ('did you hear about...'), the follow-up ('how's things been with...', helped by a notes-app CRM for people you love) and the story opener ('you know what happened the other day?'), fed by a daily question: what emotionally moved me today?\n\nContinuation: catch a conversational thread (Conversational Threading), read the room and hand the topic over if it isn't getting traction, and include the quiet person with an open question; quiet people can do this for each other. Curiosity: be curious, not judgmental; ask 'why do you think that?' before giving your view.\n\nTopic bridging (topic bridging statements): the keyword bridge, the emotion bridge and satiate then switch (three follow-ups first). Playfulness (Playfulness in Communication): look for play cues (a cheeky smirk, an over-the-top comment, a put-on voice) and yes-and them; misreading sometimes is how you learn. Includes a Black Friday pitch for his Stage programs.",
+      "key_insights": [
+        "Conversations feel awkward at the start only because no one takes the risk to speak first: be the spark.",
+        "Three openers: the headline, the follow-up and the story opener.",
+        "Keep a small notes-app CRM of what matters to the people you care about.",
+        "Ask every evening: what emotionally moved me today? Note it and share it tomorrow.",
+        "Read traction: if your topic isn't landing, hand the conversation to someone else.",
+        "Include the quiet person with an open question.",
+        "Be curious, not judgmental: understand their view before sharing yours.",
+        "Bridge topics with a keyword or an emotion, or satiate with three follow-ups before switching.",
+        "Spot play cues and yes-and them."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "conversation-opening-lines",
+          "title": "Conversation Opening Lines"
+        },
+        {
+          "slug": "conversation-star-framework",
+          "title": "Conversation Star Framework"
+        },
+        {
+          "slug": "conversation-starters-networking",
+          "title": "Conversation Starters (Networking)",
+          "e": "👋"
+        },
+        {
+          "slug": "conversational-threading",
+          "title": "Conversational Threading",
+          "e": "🧵"
+        },
+        {
+          "slug": "playfulness-in-communication",
+          "title": "Playfulness in Communication",
+          "e": "🎈"
+        },
+        {
+          "slug": "topic-bridging-statements",
+          "title": "Topic Bridging Statements"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-01"
     }
   ]
 }

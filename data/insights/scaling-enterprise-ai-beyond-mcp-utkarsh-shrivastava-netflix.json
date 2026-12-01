@@ -1,0 +1,65 @@
+{
+  "slug": "scaling-enterprise-ai-beyond-mcp-utkarsh-shrivastava-netflix",
+  "sections": [
+    {
+      "title": "Why connectors collide",
+      "items": [
+        {
+          "e": "🔌",
+          "q": "What did MCP solve and not solve at Netflix?",
+          "a": "It solved **connection** to data, but not **disagreement** between sources that both claim the answer."
+        },
+        {
+          "e": "🥊",
+          "q": "Why did the same viewing question get 12.4M and 17M?",
+          "a": "Analytics gave the **card average**, transactional gave the **peak**; both were right, but the agent **confidently picked one**."
+        },
+        {
+          "e": "🧩",
+          "q": "What are the three kinds of connector collision?",
+          "a": "**Same word, different meanings**, **overlapping scope**, and **nobody owning** the entity."
+        }
+      ]
+    },
+    {
+      "title": "The three judges",
+      "items": [
+        {
+          "e": "⚖️",
+          "q": "What are Netflix's three judges for settling conflicts?",
+          "a": "**Owners** (domain evals in CI), **evidence** (label both answers, not recency) and **intuition** (who is asking)."
+        },
+        {
+          "e": "🧪",
+          "q": "When should the regression suite run?",
+          "a": "On **every new connector, skill or plugin** and on **every model change**, starting from **20-50 real failure cases**."
+        },
+        {
+          "e": "🧭",
+          "q": "How should an agent handle an ambiguous question?",
+          "a": "Interactive agents **ask**; long-running agents **state an assumption and continue**."
+        }
+      ]
+    },
+    {
+      "title": "Rolling it out",
+      "items": [
+        {
+          "e": "🔐",
+          "q": "What is the first step before connecting everything?",
+          "a": "Add **RBAC at the platform level**, then relax rules as teams need more data."
+        },
+        {
+          "e": "📈",
+          "q": "How do stakes change from reads to writes?",
+          "a": "Reads cost a little trust; **reversible writes** need observability and rollback; **irreversible actions** need the most care."
+        },
+        {
+          "e": "🗑️",
+          "q": "What open problem does Netflix flag?",
+          "a": "**Retiring connectors**: adding is easy, but without teardown the collisions keep growing."
+        }
+      ]
+    }
+  ]
+}
