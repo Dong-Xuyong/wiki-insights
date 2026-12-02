@@ -1,0 +1,70 @@
+{
+  "slug": "data-team-context-for-ai-george-fraser-fivetran",
+  "sections": [
+    {
+      "title": "Why data teams own AI context",
+      "items": [
+        {
+          "e": "📊",
+          "q": "What does George Fraser say is the data team's new job?",
+          "a": "**Providing context to AI**: agents now write the SQL and charts, so **BI is dead** and the team should own the context agents rely on."
+        },
+        {
+          "e": "🏗️",
+          "q": "What do Ramp, Stripe, DoorDash, OpenAI and Anthropic have in common in their data agents?",
+          "a": "They connect agents to **the same modeled data stack** that served BI: replicate sources into **one warehouse**, model it, then query it."
+        },
+        {
+          "e": "🕸️",
+          "q": "Why is an 'MCP web' of systems of record a bad way to answer data questions?",
+          "a": "Source data is **messy**, query languages like SOQL and JQL are **weak**, and you **can't join across systems**."
+        },
+        {
+          "e": "🛠️",
+          "q": "When are MCP tools still the right choice?",
+          "a": "For **taking actions** and fetching **single, just-updated records**, not for gathering business context."
+        }
+      ]
+    },
+    {
+      "title": "Giving the agent a map",
+      "items": [
+        {
+          "e": "🗺️",
+          "q": "What is the 'agents' schema proposal?",
+          "a": "A special schema in your database whose **root table holds markdown** describing the other tables, joins and columns, like **agents.md for databases**."
+        },
+        {
+          "e": "🧠",
+          "q": "Why are agents and databases a perfect pair?",
+          "a": "Agents **interpret open questions** but **remember nothing**; databases **only remember**, so the database stores the facts and the map."
+        },
+        {
+          "e": "🧾",
+          "q": "How short can the data agent's system prompt be?",
+          "a": "Very short: it just says **go read agents.root**, so it picks up schema changes automatically."
+        }
+      ]
+    },
+    {
+      "title": "Unstructured data and evals",
+      "items": [
+        {
+          "e": "🔎",
+          "q": "Do you need a separate vector database for agent RAG over company data?",
+          "a": "Usually not: major warehouses have **built-in vector indexes**, and keeping everything in one place enables **hybrid queries**."
+        },
+        {
+          "e": "🏎️",
+          "q": "What is a hybrid query in the F1 demo?",
+          "a": "A **vector-search predicate** (talk about tyre problems) combined with **structured filters** (post-race transcripts from 2025) in one SQL query."
+        },
+        {
+          "e": "✅",
+          "q": "How did Fraser evaluate his F1 data agent?",
+          "a": "With **questions that have known correct answers**, run as **multiple-choice evals in CI** so later changes don't break it."
+        }
+      ]
+    }
+  ]
+}

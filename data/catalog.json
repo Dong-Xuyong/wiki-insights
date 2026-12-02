@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 564,
-  "insightsCount": 551,
-  "conceptCount": 3664,
+  "videoCount": 566,
+  "insightsCount": 553,
+  "conceptCount": 3675,
   "sections": [
     {
       "id": "architecture",
@@ -52,10 +52,10 @@
   ],
   "sectionCounts": {
     "architecture": 6,
-    "agents": 154,
+    "agents": 155,
     "systems": 34,
     "build": 66,
-    "human": 28,
+    "human": 29,
     "performance": 69,
     "mind": 48,
     "relationships": 74,
@@ -44051,6 +44051,144 @@
       ],
       "conceptCount": 6,
       "added": "2026-12-01"
+    },
+    {
+      "slug": "data-team-context-for-ai-george-fraser-fivetran",
+      "title": "The New Job of the Data Team Is Providing Context to AI — George Fraser, Fivetran",
+      "video_id": "sMkeP2FQWbc",
+      "platform": "youtube",
+      "url": "https://youtu.be/sMkeP2FQWbc",
+      "duration_min": 27,
+      "creator": "ai-engineer",
+      "updated": "2026-12-02",
+      "created": "2026-12-02",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "rag",
+        "data",
+        "mcp"
+      ],
+      "keywords": [
+        "agents",
+        "rag",
+        "data",
+        "mcp",
+        "ai engineer",
+        "Agents Schema (Database Map)",
+        "Connector Collision Problem",
+        "Data Stack as Agent Context",
+        "Hybrid Structured + Vector Queries",
+        "Structure Data Before the Agent"
+      ],
+      "summary": "george fraser, CEO of fivetran (now merged with dbt Labs), argues that AI agents now write the SQL and charts that data teams used to make, so business intelligence is dead and the data team's new job is providing context to AI. Companies ahead on this (ramp, Stripe's Kai, DoorDash's Vera, openai and anthropic) all built in-house data agents on the same modeled data stack that already served BI: replicate the business systems into one warehouse, model the data for your business, and point the agents at it (data stack as agent context).\n\nHe warns against the intuitive 'MCP web' of connecting an assistant to Salesforce, Jira and Slack MCP servers one by one: source data is messy, the query languages (SOQL, JQL, Slack search) are poor, and you cannot join across systems. MCP tools still have a role for taking actions and fetching single fresh records, but not for gathering business context. Agents also need a map of the database: rather than buying a context catalog, put the metadata in the database itself, in a special agents schema whose root table holds markdown describing the other tables (agents schema database map). Agents and databases are mirror images: agents interpret open questions but remember nothing; databases only remember.\n\nFor unstructured data, skip the separate vector database: modern warehouses have built-in vector indexes, so text blobs (glossaries, press-conference transcripts) can live next to the structured data and agents can write hybrid queries that combine a vector-search predicate with ordinary SQL filters (hybrid structured vector queries). His F1 demo (Open F1 API + F1 website via Fivetran connectors written by Codex, modeled in dbt, BigQuery, a Gemini agent whose system prompt just says 'read agents.root', and multiple-choice evals in CI) took about 5 hours. Takeaway: the data team should own context, keep definitions in code, use standard components, and avoid walled gardens.",
+      "key_insights": [
+        "BI dashboards are becoming short-lived AI 'artifacts'; the data team's lasting job is supplying correct context to AI.",
+        "Ramp, Stripe, DoorDash, OpenAI and Anthropic all connect their data agents to the same modeled warehouse that served BI.",
+        "Don't answer data questions through an MCP web of systems of record: messy data, weak query languages and no cross-system joins.",
+        "Keep MCP tools for actions and single fresh records, not for gathering business context.",
+        "Give the agent a map: an 'agents' schema with a root table of markdown describing tables, joins and columns.",
+        "Use the warehouse's built-in vector indexes so one query can mix semantic search with structured filters.",
+        "Every data agent needs evals: questions with known answers run in CI so you don't break it later."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agents-schema-database-map",
+          "title": "Agents Schema (Database Map)"
+        },
+        {
+          "slug": "connector-collision-problem",
+          "title": "Connector Collision Problem"
+        },
+        {
+          "slug": "data-stack-as-agent-context",
+          "title": "Data Stack as Agent Context"
+        },
+        {
+          "slug": "hybrid-structured-vector-queries",
+          "title": "Hybrid Structured + Vector Queries"
+        },
+        {
+          "slug": "structure-data-before-agent",
+          "title": "Structure Data Before the Agent",
+          "e": "🧱"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-02"
+    },
+    {
+      "slug": "hard-work-keeping-you-poor-codie-sanchez-jay-shetty",
+      "title": "Codie Sanchez: Why Hard Work Is Keeping You Poor (68% of Millionaires Know This)",
+      "video_id": "E8fGN9R7q1I",
+      "platform": "youtube",
+      "url": "https://youtu.be/E8fGN9R7q1I",
+      "duration_min": 52,
+      "creator": "jay-shetty",
+      "updated": "2026-12-02",
+      "created": "2026-12-02",
+      "section": "human",
+      "tags": [
+        "money",
+        "ownership",
+        "negotiation",
+        "career"
+      ],
+      "keywords": [
+        "money",
+        "ownership",
+        "negotiation",
+        "career",
+        "jay shetty",
+        "Earn-in Equity Deals",
+        "Expertise to Equity",
+        "Mentors Who Never Knew",
+        "Ownership Path to Wealth",
+        "Patchwork Mentorship",
+        "Rich vs Wealthy"
+      ],
+      "summary": "codie sanchez tells jay shetty to follow the math, not your passion: about 70% of millionaires are self-made and 68% have some form of ownership (built, bought or hold equity in a business), so if you have no ownership you will probably never be financially free (ownership path to wealth). That doesn't require founding a startup (90% fail and most founders earn nothing for three years); employees like Sheryl Sandberg got rich with skin in the game. First learn the language of money, for example by working in finance or near smart leaders. She sees a huge opportunity as baby boomers, who own about 60% of US small businesses, retire.\n\nHer core move is expertise to equity (expertise to equity): work out what you are good at that others pay for, then offer a small business owner a deal tied to one of three outcomes (grow revenue, cut costs, or reduce the owner's pain), e.g. 'if I grow your revenue 50%, can I keep 10% of the growth?'. Structure partnerships as earn-ins (earn in equity deals): no equity up front (it once cost her $1M), only cliff-based (time) or milestone-based vesting, a 'prenup' to get the business back, and a deal so good the other side would feel dumb saying no. The wealthy negotiate everything; the poor take price while the rich set price. Avoid gamified speculation (day trading, NFTs, margin): if your plan only works because someone else loses, you're holding the bag.\n\nOn mindset, she stayed 12 years in corporate before being pushed out, and says an owner's mindset (taking responsibility for your work and your worth) comes before tactics. Cash loves curiosity: study rich people instead of envying them, and keep asking questions. She collected mentors who never knew they were her mentor (unknowing mentors), never asking 'will you be my mentor', targeting people one or two levels above her rather than the top dog, and never leaving old mentors behind. Money is 'a cruel mistress' that leaves if you ignore it, and you can't be bad at this kind of math.",
+      "key_insights": [
+        "Follow the math, not passion: 68% of millionaires have ownership in a business.",
+        "You don't need to start a company; you need skin in the game, as an employee or partner.",
+        "Trade expertise for equity by tying upside to growing revenue, cutting costs, or removing the owner's pain.",
+        "Never give equity up front: use cliff- or milestone-based earn-ins with a 'prenup' clause.",
+        "The wealthy negotiate everything; the poor take price while the rich set price.",
+        "Avoid lose-win speculation (day trading, NFTs, margin); look for win-win deals that add value.",
+        "Collect mentors who don't know they're your mentor: ask simple questions of people one or two levels above you."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "earn-in-equity-deals",
+          "title": "Earn-in Equity Deals"
+        },
+        {
+          "slug": "expertise-to-equity",
+          "title": "Expertise to Equity"
+        },
+        {
+          "slug": "unknowing-mentors",
+          "title": "Mentors Who Never Knew"
+        },
+        {
+          "slug": "ownership-path-to-wealth",
+          "title": "Ownership Path to Wealth"
+        },
+        {
+          "slug": "patchwork-mentorship",
+          "title": "Patchwork Mentorship",
+          "e": "🧵"
+        },
+        {
+          "slug": "rich-vs-wealthy",
+          "title": "Rich vs Wealthy",
+          "e": "💎"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-02"
     }
   ]
 }
