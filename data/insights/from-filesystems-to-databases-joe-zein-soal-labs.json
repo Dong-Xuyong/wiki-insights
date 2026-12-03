@@ -1,0 +1,80 @@
+{
+  "slug": "from-filesystems-to-databases-joe-zein-soal-labs",
+  "sections": [
+    {
+      "title": "Why context is the edge",
+      "items": [
+        {
+          "e": "🏷️",
+          "q": "Which layers of the AI stack does Joe Zein call rented?",
+          "a": "The **harness, model, tools and skills** are rented and improve for everyone every quarter; only your **own context** is not."
+        },
+        {
+          "e": "🧠",
+          "q": "What showed that reasoning is commoditized?",
+          "a": "A clean frontier-model session with **no firm data** reproduced a credit MD's deal thesis, so **reasoning is not an edge**; records and past decisions are."
+        },
+        {
+          "e": "🧩",
+          "q": "Why did plain RAG fail on fund archives?",
+          "a": "Similarity **top-k over messy, duplicated files** gave inconsistent answers and **can't add numbers up across a thousand files**."
+        },
+        {
+          "e": "🕸️",
+          "q": "What goes wrong when agents read fragmented systems through MCP?",
+          "a": "The model **does the joins in its head** at runtime, misses obvious relationships and **burns tokens**."
+        }
+      ]
+    },
+    {
+      "title": "The cheapest-first pipeline",
+      "items": [
+        {
+          "e": "🪜",
+          "q": "What are the eight pipeline stages?",
+          "a": "**Crawl, dedupe, classify, parse, extract, resolve, load, serve**, each trying the **cheapest method first**."
+        },
+        {
+          "e": "♻️",
+          "q": "How much does deduplication remove before any model call?",
+          "a": "SHA-256 hashes catch exact copies and **MinHash/LSH** catches near-duplicates, roughly **25-40% each**."
+        },
+        {
+          "e": "🗂️",
+          "q": "How should documents be classified?",
+          "a": "Rules on **extension, path and sheet names** do most of it into about **10 exclusive classes**; a cheap model reads one page for leftovers."
+        },
+        {
+          "e": "📐",
+          "q": "How does the LLM step stay structured?",
+          "a": "Only still-empty fields reach the LLM, via a **Pydantic schema forced as a tool call**, and each field stores **source page and confidence**."
+        }
+      ]
+    },
+    {
+      "title": "Resolving and serving",
+      "items": [
+        {
+          "e": "🔗",
+          "q": "What are the explicit merge thresholds in entity resolution?",
+          "a": "Above **0.95 auto-merges** with spot checks, **0.5-0.95 goes to a person**, below 0.5 stays apart."
+        },
+        {
+          "e": "🕵️",
+          "q": "How does a co-occurrence graph help match entities?",
+          "a": "Entities that **share documents** get weighted edges; **neighbor overlap** (Jaccard, Adamic-Adar) becomes one input to the Splink matcher."
+        },
+        {
+          "e": "🐘",
+          "q": "Why keep the record in Postgres instead of a graph database?",
+          "a": "Models **write SQL better than Cypher**, Postgres gives transactions and row-level security, and graphs are just a **compute step**."
+        },
+        {
+          "e": "🚦",
+          "q": "How are agent outputs routed?",
+          "a": "By confidence: **high is auto-accepted with sampling**, the middle goes to a person, the low is re-extracted, because a 70%-right tool **gets 0% use**."
+        }
+      ]
+    }
+  ]
+}

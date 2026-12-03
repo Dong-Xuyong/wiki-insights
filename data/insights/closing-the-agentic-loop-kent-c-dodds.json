@@ -1,0 +1,65 @@
+{
+  "slug": "closing-the-agentic-loop-kent-c-dodds",
+  "sections": [
+    {
+      "title": "Earning agent trust",
+      "items": [
+        {
+          "e": "🤝",
+          "q": "How do agents earn Kent C. Dodds's trust?",
+          "a": "Automate what you do now **under review**; when you find yourself **saying yes every time**, hand that level over and move up."
+        },
+        {
+          "e": "🏛️",
+          "q": "What are the three pillars of closing the agentic loop?",
+          "a": "**Good PRs in the first place**, **self-verification**, and **limiting the blast radius**."
+        },
+        {
+          "e": "📏",
+          "q": "Why are lines of code a meaningless metric?",
+          "a": "Any agent can churn out millions of lines; what matters is that the product is **fit for purpose and valuable**."
+        }
+      ]
+    },
+    {
+      "title": "Making good PRs",
+      "items": [
+        {
+          "e": "🗺️",
+          "q": "What is the most important artifact for putting a codebase on autopilot?",
+          "a": "A **primitives catalog**: a YAML map of surfaces, auth, runtime, storage and components linked to **code, docs and ADRs**."
+        },
+        {
+          "e": "✂️",
+          "q": "What can an agent do with the primitives map besides find code?",
+          "a": "Decide whether to **expand, merge or delete** a primitive, so the codebase can **shrink** as well as grow."
+        },
+        {
+          "e": "📝",
+          "q": "What keeps agent-facing docs from going stale?",
+          "a": "**ADRs** record the why of decisions and a **friction log** flags where docs no longer match reality."
+        }
+      ]
+    },
+    {
+      "title": "Limiting the blast radius",
+      "items": [
+        {
+          "e": "🚪",
+          "q": "Which agent PRs may merge without review?",
+          "a": "**Two-way doors** that are cheap to revert; **one-way doors** like destructive schema changes **wait for a human**."
+        },
+        {
+          "e": "🚩",
+          "q": "How do feature flags change the merge rule?",
+          "a": "They **turn one-way doors into two-way doors**, so experiments can ship and be switched off."
+        },
+        {
+          "e": "💾",
+          "q": "What did the PocketOS incident teach about backups?",
+          "a": "An agent used a stray **production token** and dropped the volume that **also held the backups**; keep backups **tested and separate**."
+        }
+      ]
+    }
+  ]
+}

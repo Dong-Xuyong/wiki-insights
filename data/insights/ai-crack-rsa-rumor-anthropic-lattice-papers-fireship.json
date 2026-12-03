@@ -1,0 +1,40 @@
+{
+  "slug": "ai-crack-rsa-rumor-anthropic-lattice-papers-fireship",
+  "sections": [
+    {
+      "title": "How RSA works",
+      "items": [
+        {
+          "e": "🔐",
+          "q": "What is RSA's security based on?",
+          "a": "Multiplying **two large primes** into a public modulus; breaking it means **factoring** the modulus back into the primes."
+        },
+        {
+          "e": "🗣️",
+          "q": "How did the 'AI cracked RSA' rumor start?",
+          "a": "A **blog comment** by Scott Aaronson about rumors spread to Elon Musk and a viral checklist **before anyone read the papers**."
+        }
+      ]
+    },
+    {
+      "title": "What Anthropic found and what to do",
+      "items": [
+        {
+          "e": "🧮",
+          "q": "What were Anthropic's four papers actually about?",
+          "a": "**Lattice cryptography** behind ML-KEM: a faster quantum algorithm with **no practical effect** at real key sizes."
+        },
+        {
+          "e": "📅",
+          "q": "What is NIST's timeline for RSA?",
+          "a": "**Deprecate after 2030** and **disallow after 2035**, along with elliptic-curve keys like Ed25519."
+        },
+        {
+          "e": "🛡️",
+          "q": "What do cryptographers recommend instead of panicking?",
+          "a": "**Hybrid key exchange**: pair **ML-KEM with an elliptic curve** so an attacker must break both, as Chrome and Signal do."
+        }
+      ]
+    }
+  ]
+}
