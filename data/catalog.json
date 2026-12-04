@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 570,
-  "insightsCount": 557,
-  "conceptCount": 3694,
+  "videoCount": 575,
+  "insightsCount": 562,
+  "conceptCount": 3716,
   "sections": [
     {
       "id": "architecture",
@@ -52,13 +52,13 @@
   ],
   "sectionCounts": {
     "architecture": 7,
-    "agents": 157,
-    "systems": 34,
-    "build": 66,
+    "agents": 158,
+    "systems": 35,
+    "build": 67,
     "human": 29,
-    "performance": 69,
+    "performance": 70,
     "mind": 48,
-    "relationships": 74,
+    "relationships": 75,
     "other": 86
   },
   "videos": [
@@ -44453,6 +44453,327 @@
       ],
       "conceptCount": 7,
       "added": "2026-12-03"
+    },
+    {
+      "slug": "build-physical-fitness-endurance-andy-galpin-huberman-essentials",
+      "title": "Essentials: How to Build Physical Fitness & Endurance | Dr. Andy Galpin",
+      "video_id": "69dViygYEyI",
+      "platform": "youtube",
+      "url": "https://youtu.be/69dViygYEyI",
+      "duration_min": 38,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-04",
+      "created": "2026-12-04",
+      "section": "performance",
+      "tags": [
+        "fitness",
+        "endurance",
+        "cardio",
+        "huberman-lab"
+      ],
+      "keywords": [
+        "fitness",
+        "endurance",
+        "cardio",
+        "huberman-lab",
+        "huberman lab",
+        "andrew huberman",
+        "Air-Bike Twenty-Second Sprints",
+        "Anaerobic Capacity Intervals",
+        "Exercise Snacks",
+        "Galpin Weekly Endurance Protocol",
+        "Match-the-Distance Interval Game"
+      ],
+      "summary": "In this Huberman Lab Essentials episode andrew huberman and andy galpin lay out a full endurance plan that takes about two hours a week. It starts with exercise snacks (exercise snacks): office workers who ran up about 60 stairs (around 20 seconds) every four hours, three times a week for six weeks, measurably improved VO2 max and work productivity. The mode doesn't matter; what matters is getting your heart rate up hard a few times a day.\n\nFor anaerobic capacity (anaerobic capacity intervals), pick a movement you are confident in and that has little eccentric load (air bike, rower, swimming, uphill running; no downhill), and make each bout truly all-out. The common mistake is 20/10 for 40 rounds, which ends up neither high nor low intensity. Options: 30 s on/30 s off for at least four rounds; 20 s on/40 s off for six to eight; one-minute efforts with one to three minutes rest for four to six rounds. Start the next round when you are back to nasal-only breathing plus about 30 seconds, not when you hit a heart-rate target. Aim for about 5 to 6 minutes of all-out work a week, once or twice a week; more than three or four days risks hormone and sleep problems. Progress by about 5% more work per week or one added round. Galpin also shares Kenny Kane's match-the-distance game (match the distance interval game): two minutes for maximum distance, rest two minutes, cover the same distance however long it takes, rest, then try to beat the first distance in that new time.\n\nMaximum aerobic output means 5 to 15 minutes at the highest sustainable intensity (for example a one-mile test, or 800 m and mile repeats), done once or twice a week with no pauses or equipment changes. Add about 40% of training time as support work below 85% of max heart rate but harder than zone 2, plus long sessions of 30 minutes to two hours. For a race, put about 70% of work into event-specific tempo and split the rest between short bursts and a VO2 max day. VO2 max is one of the strongest predictors of how long you live (Galpin Weekly Endurance Protocol).",
+      "key_insights": [
+        "Exercise snacks work: about 20 seconds of stair running every few hours, three times a week, raised VO2 max in six weeks.",
+        "Make high-intensity intervals truly all-out; 20/10 for 40 rounds becomes moderate work that misses both ends.",
+        "Use a high rest-to-work ratio (20 s on/40 s off) to keep each burst near 100%.",
+        "Start the next round when you are back to nasal-only breathing plus about 30 seconds, not at a heart-rate number.",
+        "About 5 to 6 minutes of all-out work a week across one or two sessions covers anaerobic capacity.",
+        "Pick concentric-dominant, familiar movements (air bike, rower, uphill) for hard intervals; avoid downhill running.",
+        "Progress by about 5% more work a week, or by adding one round a week up to six to eight."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "air-bike-twenty-second-sprints",
+          "title": "Air-Bike Twenty-Second Sprints",
+          "e": "🚴"
+        },
+        {
+          "slug": "anaerobic-capacity-intervals",
+          "title": "Anaerobic Capacity Intervals"
+        },
+        {
+          "slug": "exercise-snacks",
+          "title": "Exercise Snacks"
+        },
+        {
+          "slug": "galpin-weekly-endurance-protocol",
+          "title": "Galpin Weekly Endurance Protocol",
+          "e": "🏃"
+        },
+        {
+          "slug": "match-the-distance-interval-game",
+          "title": "Match-the-Distance Interval Game"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-04"
+    },
+    {
+      "slug": "coding-agent-harness-from-empty-loop-tejas-kumar-ibm",
+      "title": "Build a Coding Agent Harness From an Empty Loop — Tejas Kumar, IBM",
+      "video_id": "hUCn9ZnXujQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/hUCn9ZnXujQ",
+      "duration_min": 62,
+      "creator": "ai-engineer",
+      "updated": "2026-12-04",
+      "created": "2026-12-04",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "harness",
+        "agentic-coding",
+        "context-engineering"
+      ],
+      "keywords": [
+        "agents",
+        "harness",
+        "agentic-coding",
+        "context-engineering",
+        "agentic coding",
+        "context engineering",
+        "ai engineer",
+        "Auto-Compaction Threshold",
+        "Budget and Gate Guardrails",
+        "Harness-Owned Agent Loop",
+        "Prompt Caching",
+        "Three-Part Agent Harness"
+      ],
+      "summary": "tejas kumar, who does AI research and development at ibm (the Bob coding agent and the Granite models), live-codes a coding agent harness in TypeScript starting from a ten-line while(true) loop: ask the user, push the message, call the model, print the reply. Without a harness a model forgets (the 'canary' trick shows when: ask it to start every reply with a token and watch when it stops), runs away in costly loops, and doesn't ask permission before destructive actions. Harnesses are domain-specific: coding, computer-use and fintech harnesses each need their own tools and rules. In his words, the model only generates language and the harness does everything else.\n\nIn March he listed six harness parts; now he says three are enough (three part agent harness): tools, context primitives and guardrails. He adds a read-file tool, then turns single tools into a tool set looked up by name. Guardrails come in two kinds (budget and gate guardrails): a usage budget (at most 25 steps and 300k tokens per task) and an ask-first gate for dangerous tools. When the user says no, the tool result tells the model 'the person said no, ask them what to do instead', which he calls agent experience.\n\nContext management comes last (auto compaction threshold): cap how many tokens one tool result may add, use ephemeral prompt caching so each turn only processes the new tokens (Prompt Caching), and auto-compact around 90k tokens, below the price jump past 100k. His takeaways: you don't always need a bigger model, because a good harness let GPT-3.5 Turbo match a frontier model on his earlier demo; you can build your own harness; and the next step is software factories and a 'super harness' that picks or creates sub-harnesses.",
+      "key_insights": [
+        "A model only generates language; the harness runs tools, manages context and enforces guardrails.",
+        "Without a harness a model forgets, runs away in costly loops and acts without asking permission.",
+        "Today's harness has three parts: tools (a named tool set), context primitives and guardrails.",
+        "Two guardrails cover most risk: a usage budget (steps and tokens per task) and an ask-first gate on dangerous tools.",
+        "Cap tool-result size, cache the conversation prefix and auto-compact before the next price tier (about 90k tokens).",
+        "A well-built harness can make a cheap model match a frontier one on the same task."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "auto-compaction-threshold",
+          "title": "Auto-Compaction Threshold"
+        },
+        {
+          "slug": "budget-and-gate-guardrails",
+          "title": "Budget and Gate Guardrails"
+        },
+        {
+          "slug": "harness-owned-agent-loop",
+          "title": "Harness-Owned Agent Loop",
+          "e": "🧭"
+        },
+        {
+          "slug": "prompt-caching",
+          "title": "Prompt Caching",
+          "e": "💾"
+        },
+        {
+          "slug": "three-part-agent-harness",
+          "title": "Three-Part Agent Harness"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-04"
+    },
+    {
+      "slug": "great-ai-reckoning-predictions-michael-cembalest-doac",
+      "title": "He Made 12 Predictions, Most Came True: Prepare For The Great AI Reckoning! | Michael Cembalest",
+      "video_id": "H09zz0PMOIQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/H09zz0PMOIQ",
+      "duration_min": 119,
+      "creator": "the-diary-of-a-ceo",
+      "updated": "2026-12-04",
+      "created": "2026-12-04",
+      "section": "build",
+      "tags": [
+        "money",
+        "investing",
+        "ai-economy",
+        "markets"
+      ],
+      "keywords": [
+        "money",
+        "investing",
+        "ai-economy",
+        "markets",
+        "ai economy",
+        "the diary of a ceo",
+        "AI Capex Recession Dependency",
+        "AI Investment Bubble",
+        "Cash Over Bonds on a Flat Curve",
+        "Debt-Financed AI Capex",
+        "Security and Resilience Investing"
+      ],
+      "summary": "steven bartlett talks with michael cembalest, chairman of market and investment strategy at jpmorgan chase (38 years at the bank), about his predictions for 2027. His main worry is the AI capital spending boom, the biggest since the 1880s railroads: tech capex has passed its 1999 share of GDP and made up about a third of recent GDP growth. For the first few years the hyperscalers paid for it from their own free cash flow, but in recent months they have started borrowing other people's money through bonds, private credit and off-balance-sheet structures (debt financed ai capex). That raises the cost of capital for everyone, credit spreads keep widening, and 'every bad thing I've ever seen comes out of some kind of debt problem'. By the recording the S&P had fallen about 12%, chips and hyperscalers about 40% and neoclouds about 70%. Unlike 2001, when 95% of the fiber laid was unlit, data-center vacancy is about 1%, so the risk is the speed and the debt rather than idle capacity (AI Investment Bubble, ai capex recession dependency).\n\nOn jobs, he points to MIT and Stanford research showing young graduates in AI-exposed roles already face a harder market, and expects that youth unemployment will force political responses. He thinks AI will move fastest where mistakes are cheap and can be fixed (claims processing, legal drafts) and slowest where errors are catastrophic (air traffic control, mammograms). He adds that enterprises are replacing only a handful of vendors with vibe-coded tools.\n\nHis positioning for 2027: AI stocks recover but grow more slowly, so a typical investor about 80% exposed to AI should cut toward 50%. The money should go into security and resilience investing (security and resilience investing: defense, aerospace, shipbuilding, agriculture, pharmaceutical ingredients, the power grid) and into the 'picks and shovels' of AI power (turbines, fuel cells, grid equipment). He also likes healthcare stocks and the US dollar. He is bearish on Europe versus the US, on prediction markets and sports betting, and on long bonds (cash over bonds flat curve). Buying after a 15% market drop has usually been a good entry point. His career advice is to learn AI tools and Python, and he still reads 1,500 to 2,000 pages of research a week.",
+      "key_insights": [
+        "When the most profitable companies switch from funding capex with their own cash flow to borrowing, the risk profile of the whole market changes.",
+        "Data centers are about 1% vacant, so this boom's risk is debt and speed, not unused capacity like 2001's unlit fiber.",
+        "AI adoption moves fastest where mistakes are cheap and fixable, and slowest where errors are catastrophic.",
+        "Investors heavy in AI (about 80%) should trim toward 50% and add security-and-resilience sectors, healthcare and AI power equipment.",
+        "With a flat yield curve, hold cash equivalents (money market funds, deposits) rather than extending into long bonds.",
+        "Rule of thumb: buying after a roughly 15% market decline has usually been a good entry point.",
+        "For white-collar careers, learning AI tools and Python is now a precondition, not an extra."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-capex-recession-dependency",
+          "title": "AI Capex Recession Dependency"
+        },
+        {
+          "slug": "ai-investment-bubble",
+          "title": "AI Investment Bubble",
+          "e": "🫧"
+        },
+        {
+          "slug": "cash-over-bonds-flat-curve",
+          "title": "Cash Over Bonds on a Flat Curve"
+        },
+        {
+          "slug": "debt-financed-ai-capex",
+          "title": "Debt-Financed AI Capex"
+        },
+        {
+          "slug": "security-and-resilience-investing",
+          "title": "Security and Resilience Investing"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-04"
+    },
+    {
+      "slug": "quick-thinker-conversation-five-games-gary-ware-vanessa-van-edwards",
+      "title": "How to Be a Quick Thinker in Conversation (5 Games) | with Gary Ware",
+      "video_id": "0HoDP4OTIDc",
+      "platform": "youtube",
+      "url": "https://youtu.be/0HoDP4OTIDc",
+      "duration_min": 21,
+      "creator": "vanessa-van-edwards",
+      "updated": "2026-12-04",
+      "created": "2026-12-04",
+      "section": "relationships",
+      "tags": [
+        "communication",
+        "conversation",
+        "improv",
+        "speaking"
+      ],
+      "keywords": [
+        "communication",
+        "conversation",
+        "improv",
+        "speaking",
+        "vanessa van edwards",
+        "Freeze Means You Care",
+        "Improv Conversation Warm-Up Games",
+        "Playfulness in Communication"
+      ],
+      "summary": "vanessa van edwards brings on play expert and corporate facilitator gary ware (author of *Playful Rebellion*) to fix what she calls a 'cold brain': moving straight from intense solo work, or from talking to AI, into talking with people. The brain is a muscle, so warm it up first. They play five unscripted games (improv conversation warmup games): Quick, Quick, Quick ('name three _') before a meeting, to loosen up and practice receiving a curveball; Take Me There before a date, where a random object or trigger word prompts a real one-minute story with setup, challenge, surprise and resolution; One Up, where everyone tops the last story on a theme without apologizing or qualifying, to practice confident delivery; Convergence, where two people each say a word and then try to land on the same bridging word, to practice getting on someone's wavelength; and Can I Guess?, breaking boring scripts by guessing someone's order, birth order or hometown before they answer.\n\nWare's improv rule is to make your partner look amazing: put yourself aside and echo what they say in your head instead of planning your reply. On mistakes (freeze means you care), the biggest adult conversation failure is freezing, not saying the wrong thing, and getting meta about the freeze makes it worse. Treat a freeze as a sign that you care, say 'ta-da', and remember the improv line that there are no mistakes, only gifts. Each game is a low-stakes social rep that builds the skill of being dynamic: playful, flexible, in sync and open in the moment (Playfulness in Communication).",
+      "key_insights": [
+        "Warm up a 'cold brain' before conversations, just like muscles before a run.",
+        "Quick, Quick, Quick ('name three _') primes you to take curveballs in meetings.",
+        "Take Me There: let a trigger word pull up a real one-minute story with setup, challenge, surprise and resolution.",
+        "One Up trains confident delivery: tell your story with energy and no apologizing or qualifying.",
+        "Convergence and 'Can I guess?' train getting in sync and breaking boring scripts.",
+        "Make your partner look amazing: echo them in your head instead of planning your reply.",
+        "Freezing means you care; name it lightly instead of getting meta about it."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "freeze-means-you-care",
+          "title": "Freeze Means You Care"
+        },
+        {
+          "slug": "improv-conversation-warmup-games",
+          "title": "Improv Conversation Warm-Up Games"
+        },
+        {
+          "slug": "playfulness-in-communication",
+          "title": "Playfulness in Communication",
+          "e": "🎈"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-04"
+    },
+    {
+      "slug": "should-this-merge-merge-risk-itamar-friedman-qodo",
+      "title": "Should This Merge? — Itamar Friedman, Qodo",
+      "video_id": "u97zh6Rx8to",
+      "platform": "youtube",
+      "url": "https://youtu.be/u97zh6Rx8to",
+      "duration_min": 12,
+      "creator": "ai-engineer",
+      "updated": "2026-12-04",
+      "created": "2026-12-04",
+      "section": "systems",
+      "tags": [
+        "agents",
+        "code-review",
+        "agentic-coding",
+        "software-factory"
+      ],
+      "keywords": [
+        "agents",
+        "code-review",
+        "agentic-coding",
+        "software-factory",
+        "code review",
+        "agentic coding",
+        "software factory",
+        "ai engineer",
+        "Merge Risk Three Axes",
+        "One-Way vs Two-Way Door Merges",
+        "Risk-Tiered Agent Controls",
+        "Three-Lane Merge Policy"
+      ],
+      "summary": "itamar friedman, CEO of qodo, says AI coding tools now break one task into many parallel PRs across several repos, so human review is the bottleneck. AI code review tools list findings (what is wrong), but to automate approval a reviewer also has to answer a different question: should this merge? That means estimating merge risk: can it be reverted, what are the failure modes, and how bad is it if it goes wrong.\n\nHe splits merge risk into three orthogonal axes (merge risk three axes): potential damage (a shared transactions library is worse than a docs change), blast radius (which user stories and components the change can reach, implicitly), and behavioral complexity (algorithm, concurrency or ordering changes, which is not the same as size). Whether it is a one-way or two-way door feeds the damage call (one way vs two way door merges). A plain label is not enough: the reviewer should write a short senior-reviewer note (overall risk, one sentence per axis, what to do next), link to the evidence, and give an agent a prompt to lower the risk before re-scoring it.\n\nThe estimate drives three lanes (three lane merge policy): low risk is auto-approved (even 30% of PRs in that lane lifts throughput a lot), medium gets a human reviewer, and high gets review of the PR, the work package and even the spec and plan. Unknown counts as high. Score the whole work package as well as each PR, keep the merge-risk check as a separate, re-runnable step, and don't let the coding agent grade its own merge risk in the same session, because models tend to agree with themselves. Merge risk is one signal among others (were findings addressed, security checks). The talk ends with a demo of Qodo's merge-risk panel.",
+      "key_insights": [
+        "Findings say what is wrong; merge risk says whether it is safe to merge. Automating review needs both.",
+        "Score merge risk on three orthogonal axes: potential damage, blast radius and behavioral complexity, and remember size is not complexity.",
+        "Give a senior-reviewer note (one sentence per axis plus next step), not just a label, and include a prompt an agent can use to lower the risk.",
+        "Use three lanes: low risk auto-approves, medium gets a human, high gets PR, work-package and spec review. Treat unknown as high risk.",
+        "Keep the merge-risk estimate a separate, re-runnable step, score the work package too, and don't let the agent that wrote the code grade it in the same session."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "merge-risk-three-axes",
+          "title": "Merge Risk Three Axes"
+        },
+        {
+          "slug": "one-way-vs-two-way-door-merges",
+          "title": "One-Way vs Two-Way Door Merges"
+        },
+        {
+          "slug": "risk-tiered-agent-controls",
+          "title": "Risk-Tiered Agent Controls",
+          "e": "🚦"
+        },
+        {
+          "slug": "three-lane-merge-policy",
+          "title": "Three-Lane Merge Policy"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-04"
     }
   ]
 }

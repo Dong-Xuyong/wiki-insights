@@ -1,0 +1,80 @@
+{
+  "slug": "great-ai-reckoning-predictions-michael-cembalest-doac",
+  "sections": [
+    {
+      "title": "The AI capex boom",
+      "items": [
+        {
+          "e": "🚂",
+          "q": "How big is the AI capital spending boom by historical standards?",
+          "a": "The biggest **since the 1880s railroads**, about **a third of recent US GDP growth**, and past the 1999 tech peak as a share of GDP."
+        },
+        {
+          "e": "💳",
+          "q": "What changed in how hyperscalers pay for AI?",
+          "a": "They moved from **their own free cash flow** to **other people's money** (bonds, private credit, off-balance-sheet deals)."
+        },
+        {
+          "e": "📉",
+          "q": "Why do widening credit spreads matter?",
+          "a": "They are the **corporate version of rising card rates**: they cut profits and **raise the cost of capital** for every other sector."
+        },
+        {
+          "e": "🏢",
+          "q": "How is this boom different from the 2001 fiber bust?",
+          "a": "In 2001 **95% of fiber was unlit**; data centers are about **1% vacant**, so the risk is **debt and speed**, not idle capacity."
+        }
+      ]
+    },
+    {
+      "title": "Jobs and adoption",
+      "items": [
+        {
+          "e": "🎓",
+          "q": "Who is AI already hurting in the job market?",
+          "a": "**Young college graduates in AI-exposed roles**, according to **MIT and Stanford** labor research."
+        },
+        {
+          "e": "✈️",
+          "q": "Where will AI adoption move slowest?",
+          "a": "Where **mistakes are catastrophic**, like **air traffic control and mammograms**; it moves fastest where errors are **cheap and fixable**."
+        },
+        {
+          "e": "🐍",
+          "q": "What career advice does Cembalest give for white-collar jobs?",
+          "a": "**Learn AI tools, vibe coding and Python**, and be the one **using them rather than replaced by them**."
+        }
+      ]
+    },
+    {
+      "title": "Positioning for 2027",
+      "items": [
+        {
+          "e": "⚖️",
+          "q": "How should an investor heavy in AI stocks rebalance?",
+          "a": "Trim from about **80% AI exposure toward 50%** and diversify into other themes."
+        },
+        {
+          "e": "🛡️",
+          "q": "What is security and resilience investing?",
+          "a": "Sectors behind the supply-chain rebuild: **defense, aerospace, shipbuilding, agriculture, drug ingredients and the power grid**."
+        },
+        {
+          "e": "💵",
+          "q": "Why does he prefer cash over bonds right now?",
+          "a": "With a **flat yield curve** you aren't paid to lend longer, so **money market funds and deposits** beat long bonds."
+        },
+        {
+          "e": "📊",
+          "q": "What entry-point rule of thumb does he give?",
+          "a": "Buying after the market has **fallen about 15%** has usually been a **good entry point** in any cycle."
+        },
+        {
+          "e": "🎰",
+          "q": "What is on his bearish list?",
+          "a": "**Europe versus the US**, **prediction markets and sports betting**, and **long-duration bonds**."
+        }
+      ]
+    }
+  ]
+}

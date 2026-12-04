@@ -1,0 +1,80 @@
+{
+  "slug": "build-physical-fitness-endurance-andy-galpin-huberman-essentials",
+  "sections": [
+    {
+      "title": "Exercise snacks",
+      "items": [
+        {
+          "e": "🪜",
+          "q": "What did the office stair-sprint studies find?",
+          "a": "About **20 seconds of stair running every 4 hours**, 3 times a week for 6 weeks, **raised VO2 max** and work productivity."
+        },
+        {
+          "e": "🤸",
+          "q": "Does the exercise mode matter for exercise snacks?",
+          "a": "No: stairs, jumping jacks or an air bike all work; what matters is **getting your heart rate up hard** a few times a day."
+        }
+      ]
+    },
+    {
+      "title": "Anaerobic capacity",
+      "items": [
+        {
+          "e": "🚴",
+          "q": "Which exercises are best for all-out intervals?",
+          "a": "Ones you're **confident in** with **little eccentric load**: air bike, rower, swimming, **uphill running**; never downhill."
+        },
+        {
+          "e": "⚠️",
+          "q": "What's wrong with 20 seconds on, 10 off for 40 rounds?",
+          "a": "You **can't really go all-out**, so it becomes **moderate work** that misses both the high and low adaptations."
+        },
+        {
+          "e": "⏱️",
+          "q": "What rest ratio keeps 20-second bursts near 100%?",
+          "a": "**20 s on, 40 s off** for **6 to 8 rounds**; the extra rest keeps each burst high quality."
+        },
+        {
+          "e": "👃",
+          "q": "When should the next round start?",
+          "a": "When you're back to **nasal-only breathing** plus about **30 seconds**, not at a heart-rate target."
+        },
+        {
+          "e": "📅",
+          "q": "How much all-out work per week covers anaerobic capacity?",
+          "a": "About **5 to 6 minutes a week** over **one or two sessions**; more than 3-4 days risks hormone and sleep problems."
+        },
+        {
+          "e": "📈",
+          "q": "How should you progress these intervals?",
+          "a": "Add about **5% more work each week**, or **add one round a week** up to 6-8."
+        }
+      ]
+    },
+    {
+      "title": "Aerobic output and planning",
+      "items": [
+        {
+          "e": "🎯",
+          "q": "How does the match-the-distance game work?",
+          "a": "Go max distance in **2 min**, then **match that distance** however long it takes, then **beat round 1's distance** in round 2's time."
+        },
+        {
+          "e": "🏃",
+          "q": "What trains maximum aerobic output?",
+          "a": "**5 to 15 minutes** at the highest sustainable pace, like a **one-mile test** or 800 m repeats, **once or twice a week**."
+        },
+        {
+          "e": "🧱",
+          "q": "What support work goes with max aerobic sessions?",
+          "a": "About **40% of training time** below 85% of max heart rate but **harder than zone 2**, plus long 30-120 min sessions."
+        },
+        {
+          "e": "🫀",
+          "q": "Why does VO2 max matter beyond performance?",
+          "a": "It's one of the **strongest predictors of how long you live**."
+        }
+      ]
+    }
+  ]
+}

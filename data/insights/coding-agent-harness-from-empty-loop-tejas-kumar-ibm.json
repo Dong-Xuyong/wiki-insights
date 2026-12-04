@@ -1,0 +1,80 @@
+{
+  "slug": "coding-agent-harness-from-empty-loop-tejas-kumar-ibm",
+  "sections": [
+    {
+      "title": "What a harness is",
+      "items": [
+        {
+          "e": "🔁",
+          "q": "What is the simplest possible agent 'harness'?",
+          "a": "A **while(true) loop**: ask the user, **push the message**, call the model, print the reply, repeat."
+        },
+        {
+          "e": "🐤",
+          "q": "What is the canary technique?",
+          "a": "Tell the model to **start every reply with a token**; when it **stops doing so**, it is losing context."
+        },
+        {
+          "e": "🐕",
+          "q": "What three failures does a model show without a harness?",
+          "a": "It **forgets**, it **runs away** in costly loops, and it **acts without asking permission**."
+        },
+        {
+          "e": "🧭",
+          "q": "Why are harnesses domain-specific?",
+          "a": "Coding, computer-use and fintech agents need **different tools and rules**; the model only generates language and **the harness does everything else**."
+        }
+      ]
+    },
+    {
+      "title": "Tools and guardrails",
+      "items": [
+        {
+          "e": "🧰",
+          "q": "What three parts make up a harness today?",
+          "a": "**Tools**, **context primitives** and **guardrails**, down from six parts in Tejas Kumar's earlier talk."
+        },
+        {
+          "e": "🗃️",
+          "q": "How should a harness scale from one tool to many?",
+          "a": "Keep a **named tool set** and look tools up by name instead of **one if-statement per tool**."
+        },
+        {
+          "e": "💳",
+          "q": "What usage budget did Tejas Kumar set per task?",
+          "a": "At most **25 steps** and **300k tokens** per task, counted from zero at each invocation."
+        },
+        {
+          "e": "🙋",
+          "q": "How should a harness handle a refused dangerous tool call?",
+          "a": "Gate it with an **ask-first list**, and on refusal return 'the person said no, **ask them what to do instead**'."
+        }
+      ]
+    },
+    {
+      "title": "Context and cost",
+      "items": [
+        {
+          "e": "✂️",
+          "q": "Why cap the size of tool results?",
+          "a": "One tool can **dump a huge document** into context, so set a **maximum tokens per tool result**."
+        },
+        {
+          "e": "💾",
+          "q": "What does ephemeral cache control do?",
+          "a": "It **caches the conversation prefix** so each turn only processes **new tokens**, not the whole history again."
+        },
+        {
+          "e": "🗜️",
+          "q": "When should a harness auto-compact?",
+          "a": "Around **90k input tokens**, **below the price jump** past 100k, rather than waiting for the full window."
+        },
+        {
+          "e": "🏎️",
+          "q": "Do you always need a bigger model?",
+          "a": "No: with a **well-built harness** a cheap model like **GPT-3.5 Turbo matched a frontier model** in his earlier demo."
+        }
+      ]
+    }
+  ]
+}

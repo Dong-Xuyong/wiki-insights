@@ -1,0 +1,75 @@
+{
+  "slug": "should-this-merge-merge-risk-itamar-friedman-qodo",
+  "sections": [
+    {
+      "title": "Why findings aren't enough",
+      "items": [
+        {
+          "e": "🚧",
+          "q": "Why is human PR review now the bottleneck?",
+          "a": "Agents split one task into **many parallel PRs across repos**, so humans reviewing every one makes **review SLAs keep getting worse**."
+        },
+        {
+          "e": "🔎",
+          "q": "How is 'should this merge?' different from code review findings?",
+          "a": "Findings say **what is wrong**; merge risk asks **whether it is safe to merge**: can it be reverted, how it can fail and **how bad that would be**."
+        },
+        {
+          "e": "↩️",
+          "q": "Why are PRs still a useful unit when agents ship whole work packages?",
+          "a": "Small PRs let you **revert, recover and blame** the exact change that caused a problem."
+        }
+      ]
+    },
+    {
+      "title": "The three axes",
+      "items": [
+        {
+          "e": "💥",
+          "q": "What does the potential-damage axis capture?",
+          "a": "**Business criticality**: a change to a **shared transactions library** is worse than a docs edit, and one-way doors like **database migrations** score higher."
+        },
+        {
+          "e": "📡",
+          "q": "What is blast radius in merge risk?",
+          "a": "The **reach** of a change: which **user stories and components** it can affect, **implicitly** as well as directly."
+        },
+        {
+          "e": "🌀",
+          "q": "Why score behavioral complexity separately from PR size?",
+          "a": "**Size isn't complexity**: a small **concurrency or ordering change** can be hard for both humans and AI to reason about."
+        },
+        {
+          "e": "📝",
+          "q": "What should a merge-risk report look like?",
+          "a": "An overall level plus **one sentence per axis** and a next step, **linked evidence**, and a **prompt an agent can use to lower the risk**."
+        }
+      ]
+    },
+    {
+      "title": "Lanes and policy",
+      "items": [
+        {
+          "e": "🚦",
+          "q": "What are the three merge lanes?",
+          "a": "**Low risk auto-approves**, **medium gets a human reviewer**, and **high gets PR, work-package and spec review**."
+        },
+        {
+          "e": "📈",
+          "q": "Why is even a 30% auto-approve lane worth it?",
+          "a": "That lane has **very high throughput**, so moving even a third of PRs into it **lifts overall delivery** a lot."
+        },
+        {
+          "e": "❓",
+          "q": "How should an unknown merge risk be treated?",
+          "a": "**Treat unknown as high risk**; don't let missing signals slip a PR into the auto-approve lane."
+        },
+        {
+          "e": "🪞",
+          "q": "Why shouldn't the coding agent score its own merge risk?",
+          "a": "In the same session models **tend to agree with themselves**, so run the estimate as a **separate, re-runnable step**."
+        }
+      ]
+    }
+  ]
+}
