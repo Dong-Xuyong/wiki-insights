@@ -1,0 +1,75 @@
+{
+  "slug": "stop-prompting-start-delegating-factory-workstreams",
+  "sections": [
+    {
+      "title": "The orchestrator",
+      "items": [
+        {
+          "e": "🧑‍💼",
+          "q": "What is a Factory Workstream?",
+          "a": "A chat with an **orchestrator** that acts like an **engineering manager**: it breaks down the goal, splits PRs and **delegates to agents**."
+        },
+        {
+          "e": "🎯",
+          "q": "How prescriptive should your first prompt be?",
+          "a": "**Less is better**: give a direction and guardrails, and let the agents reach their own approach rather than your **biases**."
+        },
+        {
+          "e": "🧰",
+          "q": "What are the main Workstream use cases?",
+          "a": "A **development partner**, vulnerability and bug **automations**, **migrations**, **auto-research** on a metric, personal review workflows and custom setups."
+        },
+        {
+          "e": "💼",
+          "q": "Do non-engineers use it?",
+          "a": "Yes: sales keeps **one workstream per account**, and Factory's finance head is its **second-highest token spender**."
+        }
+      ]
+    },
+    {
+      "title": "Building blocks",
+      "items": [
+        {
+          "e": "📁",
+          "q": "What is the shared file system for?",
+          "a": "A **source of truth** for plans, PRDs, handoffs and **learned preferences**, so you never repeat your taste to the agents."
+        },
+        {
+          "e": "⏰",
+          "q": "What do automations do in a Workstream?",
+          "a": "Cron or webhook triggers **wake agents**: check PRs hourly, **fix merge conflicts**, merge approved PRs, compare code to the spec daily."
+        },
+        {
+          "e": "🚥",
+          "q": "Why does Dex cap open PRs at two?",
+          "a": "Ten or more open PRs were **thrashing the review bots**; a **WIP cap** promotes the next draft only when one merges."
+        },
+        {
+          "e": "☁️",
+          "q": "When do cloud sandboxes beat git worktrees?",
+          "a": "Past **30-50 agents**, or when services **bind ports** and agents start killing each other's processes."
+        }
+      ]
+    },
+    {
+      "title": "Reviewing the output",
+      "items": [
+        {
+          "e": "🧾",
+          "q": "What is Factory's PR walkthrough?",
+          "a": "The diff regrouped into **product change**, **code architecture** and a **semantic diff** in reading order, plus a **validation video** for UI work."
+        },
+        {
+          "e": "🔁",
+          "q": "How do you stop repeating the same review comment?",
+          "a": "Log patterns in a detection file and let an automation turn them into **skills and Oxlint rules**, a **self-improving loop**."
+        },
+        {
+          "e": "⚖️",
+          "q": "Is AI code review enough?",
+          "a": "No: linters and AI review are **necessary but not sufficient**; optimize for **human understanding** of the system."
+        }
+      ]
+    }
+  ]
+}

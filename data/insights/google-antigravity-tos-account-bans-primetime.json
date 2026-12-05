@@ -1,0 +1,70 @@
+{
+  "slug": "google-antigravity-tos-account-bans-primetime",
+  "sections": [
+    {
+      "title": "What happened",
+      "items": [
+        {
+          "e": "🏆",
+          "q": "What milestone did Google hit in late November 2026?",
+          "a": "Google's models **passed Anthropic in OpenRouter token usage** for the first time, on 29 November."
+        },
+        {
+          "e": "🚫",
+          "q": "Why were developers losing their Google accounts?",
+          "a": "Starting Antigravity on a **dormant account** tripped an **automated security signal**, and the ban took the whole Google account with it."
+        },
+        {
+          "e": "🗣️",
+          "q": "What does Prime dislike about Google's response?",
+          "a": "The **corporate wording**: calling it a security signal instead of saying **'we screwed up'** and revisiting automated bans."
+        }
+      ]
+    },
+    {
+      "title": "The new terms",
+      "items": [
+        {
+          "e": "✅",
+          "q": "What does Antigravity now allow?",
+          "a": "Running the **unmodified harness** through supported interfaces: an ACP-wrapped UI, a **tool or sub-agent call** from another harness, or the **headless CLI**."
+        },
+        {
+          "e": "⛔",
+          "q": "What does Antigravity still ban?",
+          "a": "Using its **OAuth tokens directly** in third-party tools, using the harness as a **raw model proxy**, and **sharing or reselling** a subscription."
+        },
+        {
+          "e": "🔄",
+          "q": "How quickly did the rules change?",
+          "a": "The headless `agy -p` flag could **get you banned** one week and was **explicitly allowed** the next."
+        },
+        {
+          "e": "📧",
+          "q": "How do you delete your stored Antigravity interactions?",
+          "a": "By **emailing support**, which Prime mocks; he'd rather have **a checkbox**."
+        }
+      ]
+    },
+    {
+      "title": "Takeaways",
+      "items": [
+        {
+          "e": "🧺",
+          "q": "Why is a single-account setup risky?",
+          "a": "When email, code and your channel hang off **one login**, one automated ban takes **everything** down."
+        },
+        {
+          "e": "💳",
+          "q": "What does Prime want labs to do?",
+          "a": "Treat a subscription as **a block of usage** with open endpoints: 'sell a subscription, **let people use it**, collect the money.'"
+        },
+        {
+          "e": "🔒",
+          "q": "Is Google alone in this?",
+          "a": "No: **Anthropic does the same**, restricting subscription tokens to its own harness."
+        }
+      ]
+    }
+  ]
+}

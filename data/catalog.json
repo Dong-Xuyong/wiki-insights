@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 575,
-  "insightsCount": 562,
-  "conceptCount": 3716,
+  "videoCount": 580,
+  "insightsCount": 567,
+  "conceptCount": 3737,
   "sections": [
     {
       "id": "architecture",
@@ -52,9 +52,9 @@
   ],
   "sectionCounts": {
     "architecture": 7,
-    "agents": 158,
+    "agents": 162,
     "systems": 35,
-    "build": 67,
+    "build": 68,
     "human": 29,
     "performance": 70,
     "mind": 48,
@@ -44774,6 +44774,319 @@
       ],
       "conceptCount": 4,
       "added": "2026-12-04"
+    },
+    {
+      "slug": "28-businesses-37-years-lessons-simon-squibb",
+      "title": "58 Minutes To Understand Business For The Rest Of Your Life",
+      "video_id": "O90qd95CE0s",
+      "platform": "youtube",
+      "url": "https://youtu.be/O90qd95CE0s",
+      "duration_min": 59,
+      "creator": "simon-squibb",
+      "updated": "2026-12-05",
+      "created": "2026-12-05",
+      "section": "build",
+      "tags": [
+        "entrepreneurship",
+        "business",
+        "failure",
+        "money"
+      ],
+      "keywords": [
+        "entrepreneurship",
+        "business",
+        "failure",
+        "money",
+        "simon squibb",
+        "Business Evolution, Not Failure",
+        "Co-Founder Selection",
+        "Deposit-Funded Cash Flow",
+        "Own Your Supply",
+        "Purpose-Driven Business"
+      ],
+      "summary": "simon squibb walks through 28 businesses in 37 years and one lesson from each. At 15 and homeless he started SOS Gardening by knocking on doors: the first house said yes, the next ones said no (keep going until you get a yes), and it died in winter because he hadn't planned ahead. He sold Accommodation Express (1996) too early for about £80,000 of status and security, missing what became the online hotel-booking market. A Hong Kong courier business worked but he quit because he didn't enjoy the clients or the commoditised work.\n\nFluid, the design agency he ran for 16 years with co-founder Helen Griffiths (later his wife), was the most enjoyable: the right co-founder with the same values and different skills (Co-Founder Selection), and a mission to protect under-charging creatives from bullying clients (Purpose-Driven Business). It sold to PwC after he hired a CEO and partnered with them. Coaster Ads (ads on bar coasters) made nearly £2M in year one with no capital because clients paid 50% upfront to cover production and the rest after placement (deposit funded cash flow). PrintingHK failed because he didn't own the supply: printers could refuse or double prices (own your supply). HotelCity lost hundreds of thousands on one Orient Express booking because he didn't understand the industry's cancellation terms. Fluid UK failed on culture once his brother ran it without the founding values. Several ad and venue businesses stopped because there was no mission beyond money, and a peer-to-peer equity idea ended when he was warned it risked prosecution.\n\nLater ventures show evolution rather than failure (business evolution not failure): the Meta entrepreneur club in Hong Kong lost money as staff and rent costs crept up; the Good Luck Club podcast (150 episodes, unprofitable) became the Purposeful Project (still too uneasy about making money; a £60,000 GoDaddy deal he didn't know how to price), then Help Bank (2023), which is profitable through sponsorship and affiliates while help stays free, soon renamed Dream. The Bizzy's sweets brand flopped (sweets sell at point of sale, not online) and evolved into Dream Brew coffee. His closing lesson: you sometimes have to fail to succeed, and how a business starts isn't how it ends.",
+      "key_insights": [
+        "Pitch with nothing and expect several nos before a yes; plan for seasonality before it kills your income.",
+        "Collect a deposit that covers production (Squibb took 50% upfront) so a business can grow without starting capital.",
+        "If you don't own the supply or production, your suppliers control your price and delivery.",
+        "Don't buy or run a business in an industry you don't understand; learn its standard terms first.",
+        "A mission beyond money keeps you going through the pain; without one, he quit even profitable businesses.",
+        "Evolving a business can look like failure; keep the content and community going while the model changes."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "business-evolution-not-failure",
+          "title": "Business Evolution, Not Failure"
+        },
+        {
+          "slug": "co-founder-selection",
+          "title": "Co-Founder Selection",
+          "e": "⚖️"
+        },
+        {
+          "slug": "deposit-funded-cash-flow",
+          "title": "Deposit-Funded Cash Flow"
+        },
+        {
+          "slug": "own-your-supply",
+          "title": "Own Your Supply"
+        },
+        {
+          "slug": "purpose-driven-business",
+          "title": "Purpose-Driven Business",
+          "e": "🎯"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-05"
+    },
+    {
+      "slug": "amazon-ergo-open-weight-coding-model-fireship",
+      "title": "I tried Amazon's new open-weight model... can it beat China?",
+      "video_id": "jB7dhzsucMs",
+      "platform": "youtube",
+      "url": "https://youtu.be/jB7dhzsucMs",
+      "duration_min": 6,
+      "creator": "fireship",
+      "updated": "2026-12-05",
+      "created": "2026-12-05",
+      "section": "agents",
+      "tags": [
+        "llm",
+        "open-weight",
+        "aws",
+        "benchmarks"
+      ],
+      "keywords": [
+        "llm",
+        "open-weight",
+        "aws",
+        "benchmarks",
+        "open weight",
+        "fireship",
+        "Benchmark Integrity Failures",
+        "Context Exhaust",
+        "Open-weight vs closed LLMs"
+      ],
+      "summary": "fireship's Code Report (4 December 2026) on amazon ergo, announced at AWS re:Invent by Amazon's head of AI and chips. Ergo is a 1.1 trillion parameter mixture-of-experts open-weight coding model with a 1M-token context window, text only, pitched as an American alternative to Chinese open models like moonshot ai's Kimi for companies whose compliance teams won't approve a Chinese vendor. On amazon web services Bedrock it costs $1 per million input tokens and $3 out and runs at over 400 tokens per second on Trainium 3 chips.\n\nThe benchmarks are weak. Amazon's headline is an internal \"FMR bench\" (Ergo 65 vs Kimi K3.1 Pro 59) that nobody else can run, a \"trust me bro\" benchmark (Benchmark Integrity Failures); on public benchmarks Kimi won eight of nine. In Fireship's own test (Codex pointed at Ergo via OpenRouter, \"build a realistic 3D horse in three.js\"), Ergo took 10.5 minutes and about $1 and produced a boneless pile of spheres, last on his informal leaderboard.\n\nWhy give it away? The 626 GB of weights run best on AWS, and the license lets you fine-tune and ship products, but anyone selling API access to the model itself above $20M a year needs Amazon's written permission, so other clouds can't simply host it. The enterprise pitch is avoiding context exhaust (context exhaust): leaking source code and product plans to a model provider just by using its API, which self-hosted open weights avoid (Open-weight vs closed LLMs).",
+      "key_insights": [
+        "Treat a vendor's internal, non-reproducible benchmark as marketing; look at public benchmarks and your own task tests.",
+        "Open weights matter for enterprises mostly because of data control: self-hosting avoids 'context exhaust' to the provider.",
+        "Read the license: 'open weight' can still restrict who may sell API access to the model.",
+        "Price and speed (here $1/$3 per million tokens, 400+ tokens/s) don't make up for weak coding quality on real tasks.",
+        "A text-only model can't check visual output well; it had to turn screenshots into ASCII art to 'see' its horse."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "benchmark-integrity-failures",
+          "title": "Benchmark Integrity Failures",
+          "e": "🔑"
+        },
+        {
+          "slug": "context-exhaust",
+          "title": "Context Exhaust"
+        },
+        {
+          "slug": "open-weight-vs-closed-llms",
+          "title": "Open-weight vs closed LLMs",
+          "e": "⚖️"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-05"
+    },
+    {
+      "slug": "fighting-slop-review-intent-ankit-jain-aviator",
+      "title": "Fighting Slop — Ankit Jain, Aviator",
+      "video_id": "Hs6nyeN5-bw",
+      "platform": "youtube",
+      "url": "https://youtu.be/Hs6nyeN5-bw",
+      "duration_min": 24,
+      "creator": "ai-engineer",
+      "updated": "2026-12-05",
+      "created": "2026-12-05",
+      "section": "agents",
+      "tags": [
+        "code-review",
+        "agents",
+        "guardrails",
+        "software-factory"
+      ],
+      "keywords": [
+        "code-review",
+        "agents",
+        "guardrails",
+        "software-factory",
+        "code review",
+        "software factory",
+        "ai engineer",
+        "Agent Corrections Become Lint Rules",
+        "Code Review Is Knowledge Sharing",
+        "Review Invariants",
+        "Six-Step Review Framework"
+      ],
+      "summary": "ankit jain of aviator reports a year of fighting review overload: his nine-engineer team went from about 100 to 400 merged PRs a week as code became mostly AI-written. Three attempts fell short. An AI reviewer found some bugs, but most bot comments were nice-to-haves, and the human comments left were about decisions, not bugs. Spec-driven development let them review specs instead of diffs, but specs went stale and nobody flagged drift. A self-review skill run before opening a PR found more than the bot, but they were still reading diffs and the findings died with the session.\n\nHis reframe (code review is knowledge sharing): a 2013 Microsoft study found 44% of engineers review to find bugs, but only 14% of comments are bugs. Review is mainly about building shared mental models, and humans are bad at line-by-line review (quality drops beyond ~400 lines; a median AI PR is now over 600). A diff says what changed, never why. Of 14 review threads he sampled, 8 were bug threads with only one real bug, 3 were repeated rules and 2 were real decisions.\n\nSo Aviator rebuilt review in six steps (six step review framework): Argue (a coding agent and a separate review agent with opposite goals argue before the PR exists, and every disagreement and its outcome is written down, including accepted risks and follow-ups); Capture intent and acceptance criteria from the session instead of maintaining full specs; Codify repeated comments into rules (review invariants: mining a year of comments gave 64 rules from 200 candidates, 19 later converted into deterministic AST-grep checks after a shadow-mode trial); Prove behavior with agent-gathered evidence (screenshots, request/response captures, test runs); Debate, where humans settle decisions agents couldn't and reopen ones they'd make differently; and Own: models can't own code, so humans own the rules and guardrails and keep their understanding of the system to avoid \"context debt\". Results a year later: median time to merge fell from 2.1 days to 3.4 hours, fewer review threads and fewer reverts.",
+      "key_insights": [
+        "Most review comments aren't bugs; reviews build shared mental models, so don't automate away the decision part.",
+        "Have a coding agent and a review agent with opposite goals argue before the PR, and log every disagreement and what was decided.",
+        "Capture intent (why) and acceptance criteria (how it should behave) from the session instead of writing specs you won't maintain.",
+        "Every comment your team repeats is a guardrail you haven't written: mine old comments into rules, then promote them to deterministic checks after shadow mode.",
+        "Give each rule a scope, verification, provenance and an owner, or it goes stale.",
+        "Humans should own the guardrails and keep understanding the system; that, not line-by-line reading, is the new review job."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-corrections-become-lint-rules",
+          "title": "Agent Corrections Become Lint Rules",
+          "e": "🔁"
+        },
+        {
+          "slug": "code-review-is-knowledge-sharing",
+          "title": "Code Review Is Knowledge Sharing"
+        },
+        {
+          "slug": "review-invariants",
+          "title": "Review Invariants"
+        },
+        {
+          "slug": "six-step-review-framework",
+          "title": "Six-Step Review Framework"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-05"
+    },
+    {
+      "slug": "google-antigravity-tos-account-bans-primetime",
+      "title": "People are losing Everything",
+      "video_id": "LB9xMieVSkQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/LB9xMieVSkQ",
+      "duration_min": 13,
+      "creator": "the-primetime",
+      "updated": "2026-12-05",
+      "created": "2026-12-05",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "google",
+        "terms-of-service",
+        "ai-tools"
+      ],
+      "keywords": [
+        "agents",
+        "google",
+        "terms-of-service",
+        "ai-tools",
+        "terms of service",
+        "ai tools",
+        "the primetime",
+        "Provider API Lockdown",
+        "Single Account Dependency Risk",
+        "Subscription Harness Wrap Rule"
+      ],
+      "summary": "the primetime reacts to the week google antigravity made news for the wrong reasons. Google's models (the \"Neon\" family) had just passed anthropic in OpenRouter token usage on 29 November, and in the same week developers had their whole Google accounts banned after using Antigravity. Google said one ban was an \"automated account security signal\" (a dormant account suddenly running Antigravity), not Antigravity use itself. Prime's point: when your email, YouTube channel and everything else hang off one Google login, an automated ban is serious (single account dependency risk), and corporate wording makes it worse.\n\nGoogle then rewrote the Antigravity terms (subscription harness wrap rule). Not allowed: using Antigravity OAuth tokens or entitlements directly in third-party tools, modifying or bypassing the runtime, using the harness as a raw model proxy for someone else's agent loop, and sharing, pooling or reselling a subscription. Allowed: running the unmodified harness through supported interfaces: wrapping it in another UI over the agent client protocol, calling it as a tool or sub-agent from another harness, or running the CLI headless (agy -p, which had been against the old terms). A Google dev rel added that tools calling internal usage APIs are not OK, while asking the CLI for usage is.\n\nPrime also flags that the terms say Antigravity records your interactions and that deleting them means emailing support. His take: a subscription is a block of usage, so labs (Google and anthropic alike, see Provider API Lockdown) should open clear endpoints instead of a maze of \"you can, but you must not\" rules, which he assumes exist to protect training data.",
+      "key_insights": [
+        "Read the ToS of any AI coding subscription before wiring it into other tools: the line is usually 'wrap the official harness' (OK) versus 'reuse its token' (banned).",
+        "Calling an unmodified harness as a CLI, sub-agent or ACP-wrapped UI is allowed by Antigravity; using its OAuth token as a raw model proxy or reselling seats is not.",
+        "Automated account bans hit everything tied to that login, so keep critical email, code and channels from depending on one provider account.",
+        "Check how a tool stores your interactions and how you delete them; Antigravity's answer was 'email support'.",
+        "Rules change fast: a CLI flag that got accounts banned one week was explicitly allowed the next."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "provider-api-lockdown",
+          "title": "Provider API Lockdown",
+          "e": "🔒"
+        },
+        {
+          "slug": "single-account-dependency-risk",
+          "title": "Single Account Dependency Risk"
+        },
+        {
+          "slug": "subscription-harness-wrap-rule",
+          "title": "Subscription Harness Wrap Rule"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-05"
+    },
+    {
+      "slug": "stop-prompting-start-delegating-factory-workstreams",
+      "title": "Stop Prompting, Start Delegating — Ross Cefalu & Dex Horthy, Factory",
+      "video_id": "OU0iA4Xo3Xw",
+      "platform": "youtube",
+      "url": "https://youtu.be/OU0iA4Xo3Xw",
+      "duration_min": 61,
+      "creator": "ai-engineer",
+      "updated": "2026-12-05",
+      "created": "2026-12-05",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "orchestration",
+        "code-review",
+        "software-factory"
+      ],
+      "keywords": [
+        "agents",
+        "orchestration",
+        "code-review",
+        "software-factory",
+        "code review",
+        "software factory",
+        "ai engineer",
+        "Agent Automation Triggers",
+        "Agent Corrections Become Lint Rules",
+        "Git Worktrees for Agents",
+        "Orchestrator Workstream",
+        "Semantic PR Walkthrough",
+        "Shared Agent File System"
+      ],
+      "summary": "ross cefalu and dex horthy of factory ai demo Workstreams, the successor to Factory's Missions long-running agent product. The idea (orchestrator workstream): most work isn't one-off prompts, so you chat with an orchestrator that behaves like a smart engineering manager: it breaks the goal into tasks, decides sub-agent vs new task, splits PRs and delegates to agents, each on its own machine. Humans set direction and scaffolding and choose how hands-on to be. Use cases: a standing development partner (one workstream per area, e.g. app bugs), vulnerability scans and bug triage on automations, migrations with heavy upfront planning and validation loops (some run for weeks), auto-research hill-climbing a metric, personal review workflows (e.g. checking every UI PR for performance regressions) and custom setups. Non-engineers use it too: sales keeps one workstream per account, and Factory's head of finance is the second-highest token spender.\n\nThree building blocks make a swarm work. A shared file system (shared agent file system) holds plans, notes, handoffs, PRDs and learned reviewer preferences (Ross keeps a file per teammate), so taste and decisions don't have to be repeated; it is how agents keep coherence on fuzzy goals. Automations (agent automation triggers) wake agents on a cron or webhook: check open PRs every hour, fix merge conflicts, merge approved PRs, re-check the spec daily. Dex's workstream had been running two weeks on a ~20,000-line feature (22 merged PRs) with a rule of at most two open PRs after the CI team asked him to stop thrashing review bots. Compute flexibility: local, bring-your-own machine or ephemeral cloud sandboxes; cloud sandboxes beat Git Worktrees for Agents once you pass 30-50 agents or need services that bind ports.\n\nReview is the bottleneck (one engineer sent 37 PRs in a morning), so Factory reworked it: a walkthrough view (semantic pr walkthrough) groups the diff by product change, code architecture and a semantic diff in reading order (schemas before API before UI), plus a validation video for UI changes. Make PRs readable and visual, focus deep review on core files, and turn repeated review comments into skills and Oxlint rules so you never say the same thing twice (Agent Corrections Become Lint Rules). Dex: linters and AI review are necessary but not sufficient; optimize for human understanding of the system.",
+      "key_insights": [
+        "Talk to one orchestrator about the goal and let it delegate; be less prescriptive up front and add guardrails, not step-by-step instructions.",
+        "Give a swarm a shared file system as its source of truth: plans, PRD, handoffs and a file of learned reviewer preferences.",
+        "Use automations as the heartbeat: hourly PR checks, auto-merge approved PRs, daily spec-vs-code comparison, webhooks on review comments.",
+        "Cap work in progress (e.g. two open PRs) so review bots and humans aren't flooded.",
+        "Past ~30 parallel agents, or when services bind ports, cloud sandboxes beat git worktrees.",
+        "Make PRs easy for humans: group the diff by product change, architecture and semantic diff, attach a validation video, and deep-review only core files."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-automation-triggers",
+          "title": "Agent Automation Triggers"
+        },
+        {
+          "slug": "agent-corrections-become-lint-rules",
+          "title": "Agent Corrections Become Lint Rules",
+          "e": "🔁"
+        },
+        {
+          "slug": "git-worktrees-for-agents",
+          "title": "Git Worktrees for Agents",
+          "e": "🌳"
+        },
+        {
+          "slug": "orchestrator-workstream",
+          "title": "Orchestrator Workstream"
+        },
+        {
+          "slug": "semantic-pr-walkthrough",
+          "title": "Semantic PR Walkthrough"
+        },
+        {
+          "slug": "shared-agent-file-system",
+          "title": "Shared Agent File System"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-05"
     }
   ]
 }

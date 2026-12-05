@@ -1,0 +1,75 @@
+{
+  "slug": "fighting-slop-review-intent-ankit-jain-aviator",
+  "sections": [
+    {
+      "title": "What didn't work",
+      "items": [
+        {
+          "e": "📈",
+          "q": "How much did Aviator's PR volume grow?",
+          "a": "A nine-engineer team went from **~100 to ~400 PRs a week** as code became mostly AI-written."
+        },
+        {
+          "e": "🤖",
+          "q": "What did adding an AI reviewer reveal?",
+          "a": "Most bot comments were **nice-to-haves**, and the human comments left were about **decisions**, not bugs."
+        },
+        {
+          "e": "📜",
+          "q": "Why did reviewing specs instead of diffs fail?",
+          "a": "Specs went **stale** after implementation, and once nobody read code, **drift went unflagged**."
+        }
+      ]
+    },
+    {
+      "title": "Why we review",
+      "items": [
+        {
+          "e": "🧠",
+          "q": "What is code review really for?",
+          "a": "**Building shared mental models**: 44% review to find bugs, but **only 14% of comments are bugs**."
+        },
+        {
+          "e": "📏",
+          "q": "Why can't humans keep up with AI PRs?",
+          "a": "Review quality drops past **~400 lines**, and a median AI PR is now **600+ lines**."
+        },
+        {
+          "e": "❓",
+          "q": "What does a diff never tell you?",
+          "a": "It shows **what changed** but **never why**."
+        }
+      ]
+    },
+    {
+      "title": "The six steps",
+      "items": [
+        {
+          "e": "🥊",
+          "q": "What happens in the Argue step?",
+          "a": "A coding agent and a separate review agent with **opposite goals** argue before the PR, and **every disagreement is written down**."
+        },
+        {
+          "e": "🎯",
+          "q": "What replaces a full spec in the Capture step?",
+          "a": "**Intent** (why) and **acceptance criteria** (how it should behave), taken from the session."
+        },
+        {
+          "e": "📐",
+          "q": "How does Aviator codify review comments?",
+          "a": "Mine a year of comments into English rules (**64 from 200**), then promote some to **deterministic checks** after **shadow mode** (19 so far)."
+        },
+        {
+          "e": "🧑‍⚖️",
+          "q": "What do humans own now?",
+          "a": "Not the code line by line but **the guardrails and rules**, plus their **understanding of the system**."
+        },
+        {
+          "e": "⏱️",
+          "q": "What were the results after a year?",
+          "a": "Median time to merge fell from **2.1 days to 3.4 hours**, with **fewer reverts**."
+        }
+      ]
+    }
+  ]
+}

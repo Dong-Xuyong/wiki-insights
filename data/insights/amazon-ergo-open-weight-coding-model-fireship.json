@@ -1,0 +1,60 @@
+{
+  "slug": "amazon-ergo-open-weight-coding-model-fireship",
+  "sections": [
+    {
+      "title": "The model",
+      "items": [
+        {
+          "e": "🦣",
+          "q": "What is Amazon Ergo?",
+          "a": "A **1.1 trillion parameter mixture-of-experts** open-weight coding model with a **1M-token context**, text only."
+        },
+        {
+          "e": "🇺🇸",
+          "q": "Who is Ergo for?",
+          "a": "Enterprises whose compliance teams **won't approve a Chinese model** like Kimi but want **open weights**."
+        },
+        {
+          "e": "⚡",
+          "q": "What does Ergo cost and how fast is it on Bedrock?",
+          "a": "**$1 per million input and $3 output** tokens, at **400+ tokens per second** on Trainium 3."
+        }
+      ]
+    },
+    {
+      "title": "How good is it?",
+      "items": [
+        {
+          "e": "🤨",
+          "q": "Why does Fireship call FMR bench a 'trust me bro' benchmark?",
+          "a": "It's an **internal test Amazon wrote** that **nobody else can run**; on public benchmarks **Kimi won eight of nine**."
+        },
+        {
+          "e": "🐴",
+          "q": "How did Ergo do on the 3D horse test?",
+          "a": "After 10.5 minutes and about $1 it built a horse with **zero bones**, a **pile of stretched spheres**, dead last."
+        },
+        {
+          "e": "🖼️",
+          "q": "How did a text-only model check its visual output?",
+          "a": "It took headless-Chrome screenshots and **decoded the PNG into ASCII art** to 'see' it."
+        }
+      ]
+    },
+    {
+      "title": "Why give it away",
+      "items": [
+        {
+          "e": "☁️",
+          "q": "How does Amazon still profit from free weights?",
+          "a": "The **626 GB weights run best on AWS**, and selling API access above **$20M a year needs Amazon's permission**."
+        },
+        {
+          "e": "💨",
+          "q": "What is 'context exhaust'?",
+          "a": "Leaking **source code and product plans** to a model provider just by **using its API**; self-hosted open weights avoid it."
+        }
+      ]
+    }
+  ]
+}
