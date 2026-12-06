@@ -1,0 +1,80 @@
+{
+  "slug": "local-ai-memory-pi-brain-tina-huang",
+  "sections": [
+    {
+      "title": "Why a local memory",
+      "items": [
+        {
+          "e": "🔒",
+          "q": "What pushed Tina Huang to build a local AI memory?",
+          "a": "Anthropic **restricted her account with no notice** two days before a workshop, with appeals taking up to 10 days; a **local copy** saved most of her prep."
+        },
+        {
+          "e": "🧳",
+          "q": "Why is context stuck inside each AI a problem?",
+          "a": "Each assistant (ChatGPT, Claude, Grok, Hermes) knows a **different piece of you**, and a **ban or lockout** takes that piece away."
+        },
+        {
+          "e": "🧠",
+          "q": "What does the Pi Brain store?",
+          "a": "A **self-maintaining database about you**: preferences and working style, projects, **people you know** and a work activity log."
+        }
+      ]
+    },
+    {
+      "title": "The build",
+      "items": [
+        {
+          "e": "🍓",
+          "q": "What hardware does a Pi Brain need?",
+          "a": "A **Raspberry Pi 5** or any mini PC with **at least 8 GB of RAM**."
+        },
+        {
+          "e": "🛠️",
+          "q": "Which tools make up the Pi Brain stack?",
+          "a": "**Obsidian** for the vault, **llama.cpp** with small Gemma and Qwen models for local queries, and **Hermes agent** to build and maintain the LLM wiki."
+        },
+        {
+          "e": "📜",
+          "q": "How long did the build take with a coding agent?",
+          "a": "About **1.5 hours**: Codex followed her **phased runbook** (free in the description), so the steps ran far faster than the manual estimates."
+        },
+        {
+          "e": "📚",
+          "q": "How is the vault organized?",
+          "a": "As a **Karpathy-style LLM wiki** with an index and categories for **me, projects, people, topics, activities and comparisons**, plus automatic lint and prune."
+        }
+      ]
+    },
+    {
+      "title": "Filling and maintaining it",
+      "items": [
+        {
+          "e": "📤",
+          "q": "How did she fill the empty vault quickly?",
+          "a": "She had Codex run **parallel agents** asking ChatGPT, Claude and Hermes for a **report of everything they know about her**, then ingested them; done in **under four minutes**."
+        },
+        {
+          "e": "🌙",
+          "q": "How does the vault stay current?",
+          "a": "**Nightly jobs** at 21:00, 21:30 and 22:00 export each assistant's new context, plus **weekly lints**."
+        },
+        {
+          "e": "💬",
+          "q": "How can she query the Pi Brain?",
+          "a": "From the terminal with a **local Gemma model** or from **Telegram through Hermes**, with answers citing **vault sources**."
+        },
+        {
+          "e": "🗝️",
+          "q": "How does any other AI get access to the vault?",
+          "a": "It reads the vault's **AGENTS.md**: vault locations, **what to read first**, who may edit pages and **sensitive-data rules**."
+        },
+        {
+          "e": "💡",
+          "q": "What is the bonus hardware demo?",
+          "a": "An **Arduino R4** reads the Pi Brain and shows her **active-project count**, showing devices can use the memory too."
+        }
+      ]
+    }
+  ]
+}
