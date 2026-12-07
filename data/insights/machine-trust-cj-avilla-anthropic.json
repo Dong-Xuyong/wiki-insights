@@ -1,0 +1,80 @@
+{
+  "slug": "machine-trust-cj-avilla-anthropic",
+  "sections": [
+    {
+      "title": "What trust means",
+      "items": [
+        {
+          "e": "✈️",
+          "q": "Why does CJ Avilla start with sitting calmly on a plane?",
+          "a": "You trust a pilot, engine and air traffic system you **can't inspect**; that is exactly the kind of trust leaders now ask for with **AI agents**."
+        },
+        {
+          "e": "📖",
+          "q": "How does the organisational definition describe trust?",
+          "a": "Being **willing to be vulnerable** to another party **without being able to monitor or control** them."
+        },
+        {
+          "e": "🔍",
+          "q": "Why didn't software need trust for 50 years?",
+          "a": "Code was deterministic and people **reviewed every change**; if you can **verify completely**, you don't need to trust."
+        },
+        {
+          "e": "🏛️",
+          "q": "What does Lynn Zucker's 1840 to 1920 history teach about agents?",
+          "a": "Society moved from personal and shared-trait trust to **manufactured institutional trust** (degrees, insurance, licensing); agents need similar **structures instead of one-to-one review**."
+        }
+      ]
+    },
+    {
+      "title": "Model and bounds",
+      "items": [
+        {
+          "e": "⚖️",
+          "q": "How do ability, benevolence and integrity map onto models?",
+          "a": "Ability becomes **capability** (jagged), benevolence plus integrity become **alignment**, and **safeguards** block misuse."
+        },
+        {
+          "e": "🎚️",
+          "q": "What is Lee and See's rule for trusting automation?",
+          "a": "Design for **appropriate trust, not greater trust**: too little and the agent never starts, too much and it **goes beyond what you expect**."
+        },
+        {
+          "e": "🔐",
+          "q": "Where should API keys live in Claude Managed Agents?",
+          "a": "In a **vault outside the agent loop and the sandbox**, injected only **at the egress point**."
+        },
+        {
+          "e": "🧱",
+          "q": "What is the base and ceiling policy pattern?",
+          "a": "A **base policy** for every agent, a **human-signed ceiling**, and per-session policies that **grow on request and shrink when unused**."
+        }
+      ]
+    },
+    {
+      "title": "Watch and respond",
+      "items": [
+        {
+          "e": "🚫",
+          "q": "Why replace click-to-allow prompts?",
+          "a": "Asking users to click allow **doesn't work**; use **auto mode** with classifiers and automated approval."
+        },
+        {
+          "e": "🪝",
+          "q": "What are inference hooks?",
+          "a": "A **webhook before each request** reaches the model, so you can block things like **credit-card numbers** on your own infra."
+        },
+        {
+          "e": "🕵️",
+          "q": "What is an offline session audit?",
+          "a": "Checking **thousands of past sessions** against a written policy to **flag runs that went off the rails** and tune the ceiling."
+        },
+        {
+          "e": "🧯",
+          "q": "How do you limit the blast radius when an agent goes wrong?",
+          "a": "Put **walls between agents** instead of one shared key, keep a **global interrupt**, revoke keys and **sign a lower ceiling** for all agents."
+        }
+      ]
+    }
+  ]
+}

@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 582,
-  "insightsCount": 569,
-  "conceptCount": 3751,
+  "videoCount": 586,
+  "insightsCount": 573,
+  "conceptCount": 3772,
   "sections": [
     {
       "id": "architecture",
@@ -52,11 +52,11 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 163,
-    "systems": 35,
-    "build": 68,
+    "agents": 164,
+    "systems": 36,
+    "build": 69,
     "human": 29,
-    "performance": 70,
+    "performance": 71,
     "mind": 48,
     "relationships": 75,
     "other": 86
@@ -45242,6 +45242,275 @@
       ],
       "conceptCount": 5,
       "added": "2026-12-06"
+    },
+    {
+      "slug": "bitcoin-going-to-zero-quantum-graham-stephan",
+      "title": "EMERGENCY UPLOAD: Bitcoin Going To \"Zero\"",
+      "video_id": "Z2zbs_j1z_g",
+      "platform": "youtube",
+      "url": "https://youtu.be/Z2zbs_j1z_g",
+      "duration_min": 22,
+      "creator": "graham-stephan",
+      "updated": "2026-12-07",
+      "created": "2026-12-07",
+      "section": "build",
+      "tags": [
+        "money",
+        "investing",
+        "bitcoin",
+        "quantum"
+      ],
+      "keywords": [
+        "money",
+        "investing",
+        "bitcoin",
+        "quantum",
+        "graham stephan",
+        "Bitcoin Zero Thesis (Grantham)",
+        "Dollar-Cost Averaging Investing",
+        "Hybrid Post-Quantum Key Exchange",
+        "Quantum Exposed-Key Bitcoin Risk"
+      ],
+      "summary": "graham stephan records an unscripted reaction to Bitcoin's crash: down about 65% from its roughly $126,000 peak, the worst run of consecutive red weekly candles ever, a fear-and-greed index at 1, and long-time holders selling half their coins. He lists the drivers: broad market weakness (worries about AI valuations, oil and interest rates) hitting Bitcoin as a risk asset correlated with tech stocks, leverage liquidations and institutional outflows, a Democratic sweep seen as a regulatory headwind, and above all fear of quantum computing after a cryptic, later-deleted cloudflare tweet urging an urgent move to post-quantum systems.\n\nHe explains the quantum exposed key bitcoin risk: a strong enough quantum computer could derive a private key from a public key, but only coins whose public keys were exposed by a past transaction are at risk, including about 1 million of Satoshi's coins (around 5% of supply). Bitcoin can upgrade to quantum-resistant signatures (Bitcoin Core developers promised proposals by end of January 2027), but dormant coins stay exposed; Michael Saylor suggests locking them out of supply. He notes that a working attack would also threaten air traffic control, power plants and credit cards, and that the warning came from a company selling protection (a conflict of interest).\n\nHis view: the risk exists but isn't immediate, Bitcoin has been declared dead hundreds of times, and the price trades on sentiment, so nobody can call the bottom. He holds about 8% of net worth in a Bitcoin ETF, is dollar-cost averaging small amounts (bought at $52,000 and $43,500), caps crypto at about 10% of his portfolio, and repeats his contrarian rule of buying when everyone hates an asset. Includes an Incogni data-removal sponsorship. Always-ingest channel; dated, overlapping news, so scored 2.",
+      "key_insights": [
+        "Treat Bitcoin as a risk asset that falls with tech stocks, not as a reliable hedge or store of value.",
+        "Only coins whose public keys have been exposed by a transaction are directly at risk from a future quantum attack; fresh addresses are safer.",
+        "Cap speculative crypto at a share of net worth you can afford to lose (he uses about 10%) and dollar-cost average into it.",
+        "Be wary of urgent security warnings from companies that sell the fix."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "bitcoin-zero-thesis-grantham",
+          "title": "Bitcoin Zero Thesis (Grantham)",
+          "e": "📉"
+        },
+        {
+          "slug": "dollar-cost-averaging-investing",
+          "title": "Dollar-Cost Averaging Investing",
+          "e": "📅"
+        },
+        {
+          "slug": "hybrid-post-quantum-key-exchange",
+          "title": "Hybrid Post-Quantum Key Exchange"
+        },
+        {
+          "slug": "quantum-exposed-key-bitcoin-risk",
+          "title": "Quantum Exposed-Key Bitcoin Risk"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "inference-engineering-coding-agents-philip-kiely-baseten",
+      "title": "Inference Engineering for Coding Agents — Philip Kiely, Baseten",
+      "video_id": "u-Gy1PQ4dYw",
+      "platform": "youtube",
+      "url": "https://youtu.be/u-Gy1PQ4dYw",
+      "duration_min": 25,
+      "creator": "philip-kiely",
+      "updated": "2026-12-07",
+      "created": "2026-12-07",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "inference",
+        "model-routing",
+        "coding-agents"
+      ],
+      "keywords": [
+        "agents",
+        "inference",
+        "model-routing",
+        "coding-agents",
+        "model routing",
+        "coding agents",
+        "philip kiely",
+        "Auto-Compaction Threshold",
+        "End-to-End Agentic Kernels",
+        "Kv Cache Agent Latency",
+        "Model Routing for Vibe Coding",
+        "Sub-agent Session Affinity",
+        "Success-Cost Model Router"
+      ],
+      "summary": "philip kiely of baseten updates his ai engineer inference talk for coding agents, starting one layer above inference: before shaving 5% off serving, make sure each request goes to the right model. Most coding-agent routers pick between only two or three models (a frontier model and a flash model). Baseten's success cost model router scores each task as probability of success minus a task-level cost penalty, because a model whose tokens are ten times cheaper but uses ten times more tokens costs the same per task. They trained it on public benchmark traces (over 90% software-engineering tasks such as SWE-bench), cleaned grader errors and broken environments, and ran each task 4 times on Opus and 8 times on GLM Flash to beat label noise (pass on one run, fail on another) and selection noise (a random router getting lucky). Signals that helped: task category, separate success and cost heads on a small embedding model (Qwen 3 or EmbeddingGemma), routing on their ratio, and the cheap model's own internal activations, which predict how many steps it will need. A router must beat random routing with statistical significance.\n\nOn KV caching, send a session id header so the provider can keep a long prefix hot. For sub-agents (subagent session affinity) the choice is whether to keep the parent's session id or start fresh and compact: compaction re-computes uncached input once, so it pays only if the sub-agent will run many turns on the compacted context; short side tasks should keep the same affinity header. He also passes on a PSA from Baseten's research lead: stop compacting with deterministic harness code, because models are now trained to summarise their own context. On speculation, D-Spark beats D-Flash, keep the speculator's training data domain-specific, and plain n-grams may be enough for code completion.\n\nFinally, end to end agentic kernels: a coding agent that makes one GEMM kernel faster often leaves the model no faster, because the best kernel depends on the production workload, launch and memory overheads dominate, and swapping kernels into vLLM, SGLang or TensorRT-LLM ripples through the engine. Baseten's agent framework profiles the whole workload first, only then optimises critical kernels, keeps candidates that pass correctness and end-to-end checks, and stores lessons from failed attempts in memory. Wins came from kernel fusion, finer-grained kernel overlap and fewer host-loop launches (CUDA graphs), with big gains on image models like Flux.2.",
+      "key_insights": [
+        "Fix the routing layer before optimising inference: the right model per task saves more than shaving a few percent off serving.",
+        "Score routes on task-level cost (tokens used times price), not price per million tokens.",
+        "When building a router from runs, repeat each task several times per model to beat label and selection noise, and prove you beat a random router.",
+        "Send a session id with coding-agent requests so long prefixes stay cached; only compact for a sub-agent that will run many turns.",
+        "Let the model do its own compaction instead of deterministic harness code.",
+        "Judge agent-written kernels by end-to-end model speed on real workloads, not by a faster micro-benchmark."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "auto-compaction-threshold",
+          "title": "Auto-Compaction Threshold"
+        },
+        {
+          "slug": "end-to-end-agentic-kernels",
+          "title": "End-to-End Agentic Kernels"
+        },
+        {
+          "slug": "kv-cache-agent-latency",
+          "title": "Kv Cache Agent Latency"
+        },
+        {
+          "slug": "model-routing-vibe-coding",
+          "title": "Model Routing for Vibe Coding",
+          "e": "🔀"
+        },
+        {
+          "slug": "subagent-session-affinity",
+          "title": "Sub-agent Session Affinity"
+        },
+        {
+          "slug": "success-cost-model-router",
+          "title": "Success-Cost Model Router"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "machine-trust-cj-avilla-anthropic",
+      "title": "Machine Trust — CJ Avilla, Anthropic",
+      "video_id": "_uyN-ie7L9g",
+      "platform": "youtube",
+      "url": "https://youtu.be/_uyN-ie7L9g",
+      "duration_min": 26,
+      "creator": "cj-avilla",
+      "updated": "2026-12-07",
+      "created": "2026-12-07",
+      "section": "systems",
+      "tags": [
+        "agents",
+        "agent-security",
+        "trust",
+        "guardrails"
+      ],
+      "keywords": [
+        "agents",
+        "agent-security",
+        "trust",
+        "guardrails",
+        "agent security",
+        "cj avilla",
+        "Ability, Benevolence, Integrity",
+        "Agent Trust Ladder",
+        "Appropriate Trust Calibration",
+        "Base and Ceiling Agent Policy",
+        "Institutional Trust for Agents",
+        "Offline Agent Session Audit",
+        "Permission Layer: Keys Not Prompts"
+      ],
+      "summary": "cj avilla of anthropic tells an ai engineer audience that leaders in regulated industries keep asking one question: how can we trust AI agents? He borrows the organisational-psychology definition of trust (Mayer, Davis and Schoorman): being willing to be vulnerable without being able to monitor or control the other party. For 50 years software didn't need trust because people could verify every change; with agents producing more than anyone can review, supervision no longer scales, so the gap between what we can verify and where agents operate must be kept as small as possible. Sociology helps: Lynn Zucker showed that between 1840 and 1920 society moved from personal and shared-trait trust to manufactured, institutional trust (degrees, insurance, licensing, auditors), and he argues agents need the same (institutional trust for agents).\n\nHe stacks agent trust in four layers. The model layer maps Mayer's ability benevolence integrity to capability (jagged), alignment (does what you meant and stays inside limits, which resists prompt injection) and safeguards. The bound layer follows Lee and See's rule to design for appropriate trust calibration, not greater trust: too little and the agent never gets off the ground, too much and it goes beyond what you expect. Claude Managed Agents vaults API keys out of the loop and the sandbox and injects them at egress, MCP tunnels keep tool traffic off the public internet, and sandboxes can be self-hosted. The new idea is a base ceiling agent policy (reference build on NVIDIA OpenShell): a base YAML policy every agent gets, a human-signed ceiling, and per-session policies that grow on request up to the ceiling and shrink back toward the base when access goes unused.\n\nThe watch layer: asking users to click allow doesn't work, so use auto mode plus online probes and classifiers, inference hooks (a webhook before every request reaches the model, for example to block credit-card numbers), and an offline agent session audit that checks thousands of past sessions against a written policy and flags those that went off the rails; OTel traces flow straight into tools like Sentry. The respond layer limits blast radius: walls between agents instead of one shared key, the ability to interrupt every agent and resume complex flows, key revocation, and a newly signed ceiling that can cut all network access at once. His closing advice: build trustworthy-by-default systems for the models on the horizon, not only today's.",
+      "key_insights": [
+        "Define trust as accepting vulnerability you can't monitor; your job is to shrink the gap between what you can verify and where agents act.",
+        "Design for appropriate trust, not maximum trust: squeeze agent permissions from both sides so they can work but can't overreach.",
+        "Give every agent a base policy, set a human-signed ceiling, and let per-session access grow on request and shrink when unused.",
+        "Keep API keys out of the agent loop and sandbox; inject them at the egress point.",
+        "Replace click-to-allow prompts with auto mode plus classifiers, and audit past sessions offline against a written policy.",
+        "Plan the response before the fire: separate agents with walls, keep a global interrupt, revoke keys and be able to lower the ceiling instantly."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ability-benevolence-integrity",
+          "title": "Ability, Benevolence, Integrity"
+        },
+        {
+          "slug": "agent-trust-ladder",
+          "title": "Agent Trust Ladder"
+        },
+        {
+          "slug": "appropriate-trust-calibration",
+          "title": "Appropriate Trust Calibration"
+        },
+        {
+          "slug": "base-ceiling-agent-policy",
+          "title": "Base and Ceiling Agent Policy"
+        },
+        {
+          "slug": "institutional-trust-for-agents",
+          "title": "Institutional Trust for Agents"
+        },
+        {
+          "slug": "offline-agent-session-audit",
+          "title": "Offline Agent Session Audit"
+        },
+        {
+          "slug": "permission-layer-keys-not-prompts",
+          "title": "Permission Layer: Keys Not Prompts",
+          "e": "🔑"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2026-12-07"
+    },
+    {
+      "slug": "trained-arms-every-day-30-days-jeff-nippard",
+      "title": "I Trained My Arms Every Day For 30 Days",
+      "video_id": "UCUSDXJLTEM",
+      "platform": "youtube",
+      "url": "https://youtu.be/UCUSDXJLTEM",
+      "duration_min": 31,
+      "creator": "jeff-nippard",
+      "updated": "2026-12-07",
+      "created": "2026-12-07",
+      "section": "performance",
+      "tags": [
+        "training",
+        "hypertrophy",
+        "high-frequency",
+        "arms"
+      ],
+      "keywords": [
+        "training",
+        "hypertrophy",
+        "high-frequency",
+        "arms",
+        "high frequency",
+        "jeff nippard",
+        "Blinded N-of-1 Experiment",
+        "Daily Arm Training Ramp",
+        "High-Frequency Distributed Volume",
+        "Hypertrophy Rep Ranges and Failure"
+      ],
+      "summary": "jeff nippard tests high-frequency training on his most stubborn muscle group: biceps and triceps every day for 30 days, no rest days. The rationale is that muscle protein synthesis returns to baseline within 24 to 48 hours in trained lifters, so hitting a muscle once or twice a week may leave growth time unused. His daily arm training ramp: one biceps and one triceps exercise first in every session (a different biceps exercise each weekday, including chin-ups and close-grip push-ups), 2 sets each per day in week 1 at 2 to 3 reps in reserve, 3 sets in week 2 with some failure, and 4 sets in weeks 3 and 4 mostly to failure (21 then 28 weekly sets per muscle); upper or lower body work four days a week at reduced volume, a 5 to 10% calorie surplus (about 0.5 to 1 lb a week) and a post-workout meal, since the same muscle is trained again within 24 hours.\n\nHe ran it as a careful blinded n of 1 experiment: a two-week baseline with six check-ins, weekly measurements (tape, ultrasound at henna-marked spots, locked-camera photos, BIA), ultrasound images coded and read by a blinded technician, and a two-week maintenance period afterwards at normal frequency. Results: relaxed arm circumference rose from 13.92 to 14.67 inches (+0.75 in, statistically significant), flexed from 15.15 to 15.78 inches, body fat dipped from 11.9% to 11.3% while body weight rose 6 lb, and ultrasound showed the triceps long head +8.3%, biceps +3.3% and total arm thickness +4.7%. Gains held through the maintenance phase, so it wasn't swelling. Strict wall curls tracked overload: biceps volume went from 1,120 lb in week 1 to 3,168 lb in week 4.\n\nLessons: no soreness or joint pain until mild elbow pain near the end, the hardest part was showing up 30 days in a row, other muscles held on with low but hard volume, and he would not run this volume for longer than 30 days; he'd try it next on another lagging muscle. The program is free on the MacroFactor workouts app (sponsored close).",
+      "key_insights": [
+        "To bring up a lagging muscle, train it daily for a fixed block (about 30 days) instead of adding more sets on one or two days.",
+        "Ramp volume: 2 sets a day at 2 to 3 reps in reserve in week 1, 3 sets in week 2, 4 sets near failure in weeks 3 and 4.",
+        "Put the priority muscle first in every session and keep other muscles on low but hard volume to maintain them.",
+        "Eat a small surplus (5 to 10% over maintenance) and refuel after workouts when the same muscle trains again within 24 hours.",
+        "Track one strict, cheat-free lift (wall curls) as the overload benchmark.",
+        "When self-experimenting, take a baseline period, measure the same way each time, blind yourself to the data and check that gains survive a return to normal training."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "blinded-n-of-1-experiment",
+          "title": "Blinded N-of-1 Experiment"
+        },
+        {
+          "slug": "daily-arm-training-ramp",
+          "title": "Daily Arm Training Ramp"
+        },
+        {
+          "slug": "high-frequency-distributed-volume",
+          "title": "High-Frequency Distributed Volume",
+          "e": "📊"
+        },
+        {
+          "slug": "hypertrophy-rep-ranges-failure",
+          "title": "Hypertrophy Rep Ranges and Failure",
+          "e": "💪"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-07"
     }
   ]
 }

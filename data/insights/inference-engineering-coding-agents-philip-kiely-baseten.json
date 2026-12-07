@@ -1,0 +1,80 @@
+{
+  "slug": "inference-engineering-coding-agents-philip-kiely-baseten",
+  "sections": [
+    {
+      "title": "Routing first",
+      "items": [
+        {
+          "e": "🧭",
+          "q": "Why does Philip Kiely start an inference talk with routing?",
+          "a": "Picking the **right model per task** can save 50% where serving tweaks save 5%, so **optimise the right layer first**."
+        },
+        {
+          "e": "🧮",
+          "q": "How does Baseten's router score a task?",
+          "a": "**Probability of success minus a cost penalty**, where cost is **per task**, not per million tokens."
+        },
+        {
+          "e": "🎲",
+          "q": "How do you get clean data to train a router?",
+          "a": "Run each task **several times per model** (4 on Opus, 8 on GLM Flash) to beat **label noise and selection noise**."
+        },
+        {
+          "e": "🧠",
+          "q": "Which signal from the cheap model predicted task difficulty?",
+          "a": "Its **internal activations**, which predicted **how many steps** it would need."
+        },
+        {
+          "e": "📊",
+          "q": "What must a learned router prove?",
+          "a": "That it beats a **random router** with **statistical significance**."
+        }
+      ]
+    },
+    {
+      "title": "Caching and compaction",
+      "items": [
+        {
+          "e": "🏷️",
+          "q": "Why should coding agents send a session id?",
+          "a": "So the provider can route to a replica that already has the **long prefix in KV cache**."
+        },
+        {
+          "e": "🔀",
+          "q": "When should a sub-agent start a new compacted session?",
+          "a": "Only when it will run **many turns** on the compacted context; short side tasks should **keep the same affinity header**."
+        },
+        {
+          "e": "🗜️",
+          "q": "Who should write the compaction summary?",
+          "a": "The **model itself**: models are now **trained to compact** their own context, so drop deterministic harness compaction."
+        },
+        {
+          "e": "🔮",
+          "q": "What did Kiely say about speculative decoding for coding?",
+          "a": "**D-Spark** beats D-Flash, keep the speculator's data **domain-specific**, and **n-grams** may be enough for code completion."
+        }
+      ]
+    },
+    {
+      "title": "Agentic kernels",
+      "items": [
+        {
+          "e": "⚙️",
+          "q": "Why can a faster kernel leave the model no faster?",
+          "a": "The best kernel **depends on the production workload**, and **launch and memory overhead** often dominate."
+        },
+        {
+          "e": "🔬",
+          "q": "How does Baseten's agent framework optimise kernels?",
+          "a": "It **profiles the whole workload first**, tunes only critical kernels and keeps candidates that pass **end-to-end checks**."
+        },
+        {
+          "e": "🧩",
+          "q": "Which techniques actually cut overhead?",
+          "a": "**Kernel fusion**, finer-grained **kernel overlap** and **fewer host-loop launches**."
+        }
+      ]
+    }
+  ]
+}

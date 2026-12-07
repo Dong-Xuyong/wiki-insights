@@ -1,0 +1,60 @@
+{
+  "slug": "bitcoin-going-to-zero-quantum-graham-stephan",
+  "sections": [
+    {
+      "title": "The crash",
+      "items": [
+        {
+          "e": "📉",
+          "q": "How bad was this Bitcoin drawdown?",
+          "a": "About **65% below the $126,000 peak**, with the **worst run of red weekly candles** ever."
+        },
+        {
+          "e": "🎢",
+          "q": "Why does Bitcoin fall with the stock market?",
+          "a": "It trades as a **risk asset correlated with tech stocks**, so it gets sold when investors **cut risk**."
+        },
+        {
+          "e": "💥",
+          "q": "What other forces drove the sell-off?",
+          "a": "**Leverage liquidations**, institutional outflows and expected **regulatory headwinds**."
+        }
+      ]
+    },
+    {
+      "title": "The quantum fear",
+      "items": [
+        {
+          "e": "🔑",
+          "q": "Which coins are at risk from a quantum computer?",
+          "a": "Only those whose **public keys were exposed** by a past transaction, including about **1 million Satoshi coins**."
+        },
+        {
+          "e": "🛠️",
+          "q": "Can Bitcoin defend itself?",
+          "a": "It can **upgrade to quantum-resistant signatures**, but **dormant coins** that never move stay exposed."
+        },
+        {
+          "e": "🧐",
+          "q": "Why is Graham skeptical of the Cloudflare warning?",
+          "a": "It came from a company that **sells the protection**, and the threat is **not yet immediate**."
+        }
+      ]
+    },
+    {
+      "title": "What he does",
+      "items": [
+        {
+          "e": "🪙",
+          "q": "How much Bitcoin does Graham Stephan hold?",
+          "a": "About **8% of his net worth** in a Bitcoin ETF, capped near **10% of his portfolio**."
+        },
+        {
+          "e": "🐢",
+          "q": "How is he buying during the crash?",
+          "a": "By **dollar-cost averaging small amounts** with money he is **willing to lose**."
+        }
+      ]
+    }
+  ]
+}
