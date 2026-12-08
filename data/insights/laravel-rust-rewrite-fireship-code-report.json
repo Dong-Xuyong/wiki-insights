@@ -1,0 +1,45 @@
+{
+  "slug": "laravel-rust-rewrite-fireship-code-report",
+  "sections": [
+    {
+      "title": "Laravel Rust",
+      "items": [
+        {
+          "e": "🦀",
+          "q": "What did Taylor Otwell release?",
+          "a": "**Laravel Rust**, a new framework that **compiles to a single binary**, built in **two months with cloud agents**."
+        },
+        {
+          "e": "🛡️",
+          "q": "How does the compiler act like a strict reviewer?",
+          "a": "Wrong-type comparisons, forms without **declared submit permissions** and interpolated SQL **fail the build** or become bound parameters."
+        },
+        {
+          "e": "📊",
+          "q": "How big was the real speed gain?",
+          "a": "Peak **1,774 vs 97 requests per second**, but only **62 vs 78 ms median latency** at normal load; the win is **52% less CPU**."
+        }
+      ]
+    },
+    {
+      "title": "Why Rust now",
+      "items": [
+        {
+          "e": "🤖",
+          "q": "Why does Otwell expect few new PHP projects?",
+          "a": "Because **humans aren't writing most code** any more, so **performance and safety** beat readability."
+        },
+        {
+          "e": "⚙️",
+          "q": "Which tools have already moved to Rust?",
+          "a": "**uv and Ruff**, **Vite and Rolldown**, Turbopack and **Tailwind 4**."
+        },
+        {
+          "e": "⚖️",
+          "q": "What are the counterexamples?",
+          "a": "Microsoft ported the **TypeScript compiler to Go**, Prisma moved **back to TypeScript**, and only **14 of 81 curl vulnerabilities** were Rust-preventable."
+        }
+      ]
+    }
+  ]
+}

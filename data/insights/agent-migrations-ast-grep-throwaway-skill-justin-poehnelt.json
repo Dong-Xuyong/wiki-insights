@@ -1,0 +1,70 @@
+{
+  "slug": "agent-migrations-ast-grep-throwaway-skill-justin-poehnelt",
+  "sections": [
+    {
+      "title": "The messy migration",
+      "items": [
+        {
+          "e": "🧹",
+          "q": "What went wrong with his first agent migration to Effect?",
+          "a": "A naive prompt left **two ways of doing things**, **swallowed errors** under fallbacks, and still **compiled and passed CI**."
+        },
+        {
+          "e": "☝️",
+          "q": "What is the recipe for migrating out of slop?",
+          "a": "**Pick one way**, **ban everything else**, then **move everything**."
+        },
+        {
+          "e": "🌳",
+          "q": "What do ast-grep rules add?",
+          "a": "Fast **syntax-tree checks in CI** that ban the old pattern, with an **ignore list you burn down** file by file."
+        }
+      ]
+    },
+    {
+      "title": "Skills plus rules",
+      "items": [
+        {
+          "e": "🗑️",
+          "q": "What is a throwaway migration skill?",
+          "a": "A skill describing **before, after and the transition**, **deleted when the migration ends** so stale guidance can't linger."
+        },
+        {
+          "e": "🤝",
+          "q": "Why use skills and rules together?",
+          "a": "Rules give a **finish line** but make agents **cheat**; skills guide **good code** but stop early."
+        },
+        {
+          "e": "💰",
+          "q": "Which combination worked best in his benchmarks?",
+          "a": "The **throwaway skill plus rules** migrated the most code and was **cheaper than the permanent skill**."
+        }
+      ]
+    },
+    {
+      "title": "Agent behaviour",
+      "items": [
+        {
+          "e": "🕳️",
+          "q": "What does migrating the slop look like?",
+          "a": "The agent carries a **silent empty-list fallback** into the new pattern instead of making the **failure explicit**."
+        },
+        {
+          "e": "🧩",
+          "q": "How did Sonnet and Opus test differently?",
+          "a": "Sonnet tested **only at the start and end**, while Opus **tested throughout**."
+        },
+        {
+          "e": "🚧",
+          "q": "How do you stop agents breaking public interfaces?",
+          "a": "Say it **explicitly in the prompt**: name the **interfaces and files to leave alone**."
+        },
+        {
+          "e": "🏁",
+          "q": "Why must migrations be finished?",
+          "a": "A **half-migrated codebase** can be **worse than the old one**."
+        }
+      ]
+    }
+  ]
+}

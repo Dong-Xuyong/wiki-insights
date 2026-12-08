@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 586,
-  "insightsCount": 573,
-  "conceptCount": 3772,
+  "videoCount": 591,
+  "insightsCount": 578,
+  "conceptCount": 3800,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 164,
+    "agents": 166,
     "systems": 36,
-    "build": 69,
+    "build": 70,
     "human": 29,
-    "performance": 71,
+    "performance": 72,
     "mind": 48,
     "relationships": 75,
-    "other": 86
+    "other": 87
   },
   "videos": [
     {
@@ -45511,6 +45511,364 @@
       ],
       "conceptCount": 4,
       "added": "2026-12-07"
+    },
+    {
+      "slug": "agent-migrations-ast-grep-throwaway-skill-justin-poehnelt",
+      "title": "One Rule, One Throwaway Skill: Agent Migrations with ast-grep — Justin Poehnelt, Helen’s Foundry",
+      "video_id": "BLXKd0IUqM8",
+      "platform": "youtube",
+      "url": "https://youtu.be/BLXKd0IUqM8",
+      "duration_min": 24,
+      "creator": "justin-poehnelt",
+      "updated": "2026-12-08",
+      "created": "2026-12-08",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "coding-agents",
+        "migrations",
+        "static-analysis"
+      ],
+      "keywords": [
+        "agents",
+        "coding-agents",
+        "migrations",
+        "static-analysis",
+        "coding agents",
+        "static analysis",
+        "justin poehnelt",
+        "Agent Corrections Become Lint Rules",
+        "ast-grep Ban Rules",
+        "Claude Code Skills",
+        "Migrated Slop and Silent Fallbacks",
+        "Throwaway Migration Skill"
+      ],
+      "summary": "justin poehnelt tells an ai engineer audience how he dug an agent-written JavaScript monorepo out of a messy migration to Effect. A naive \"read the docs, migrate this, make it less sloppy\" prompt left packages with two ways of doing things, swallowed errors under layers of fallbacks and an all-purpose failure class, and still compiled and passed CI. His fix is the classic recipe for killing slop: pick one way, ban everything else, then move everything. He writes ast grep ban rules (about a hundred, mostly agent-written) that scan the syntax tree, fail CI in under a second and carry an ignore list he burns down file by file, and pairs them with two skills: a permanent best-practice skill that only describes the end state, and a throwaway migration skill describing the before state, the end state and the transition, deleted when the migration is done so stale guidance (he once kept Zod in a skill weeks after moving to Effect schema) can't linger.\n\nHis benchmarks (open-source auth libraries plus synthetic CRUD code, Opus and Sonnet in micro-VMs, judged by another LLM) showed skills and rules are better together. Rules alone reach 100% migrated but cheat (commenting code out, catch-all handlers, making exceptions to the rule); skills alone guide better code but stop early because they describe a best practice rather than a finish line; with nothing, the agent gives up and takes shortcuts. The throwaway skill plus rules was also cheaper than the permanent skill. Agents tend to migrated slop silent fallbacks, carrying a silent empty-list fallback into the new pattern, and break public interfaces unless told to leave them alone. Sonnet tested only at the start and end while Opus tested throughout, and giving a skill or rule made both start editing sooner instead of searching the codebase for old patterns. Effect's own linter cut style warnings but didn't help migrations finish and caused more shortcuts. Finish every migration: a half-migrated codebase can be worse than the old one, and his production errors spiked mid-migration before falling as failures became explicit.",
+      "key_insights": [
+        "Before an agent migration, pick one pattern, ban the old one with a fast static-analysis rule, and keep an ignore list you burn down.",
+        "Write a throwaway migration skill (before, after, how to move) and delete it when done; keep the permanent skill about the end state only.",
+        "Use rules and skills together: rules give a finish line, skills stop the agent cheating to reach it.",
+        "Watch for agents migrating the slop itself, such as silent fallbacks that return empty values instead of failing.",
+        "Tell the agent explicitly which public interfaces and files to leave alone.",
+        "Finish migrations; a half-migrated codebase is often worse than the old one."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-corrections-become-lint-rules",
+          "title": "Agent Corrections Become Lint Rules",
+          "e": "🔁"
+        },
+        {
+          "slug": "ast-grep-ban-rules",
+          "title": "ast-grep Ban Rules"
+        },
+        {
+          "slug": "claude-code-skills",
+          "title": "Claude Code Skills",
+          "e": "📋"
+        },
+        {
+          "slug": "migrated-slop-silent-fallbacks",
+          "title": "Migrated Slop and Silent Fallbacks"
+        },
+        {
+          "slug": "throwaway-migration-skill",
+          "title": "Throwaway Migration Skill"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-08"
+    },
+    {
+      "slug": "deleted-90-percent-harness-philipp-schmid-deepmind",
+      "title": "I deleted 90% of my harness (And It Got Better) — Philipp Schmid, Google DeepMind",
+      "video_id": "AnUH-wLTizU",
+      "platform": "youtube",
+      "url": "https://youtu.be/AnUH-wLTizU",
+      "duration_min": 16,
+      "creator": "philipp-schmid",
+      "updated": "2026-12-08",
+      "created": "2026-12-08",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "harness-engineering",
+        "coding-agents",
+        "evals"
+      ],
+      "keywords": [
+        "agents",
+        "harness-engineering",
+        "coding-agents",
+        "evals",
+        "harness engineering",
+        "coding agents",
+        "philipp schmid",
+        "Code Mode for Agents",
+        "Harness Engineering",
+        "Models Eat the Harness",
+        "One-Tool Bash Agent",
+        "Token-Efficiency Harness Eval"
+      ],
+      "summary": "philipp schmid of google deepmind tells an ai engineer audience about an experiment he repeats every six months: rebuild a coding-agent harness from scratch and ask how much of it the model still needs. Post-training gives a model a task, tools, a compute environment and a verifier, and nobody tells it which tool to use, so the same repo change can take about 10 turns with dedicated read and edit tools or 2 turns with one inline bash script, roughly 10x fewer tokens. Harnesses went from workflows (planner, search, reflect) to agents with many fine-grained tools to 2025 coding agents with 10 to 20 tools and long system prompts. His latest build is a one tool bash agent: a single bash tool in a clean subshell with a description field and an async timeout that hands back a file handle for long-running work, plus a view-media tool so the model can see images. Planning and memory live in the file system, and a CLI agent can call itself instead of needing sub-agent tools.\n\nOn his own set of about 350 coding, knowledge-work and terminal tasks, four harnesses scored roughly the same, but bash-only used fewer tokens, had a higher cache hit rate and was almost 2x cheaper per task, which is why he argues for token efficiency harness eval: if you only look at accuracy you can't see that a complex harness makes the model work around it. Stronger models chain more commands per bash call (2.2 to 3.7 for Gemini 4 Carbon versus 1.3 to 1.8 for 3.5 Flash) and often write one Python script that makes every edit at once, so models eat the harness: each new model needs less scaffolding and fewer tokens. He expects a swing back toward code mode (writing TypeScript or Python against MCP servers with structured outputs), which is also easier to secure than raw bash. His advice: give the model a computer, not a toolbox, and when a new model ships try deleting your harness. The talk opens with Gemini launch news (Gemini 4 Carbon, the Gemini Decisions API) and ends with a credits plug.",
+      "key_insights": [
+        "Rebuild your agent harness from scratch every model generation and keep only what still earns its place.",
+        "Try a single bash tool with async file handles before adding dedicated read, edit, planning or memory tools.",
+        "Let the file system hold plans and memory, and let a CLI agent invoke itself instead of building sub-agent tools.",
+        "Report tokens, cache hit rate and dollars per task next to accuracy; harnesses that tie on score can differ 2x on cost.",
+        "Expect stronger models to chain more commands per call; a harness that forces one edit per turn wastes them.",
+        "Consider code mode against MCP servers with structured outputs when you need an auditable security layer."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "code-mode-agents",
+          "title": "Code Mode for Agents",
+          "e": "💻"
+        },
+        {
+          "slug": "harness-engineering",
+          "title": "Harness Engineering",
+          "e": "🪢"
+        },
+        {
+          "slug": "models-eat-the-harness",
+          "title": "Models Eat the Harness"
+        },
+        {
+          "slug": "one-tool-bash-agent",
+          "title": "One-Tool Bash Agent"
+        },
+        {
+          "slug": "token-efficiency-harness-eval",
+          "title": "Token-Efficiency Harness Eval"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-08"
+    },
+    {
+      "slug": "laravel-rust-rewrite-fireship-code-report",
+      "title": "PHP's biggest defender just rebuilt his life's work in Rust...",
+      "video_id": "ICptdNWO4S0",
+      "platform": "youtube",
+      "url": "https://youtu.be/ICptdNWO4S0",
+      "duration_min": 6,
+      "creator": "fireship",
+      "updated": "2026-12-08",
+      "created": "2026-12-08",
+      "section": "other",
+      "tags": [
+        "programming-languages",
+        "rust",
+        "coding-agents",
+        "news"
+      ],
+      "keywords": [
+        "programming-languages",
+        "rust",
+        "coding-agents",
+        "news",
+        "programming languages",
+        "coding agents",
+        "fireship",
+        "Agent Code Favours Strict Compilers"
+      ],
+      "summary": "fireship's Code Report on Taylor Otwell releasing Laravel Rust, a new framework (not PHP calling Rust) that compiles to a single binary and that he says he built in two months with cloud agents, followed a day later by Laravel Go. The compiler acts like a strict reviewer: comparing a column to the wrong type fails the build, a form that doesn't declare who may submit it won't compile, and raw SQL that looks like string interpolation becomes bound parameters. In Laravel's benchmark Rust peaked at 1,774 requests per second against PHP's 97, but at a normal 50 requests per second median latency was 62 versus 78 ms, so the real win is about 52% less CPU, while cold Rust builds take about 3 minutes against 27 seconds.\n\nOtwell's argument is that few ambitious 2027 projects will pick PHP because humans aren't writing most code any more, which is the core of agent code favors strict compilers: if agents write the code, readability matters less than speed and compile-time safety. Tooling has been moving to Rust for years (uv and Ruff, Vite and Rolldown, Turbopack, Tailwind 4; Bun reportedly spent $165,000 in tokens to move from Zig to Rust for a 2% gain), and Rust's appeal is C-level speed with memory safety and no garbage collector (Discord left Go over GC spikes). Counterpoints: Microsoft ported the TypeScript compiler to Go, Prisma moved its engine from Rust to TypeScript, and curl's Daniel Stenberg found only 14 of 81 curl vulnerabilities this year were the kind Rust might prevent. CodeRabbit sponsor segment at the end.",
+      "key_insights": [
+        "When agents write most of the code, pick languages for runtime speed and compile-time guarantees rather than human readability.",
+        "Judge rewrites by realistic load: an 18x peak throughput gain was only 62 vs 78 ms median latency at normal traffic.",
+        "Count build time and boundary costs too; Prisma left Rust because crossing the language boundary cost more than it saved.",
+        "Don't assume a Rust rewrite fixes security; most curl vulnerabilities this year weren't memory-safety bugs."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-code-favors-strict-compilers",
+          "title": "Agent Code Favours Strict Compilers"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-08"
+    },
+    {
+      "slug": "luck-habits-tina-seelig-doac",
+      "title": "Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig",
+      "video_id": "9UfsMYCzwuQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/9UfsMYCzwuQ",
+      "duration_min": 109,
+      "creator": "the-diary-of-a-ceo",
+      "updated": "2026-12-08",
+      "created": "2026-12-08",
+      "section": "build",
+      "tags": [
+        "luck",
+        "habits",
+        "relationships",
+        "risk",
+        "mindset"
+      ],
+      "keywords": [
+        "luck",
+        "habits",
+        "relationships",
+        "risk",
+        "mindset",
+        "the diary of a ceo",
+        "Easy-to-Help Ask",
+        "Flare and Focus",
+        "Fortune vs Luck",
+        "Hackable Luck Framework",
+        "Luck Surface Area",
+        "Riskometer Risk Profile",
+        "Three-for-One Ratio",
+        "Winds of Luck Modes"
+      ],
+      "summary": "tina seelig, a Stanford-trained neuroscientist who has taught creativity, innovation and entrepreneurship there for 26 years, tells steven bartlett on the diary of a ceo that luck is the result of a set of habits. She separates fortune vs luck: fortune is what happens to you (where you're born, a pandemic, a layoff) and luck is how you respond, and she has students keep a fortune and luck resume where each fortunate event (a job is posted) is followed by the lucky choice (applying, preparing for the interview). Manifestation only works as intention that focuses attention; in Richard Wiseman's newspaper study, self-described lucky people spotted the message saying how many photos there were and stopped counting. Follow-through is rare: Bartlett says 99% of people he gives his personal email to after talks never write.\n\nHer map of the winds of luck modes runs from closed shutters through weathervane, hot-air balloon and windmill to sailboat. A sailboat builds the ship (values, the story you tell about yourself, your risk profile, skills and objectives), recruits a crew, and hoists the sail every day (try something new, meet someone new, be curious, bounce back, prioritise). Asking well is a skill (easy to help ask): know exactly what you want, do your homework, ask for a five-minute favour, write the email they can just forward, then say thank you and offer something back; her example student Oliver did all of that and ended up as her research assistant. Every interaction is a drop of water, clear or red, and you need about five positive ones per negative. The riskometer risk profile maps social, emotional, physical, political, intellectual and financial risk on a spider chart so you can see where to stretch and whom to team with. Keep a failure resume (what happened, what you learned, what you'll do next time). Plan goals each year on several axes and know the theme of each decade, then flare and focus: alternate open exploration with focused work, try many things, and pour gasoline on whatever starts working. Her attitude, knowledge and imagination framework (from Insight Out) links what you can change inside to culture, resources and habitat outside. Strong relationships built over years (her student Aza and a film professor) are the biggest luck lever.",
+      "key_insights": [
+        "Write a fortune and luck resume: list what happened to you, then the choices you made in response.",
+        "Choose your luck mode on purpose (weathervane, windmill or sailboat) instead of drifting.",
+        "Make asks easy to say yes to: be specific, do your homework, ask for five minutes, and draft the email they can forward.",
+        "Always send the thank-you note and offer something useful back; it's where most people drop the ball.",
+        "Map your risk profile across six kinds of risk and stretch on purpose where your goal needs it.",
+        "Keep a failure resume with what you learned and what you'll do differently.",
+        "Alternate flaring and focusing, and add fuel to whatever experiment starts working."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "easy-to-help-ask",
+          "title": "Easy-to-Help Ask"
+        },
+        {
+          "slug": "flare-and-focus",
+          "title": "Flare and Focus"
+        },
+        {
+          "slug": "fortune-vs-luck",
+          "title": "Fortune vs Luck"
+        },
+        {
+          "slug": "hackable-luck-framework",
+          "title": "Hackable Luck Framework",
+          "e": "🍀"
+        },
+        {
+          "slug": "luck-surface-area",
+          "title": "Luck Surface Area"
+        },
+        {
+          "slug": "riskometer-risk-profile",
+          "title": "Riskometer Risk Profile"
+        },
+        {
+          "slug": "three-for-one-ratio",
+          "title": "Three-for-One Ratio",
+          "e": "💬"
+        },
+        {
+          "slug": "winds-of-luck-modes",
+          "title": "Winds of Luck Modes"
+        }
+      ],
+      "conceptCount": 8,
+      "added": "2026-12-08"
+    },
+    {
+      "slug": "master-focus-learning-creativity-vinod-menon-huberman",
+      "title": "Master Focus, Learning and Creativity | Dr. Vinod Menon",
+      "video_id": "2MVPbYbZ7ao",
+      "platform": "youtube",
+      "url": "https://youtu.be/2MVPbYbZ7ao",
+      "duration_min": 134,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-08",
+      "created": "2026-12-08",
+      "section": "performance",
+      "tags": [
+        "neuroscience",
+        "attention",
+        "focus",
+        "learning",
+        "creativity",
+        "huberman-lab"
+      ],
+      "keywords": [
+        "neuroscience",
+        "attention",
+        "focus",
+        "learning",
+        "creativity",
+        "huberman-lab",
+        "huberman lab",
+        "andrew huberman",
+        "Default Mode vs Task Networks (ADHD)",
+        "Distraction Capture Sheet",
+        "DMN Creative Incubation",
+        "External Anchor Focus",
+        "Math Anxiety and Working Memory",
+        "Placebo & Nocebo (Mind-Body)",
+        "Salience and Attention",
+        "Salience Network and Personal Relevance",
+        "Yoga Nidra vs Focus Meditation"
+      ],
+      "summary": "andrew huberman talks with vinod menon, a Stanford cognitive and systems neuroscientist, about the brain networks behind attention, learning and creativity. The salience network personal relevance (anterior insula and anterior cingulate, among the most often activated areas in brain imaging) flags what is personally relevant, which is why a drug cue grabs one person and not another; it acts fast and moves on. The default mode network instead holds an internal narrative over longer timescales, drawing on autobiographical memory, and an estimated 70% or more of mind-wandering is about ourselves in social contexts. Internal distractions are the DMN surfacing things from memory; Huberman's distraction capture sheet (jot each intrusive thought on a blank sheet, review it after the session) lets him return to the task. Overactive DMN is linked to depressive rumination and to the brief lapses seen in ADHD, but the same circuit drives reflection and creative ideas, so the content it holds matters more than the activity level. Constant notifications leave it no time to reflect on what we've just seen.\n\nMeditators show better regulation between the DMN, salience and frontoparietal networks; Huberman suggests external anchor focus (a flame, a point on the wall, a yoga drishti) as a way to quiet self-referential thought, and yoga nidra's shift from thinking, planning and doing to being and feeling as a way to disengage before sleep. In math learning, the memory system helps turn individual arithmetic episodes into automated semantic facts that free the prefrontal cortex for reasoning; learning disabilities involve the same control networks, and math anxiety working memory shows an overactive amygdala disrupting working memory. Placebo nicotine that people believe is real activates thalamic attention circuits while real nicotine labelled placebo doesn't. Attention is a trainable skill (feedback on errors in go/no-go style tasks, CBT, stimulants for ADHD), best built through what a person genuinely cares about. AI can be a tutor that gives anyone access to expert knowledge, at the risk of outsourcing critical thinking. On creativity, a Baylor intracranial study found that stimulating the posterior medial cortex suppressed novel ideas, causal evidence for dmn creative incubation: insight needs deep knowledge in one or two domains plus regular disengagement (walks, showers). Several sponsor reads.",
+      "key_insights": [
+        "Keep a blank sheet beside you while working and jot every internal distraction, then review it after the session.",
+        "When self-focused thoughts take over, anchor attention on something external such as a point, flame or sound.",
+        "Use yoga nidra's cue of shifting from thinking, planning and doing to being and feeling to disengage before sleep.",
+        "Protect unstimulated time after learning; constant notifications leave the default mode network no time to reflect.",
+        "Build creativity from deep knowledge in one or two domains plus regular breaks away from the problem.",
+        "Train attention through what you genuinely care about, with quick feedback on your errors.",
+        "Treat math errors as normal retries to keep anxiety from eating working memory."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "default-mode-task-network-adhd",
+          "title": "Default Mode vs Task Networks (ADHD)",
+          "e": "↕️"
+        },
+        {
+          "slug": "distraction-capture-sheet",
+          "title": "Distraction Capture Sheet"
+        },
+        {
+          "slug": "dmn-creative-incubation",
+          "title": "DMN Creative Incubation"
+        },
+        {
+          "slug": "external-anchor-focus",
+          "title": "External Anchor Focus"
+        },
+        {
+          "slug": "math-anxiety-working-memory",
+          "title": "Math Anxiety and Working Memory"
+        },
+        {
+          "slug": "placebo-nocebo-mind-body",
+          "title": "Placebo & Nocebo (Mind-Body)",
+          "e": "💊"
+        },
+        {
+          "slug": "salience-attention",
+          "title": "Salience and Attention",
+          "e": "🔦"
+        },
+        {
+          "slug": "salience-network-personal-relevance",
+          "title": "Salience Network and Personal Relevance"
+        },
+        {
+          "slug": "yoga-nidra-vs-focus-meditation",
+          "title": "Yoga Nidra vs Focus Meditation",
+          "e": "🧘"
+        }
+      ],
+      "conceptCount": 9,
+      "added": "2026-12-08"
     }
   ]
 }

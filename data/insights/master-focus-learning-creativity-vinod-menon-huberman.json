@@ -1,0 +1,90 @@
+{
+  "slug": "master-focus-learning-creativity-vinod-menon-huberman",
+  "sections": [
+    {
+      "title": "Attention networks",
+      "items": [
+        {
+          "e": "🚨",
+          "q": "What does the salience network do?",
+          "a": "Anchored in the **anterior insula and cingulate**, it flags what is **personally relevant** and moves on fast."
+        },
+        {
+          "e": "💭",
+          "q": "What is the default mode network busy with?",
+          "a": "An **internal narrative** from autobiographical memory; about **70% of mind-wandering** is about ourselves **in social contexts**."
+        },
+        {
+          "e": "⚡",
+          "q": "Why do brief attention lapses happen?",
+          "a": "Often from **DMN overengagement** at the wrong moment, seen in ADHD and **healthy people** alike."
+        }
+      ]
+    },
+    {
+      "title": "Focus tools",
+      "items": [
+        {
+          "e": "📝",
+          "q": "What is Huberman's distraction capture sheet?",
+          "a": "A **blank sheet** where he jots every **internal distraction** during work, then **reviews it after**."
+        },
+        {
+          "e": "🕯️",
+          "q": "How can external focus quiet the DMN?",
+          "a": "Anchor attention on a **flame, point or sound**; meditators better **switch between networks** at will."
+        },
+        {
+          "e": "🛌",
+          "q": "How does yoga nidra help you disengage?",
+          "a": "Its cue shifts you from **thinking, planning and doing** to **being and feeling**."
+        },
+        {
+          "e": "📵",
+          "q": "Why are constant notifications a problem?",
+          "a": "They leave the DMN **no time to reflect** on what you've just seen."
+        }
+      ]
+    },
+    {
+      "title": "Learning",
+      "items": [
+        {
+          "e": "🔢",
+          "q": "What happens in the brain as kids learn arithmetic?",
+          "a": "Memory turns episodes into **automated semantic facts**, freeing the **prefrontal cortex for reasoning**."
+        },
+        {
+          "e": "😰",
+          "q": "What does math anxiety do?",
+          "a": "An **overactive amygdala** disrupts **working memory** during problem solving."
+        },
+        {
+          "e": "💊",
+          "q": "What did the placebo nicotine study find?",
+          "a": "Believing you got nicotine activated **thalamic attention circuits**; real nicotine called placebo **didn't**."
+        },
+        {
+          "e": "🎯",
+          "q": "How do you train attention?",
+          "a": "Through **what the person cares about**, with **quick feedback on errors**; you can't just tell someone to pay more attention."
+        }
+      ]
+    },
+    {
+      "title": "Creativity",
+      "items": [
+        {
+          "e": "🧠",
+          "q": "What causal evidence links the DMN to creativity?",
+          "a": "Stimulating the **posterior medial cortex suppressed novel ideas** in a Baylor intracranial study."
+        },
+        {
+          "e": "🚿",
+          "q": "Why do insights come on walks or in the shower?",
+          "a": "Insight needs **deep knowledge in one or two domains** plus **regular disengagement** from the problem."
+        }
+      ]
+    }
+  ]
+}
