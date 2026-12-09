@@ -1,0 +1,65 @@
+{
+  "slug": "xbox-cli-linux-nda-friction-primetime",
+  "sections": [
+    {
+      "title": "What Xbox announced",
+      "items": [
+        {
+          "e": "🎮",
+          "q": "What did Xbox announce on 2 December 2026?",
+          "a": "An **Xbox CLI in preview** that **runs natively on Linux**, and every retail Xbox can now act as a **dev kit**."
+        },
+        {
+          "e": "🤖",
+          "q": "How is the Xbox CLI built for coding agents?",
+          "a": "Every command can **return JSON**, and an **Xbox skill** gives agents a guide that **matches the installed version**."
+        },
+        {
+          "e": "✨",
+          "q": "What small detail did ThePrimeagen praise?",
+          "a": "A polished **ASCII animation** in the CLI, the kind of **extra care** that makes a tool feel good."
+        }
+      ]
+    },
+    {
+      "title": "Where it broke",
+      "items": [
+        {
+          "e": "📝",
+          "q": "What blocked him from building a game?",
+          "a": "An **NDA** even to playtest on Xbox for PC, a **Partner Center ID** with business details and a **24-hour-plus approval** wait."
+        },
+        {
+          "e": "🐧",
+          "q": "Can you really build for Xbox on Linux?",
+          "a": "Not yet: the CLI runs on Linux, but games need the **Windows Game Development Kit**, so Linux means **Wine**."
+        },
+        {
+          "e": "🚪",
+          "q": "Where does he accept friction?",
+          "a": "At **publishing**, because AI is **flooding Steam** with weak games; a **curated store** is worth a higher bar."
+        }
+      ]
+    },
+    {
+      "title": "His five tips",
+      "items": [
+        {
+          "e": "⏱️",
+          "q": "What is his first tip for Microsoft?",
+          "a": "Cut **zero-to-play** from days to **minutes**: same account on PC and Xbox, prompt a game, **send it to the console**."
+        },
+        {
+          "e": "🔥",
+          "q": "Which two tools would make building fun?",
+          "a": "A strong **asset library** and **hot reloading** that keeps game state between changes."
+        },
+        {
+          "e": "🏆",
+          "q": "How should sharing work?",
+          "a": "Let **trusted friends** share custom games and **invent their own achievements**, with AI tools usable **from the couch**."
+        }
+      ]
+    }
+  ]
+}

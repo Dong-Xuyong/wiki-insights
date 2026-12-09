@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 591,
-  "insightsCount": 578,
-  "conceptCount": 3800,
+  "videoCount": 592,
+  "insightsCount": 579,
+  "conceptCount": 3804,
   "sections": [
     {
       "id": "architecture",
@@ -52,7 +52,7 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 166,
+    "agents": 167,
     "systems": 36,
     "build": 70,
     "human": 29,
@@ -45869,6 +45869,67 @@
       ],
       "conceptCount": 9,
       "added": "2026-12-08"
+    },
+    {
+      "slug": "xbox-cli-linux-nda-friction-primetime",
+      "title": "XBox absolutely cooked",
+      "video_id": "VRhtapUjfpM",
+      "platform": "youtube",
+      "url": "https://youtu.be/VRhtapUjfpM",
+      "duration_min": 19,
+      "creator": "the-primetime",
+      "updated": "2026-12-09",
+      "created": "2026-12-09",
+      "section": "agents",
+      "tags": [
+        "developer-experience",
+        "game-dev",
+        "cli",
+        "news"
+      ],
+      "keywords": [
+        "developer-experience",
+        "game-dev",
+        "cli",
+        "news",
+        "developer experience",
+        "game dev",
+        "the primetime",
+        "CLIs vs MCPs",
+        "Curation Friction vs Local Dev Friction",
+        "Slop Asymmetry",
+        "Zero-to-Play Time"
+      ],
+      "summary": "the primetime reacts to xbox (part of microsoft) announcing on 2 December 2026 that it wants to make building for Xbox easier: an Xbox CLI in preview on GitHub that runs natively on Linux, playtests from the terminal, build-readiness checks, publishing of playtest builds, JSON output for every command and an Xbox skill that gives coding agents a guide matching the installed version. Every retail Xbox can now act as a dev kit. ThePrimeagen was excited because he wants to vibe-code small couch games with his kids, and he praises the CLI's polish (a small ASCII animation) as the kind of detail that makes a tool feel good.\n\nThen he hit the wall: you have to build with the Windows Game Development Kit (so Linux needs Wine), sign an NDA even to playtest on Xbox for PC, apply for a Partner Center ID with business details and wait more than 24 hours to be approved, which is the opposite of zero to play time. He accepts friction at publishing time, because AI is flooding Steam with low-quality games and a curated store with a higher bar has real value, but argues local development should be instant (curation friction vs local dev friction). His five tips to Microsoft: get from zero to playing on your own Xbox in minutes (same account signed in on both), ship a strong asset library, support hot reloading with saved state, let trusted friends share custom games and invent their own achievements, and integrate AI tools so you can change the game by voice from the couch. He closes that 99.9% of vibe-coded games will be bad, just as most handcrafted ones were, so remove the roadblocks and let the few gems appear. Namespace (remote Bazel builds) sponsor segment near the start.",
+      "key_insights": [
+        "Measure a developer platform by time from install to first run; NDAs and approval queues kill the excitement a good CLI creates.",
+        "Put friction at publishing, where curation protects quality, not at local development, where it only stops people trying.",
+        "Agent-ready CLIs now ship JSON output for every command plus a version-matched skill for coding agents.",
+        "Small polish such as a nice terminal animation makes a tool feel cared for and is worth the extra time.",
+        "Most ideas were bad before AI too; cheaper building surfaces more bad ideas and a few gems, so curation matters more."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "clis-vs-mcps",
+          "title": "CLIs vs MCPs",
+          "e": "🛠️"
+        },
+        {
+          "slug": "curation-friction-vs-local-dev-friction",
+          "title": "Curation Friction vs Local Dev Friction"
+        },
+        {
+          "slug": "slop-asymmetry",
+          "title": "Slop Asymmetry"
+        },
+        {
+          "slug": "zero-to-play-time",
+          "title": "Zero-to-Play Time"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-09"
     }
   ]
 }
