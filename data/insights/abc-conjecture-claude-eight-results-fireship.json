@@ -1,0 +1,65 @@
+{
+  "slug": "abc-conjecture-claude-eight-results-fireship",
+  "sections": [
+    {
+      "title": "What was claimed",
+      "items": [
+        {
+          "e": "🧮",
+          "q": "What did Levent Alpagay announce in December 2026?",
+          "a": "**Eight more results** found by heavily using **Claude**, led by the **abc conjecture**."
+        },
+        {
+          "e": "➕",
+          "q": "What does the abc conjecture say?",
+          "a": "If a + b = c with no shared factors, c is **almost never much bigger** than the **product of their distinct primes**."
+        },
+        {
+          "e": "🔑",
+          "q": "Why would abc matter so much?",
+          "a": "Much of **Fermat's Last Theorem** would shrink to a short argument, and **decades of papers** that assume it would stand."
+        }
+      ]
+    },
+    {
+      "title": "Ideas for programmers",
+      "items": [
+        {
+          "e": "🛑",
+          "q": "What is an ineffective proof?",
+          "a": "It shows solutions are **finite** but gives **no bound**, so a search program **never knows when to stop**."
+        },
+        {
+          "e": "🔁",
+          "q": "What is the Skolem problem?",
+          "a": "Whether a recurrence like **Fibonacci ever hits zero**; nobody has known since the **1930s** if an algorithm can decide it."
+        },
+        {
+          "e": "🧩",
+          "q": "Where did all eight results reportedly come from?",
+          "a": "**One new definition**, like finding **the right abstraction** for whole numbers."
+        }
+      ]
+    },
+    {
+      "title": "Why the proofs are hidden",
+      "items": [
+        {
+          "e": "🙈",
+          "q": "What did he actually post?",
+          "a": "**41 Lean files** whose proofs are **`sorry`**, which tells Lean to **assume the theorem** is true."
+        },
+        {
+          "e": "🏃",
+          "q": "Why is he holding back the definition?",
+          "a": "After Navier-Stokes, **OpenAI reproduced** a similar proof **within days** using many agents."
+        },
+        {
+          "e": "✅",
+          "q": "Why did people take him seriously?",
+          "a": "His last result shipped as **17 million lines of Lean** that maintainers **confirmed within a day**."
+        }
+      ]
+    }
+  ]
+}

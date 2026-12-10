@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 592,
-  "insightsCount": 579,
-  "conceptCount": 3804,
+  "videoCount": 597,
+  "insightsCount": 584,
+  "conceptCount": 3813,
   "sections": [
     {
       "id": "architecture",
@@ -54,12 +54,12 @@
     "architecture": 8,
     "agents": 167,
     "systems": 36,
-    "build": 70,
-    "human": 29,
+    "build": 71,
+    "human": 30,
     "performance": 72,
-    "mind": 48,
+    "mind": 49,
     "relationships": 75,
-    "other": 87
+    "other": 89
   },
   "videos": [
     {
@@ -45930,6 +45930,242 @@
       ],
       "conceptCount": 4,
       "added": "2026-12-09"
+    },
+    {
+      "slug": "abc-conjecture-claude-eight-results-fireship",
+      "title": "Anthropic's mathematician is hiding his work from OpenAI...",
+      "video_id": "UiZvk0CbId4",
+      "platform": "youtube",
+      "url": "https://youtu.be/UiZvk0CbId4",
+      "duration_min": 5,
+      "creator": "fireship",
+      "updated": "2026-12-10",
+      "created": "2026-12-10",
+      "section": "other",
+      "tags": [
+        "ai",
+        "math",
+        "formal-verification",
+        "news"
+      ],
+      "keywords": [
+        "ai",
+        "math",
+        "formal-verification",
+        "news",
+        "formal verification",
+        "fireship",
+        "Effective vs Ineffective Proof",
+        "Machine-Checked but Unexplained Proof"
+      ],
+      "summary": "fireship's Code Report (9 December 2026) covers levent alpagay, the anthropic mathematician who earlier disproved the Jacobian conjecture and clashed with OpenAI over Navier-Stokes. This week he tweeted eight more results obtained by \"heavily using Claude\", led by the abc conjecture (if a + b = c with no shared factors, c is almost never much bigger than the product of the distinct primes dividing them). If true, it would compress much of Fermat's Last Theorem into a short argument and unlock decades of papers that assume it. Last time he shipped about 17 million lines of lean theorem prover across 175,000 files, which Lean maintainers confirmed within a day, so people took the claim seriously.\n\nSeveral results are effective versions of old theorems such as Faltings' proof of the Mordell conjecture: an ineffective proof says there are finitely many solutions but gives no bound, so a search program never knows when to stop; an effective proof gives the bound (effective vs ineffective proof). The one programmers should care about is the Skolem problem: does a linear recurrence like Fibonacci ever hit zero? Nobody has known since the 1930s whether an algorithm can decide it. All eight results reportedly come from one new definition, \"the right abstraction\" for whole numbers. But he only posted 41 Lean files whose proofs are sorry (assumed true), because after the Navier-Stokes episode OpenAI appeared days later with a similar proof, so he is holding the definition until the paper is out. Paper (design canvas for coding agents over MCP) sponsor segment at the end.",
+      "key_insights": [
+        "An effective proof gives a bound, so a program searching for solutions knows when to stop; an ineffective proof only says the list is finite.",
+        "The Skolem problem (does a linear recurrence ever hit zero?) has been open since the 1930s; deciding it is a real algorithmic question.",
+        "In Lean, sorry marks a theorem as assumed, so posting statements with sorry proves nothing yet.",
+        "A single new definition (the right abstraction) can unlock many results at once, in math as in code.",
+        "Open research with AI now has a scooping risk: competitors with many agents can reproduce a shared idea in days."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "effective-vs-ineffective-proof",
+          "title": "Effective vs Ineffective Proof"
+        },
+        {
+          "slug": "machine-checked-but-unexplained-proof",
+          "title": "Machine-Checked but Unexplained Proof"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "fed-rate-hike-23-hour-trading-graham-stephan",
+      "title": "BREAKING: The Federal Reserve Just Broke The Stock Market",
+      "video_id": "hMJfxEyXGuQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/hMJfxEyXGuQ",
+      "duration_min": 16,
+      "creator": "graham-stephan",
+      "updated": "2026-12-10",
+      "created": "2026-12-10",
+      "section": "build",
+      "tags": [
+        "money",
+        "investing",
+        "stock-market",
+        "news"
+      ],
+      "keywords": [
+        "money",
+        "investing",
+        "stock-market",
+        "news",
+        "stock market",
+        "graham stephan",
+        "Dollar-Cost Averaging Investing",
+        "Overnight Trading Thin Liquidity"
+      ],
+      "summary": "graham stephan reacts to the federal reserve raising rates by another 25 basis points, its second hike of the year, with inflation back near 3.8% and more hikes expected. Context: stocks just had their worst November since 2008, US home sales are at a 16-year low and many fear an AI bubble followed by a recession. He first covers the move to 23-hour stock trading on weekdays: more access for international investors and instant reaction to overnight news, but thin overnight liquidity means small orders can swing prices, more room for manipulation and more late-night impulse trading (overnight trading thin liquidity).\n\nHis main advice is about behaviour, not prediction. A market drop is within historical norms; it hurts most if you are a few years from retirement, and it is an opportunity if you have decades ahead and spare money to keep buying. Most investors underperform because they buy at peak excitement and sell at the bottom, locking in losses, while someone who simply bought and forgot would do fine (Dollar-Cost Averaging Investing). Upside sponsor segment and Blossom portfolio plug.",
+      "key_insights": [
+        "Rate hikes and market drops are within historical norms; your time horizon decides whether they are a threat or a discount.",
+        "Overnight trading hours have thin liquidity, so small orders can move prices and invite manipulation and impulse trades.",
+        "Most investors lose by buying at peak excitement and selling at the bottom; doing nothing after buying beats that cycle.",
+        "If you have decades ahead and spare cash, keep buying through the dip rather than trying to time it."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "dollar-cost-averaging-investing",
+          "title": "Dollar-Cost Averaging Investing",
+          "e": "📅"
+        },
+        {
+          "slug": "overnight-trading-thin-liquidity",
+          "title": "Overnight Trading Thin Liquidity"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "jre-2593-dave-stewart-eurythmics",
+      "title": "Joe Rogan Experience #2593 - Dave Stewart",
+      "video_id": "bS7CtHGEGjc",
+      "platform": "youtube",
+      "url": "https://youtu.be/bS7CtHGEGjc",
+      "duration_min": 167,
+      "creator": "joe-rogan",
+      "updated": "2026-12-10",
+      "created": "2026-12-10",
+      "section": "human",
+      "tags": [
+        "podcast",
+        "music",
+        "creativity"
+      ],
+      "keywords": [
+        "podcast",
+        "music",
+        "creativity",
+        "joe rogan",
+        "Bedroom Studio Breakthrough",
+        "Music Mastery Before Fame"
+      ],
+      "summary": "joe rogan talks with dave stewart, co-founder of Eurythmics with Annie Lennox, about a life in music around his new album \"The Way It Was Back Then\". Stewart wanted to be a footballer until a tackle broke his knee in three places; in hospital he turned to the guitar and blues records, which later became his Deep Blues film and song. He recalls meeting Lennox, introducing her to his very creative mother within about 27 hours, and making half of the Sweet Dreams album in a bedroom and then a cramped attic of a picture-framing factory on a cheap drum machine and four-track, convinced while he worked that it could be extraordinary (bedroom studio breakthrough). Rogan remembers how new the mix of electronic music and Lennox's soulful voice felt.\n\nHe shares stories of the music business (building a studio near his friend Tom Petty in LA, a dark story about an RCA boss), not missing a show through the 80s, getting pneumonia twice this year with an old lung problem, playing slide guitar in the studio, reworking his hits live the way Bob Dylan does, and a Polish vodka family that greeted him with a whole village and a band playing Sweet Dreams. His creative rule for business and art: when things go wrong, step back and ask whether you were meant to go another way, faster now than ever. Perplexity and electrolyte sponsor reads.",
+      "key_insights": [
+        "A career-ending injury pushed Stewart from football to guitar; setbacks often redirect people to their real craft.",
+        "Half of Sweet Dreams was made in a bedroom on cheap gear; limits did not stop a breakthrough sound.",
+        "When a project goes wrong, step back and ask whether it should go another way instead of forcing it.",
+        "Reworking old hits live keeps performing exciting for the artist."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "bedroom-studio-breakthrough",
+          "title": "Bedroom Studio Breakthrough"
+        },
+        {
+          "slug": "music-mastery-before-fame",
+          "title": "Music Mastery Before Fame",
+          "e": "🎻"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "jre-2594-luke-reagan-lost-civilizations",
+      "title": "Joe Rogan Experience #2594 - Luke Reagan",
+      "video_id": "l_bK8d5cq-Y",
+      "platform": "youtube",
+      "url": "https://youtu.be/l_bK8d5cq-Y",
+      "duration_min": 171,
+      "creator": "joe-rogan",
+      "updated": "2026-12-10",
+      "created": "2026-12-10",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "history",
+        "archaeology",
+        "exploration"
+      ],
+      "keywords": [
+        "podcast",
+        "history",
+        "archaeology",
+        "exploration",
+        "joe rogan",
+        "Post-Contact Disease Collapse"
+      ],
+      "summary": "joe rogan talks with explorer and YouTuber luke reagan (Luke Caverns), just elected to the Explorers Club (the US answer to the Royal Geographical Society, home of Shackleton, Roosevelt, Hiram Bingham and James Cameron). Reagan describes expeditions across the Americas: cliff dwellings at the Gila River in the American Southwest, abseiling 500 feet into a Maya sinkhole and crawling lava tubes for hours to find children sacrificed where water emerged, a drought ritual he now sees echoed in the Southwest.\n\nA main theme is how much civilization the Americas had before Europeans: early explorers such as Francisco de Orellana described Amazon societies comparable to Mesoamerica, and lost cities in Panama hold rulers buried in gold who died right after contact, because European diseases spread ahead of the conquistadors and wiped out whole civilizations (post contact disease collapse). Uncontacted tribes are the survivors, and their hostility makes sense given 500 years of disease, slavery and rubber-trade capture. They also discuss Tenochtitlan's beauty as seen by Cortés's men, jaguar wars over livestock, and a planned lidar survey of remote valleys with Basemap Consulting and the Explorers Club. Perplexity, DraftKings and AG1 sponsor reads.",
+      "key_insights": [
+        "European diseases often reached American civilizations before Europeans did, so many collapsed before anyone recorded them.",
+        "The hostility of uncontacted tribes is a reasonable response to centuries of disease, slavery and forced labour.",
+        "Lidar surveys now reveal ruins hidden under jungle that surface explorers could not see.",
+        "Drought rituals at water sources show up across Maya and American Southwest cultures."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "post-contact-disease-collapse",
+          "title": "Post-Contact Disease Collapse"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-10"
+    },
+    {
+      "slug": "tyson-fury-anthony-joshua-sit-down-doac",
+      "title": "Tyson Fury & Anthony Joshua: The Unfiltered Sit-Down They Thought Would Never Happen!",
+      "video_id": "GfzOnhAAk48",
+      "platform": "youtube",
+      "url": "https://youtu.be/GfzOnhAAk48",
+      "duration_min": 73,
+      "creator": "the-diary-of-a-ceo",
+      "updated": "2026-12-10",
+      "created": "2026-12-10",
+      "section": "mind",
+      "tags": [
+        "boxing",
+        "mental-health",
+        "identity",
+        "podcast"
+      ],
+      "keywords": [
+        "boxing",
+        "mental-health",
+        "identity",
+        "podcast",
+        "mental health",
+        "the diary of a ceo",
+        "Athlete Identity Retirement Crisis",
+        "Parking Trauma for the Mission"
+      ],
+      "summary": "steven bartlett sits down with heavyweight rivals tyson fury and anthony joshua ahead of their all-British stadium fight. Fury grew up in a boxing family and set out to be heavyweight champion of the world; he was a timid child who hid in a cupboard at six, which he later recognised as anxiety after his 2017 mental breakdown and treatment. He chose to be the flamboyant, controversial \"villain\" because the most remembered champions (Ali, Tyson, Foreman) were. Joshua started boxing at 18, won Olympic gold three years later, and describes still adjusting from \"Fei\" to the brand-friendly \"Anthony Joshua\", staying a man of the people and focused on legacy.\n\nBoth talk about loss: Joshua's cousin was murdered after watching one of his fights, and they say life is short, so keep a small circle of \"core soldiers\" and family. Fury says he now lives by duty rather than friendship, and openly says he does not process trauma or boxing during a camp; he parks it for later (parking trauma for the mission), which Bartlett pushes back on from his own experience. Joshua describes the frustration after losing the Usyk rematch and being out of the undisputed race, and how he reminds himself boxing will end so his life doesn't turn to chaos when it does (Athlete Identity Retirement Crisis). Progressive and ketone sponsor reads.",
+      "key_insights": [
+        "Fury only named his lifelong anxiety and depression after a 2017 breakdown; getting a diagnosis reframed his whole childhood.",
+        "Parking trauma to stay on mission works short term, but it is deferred work, not processed work.",
+        "Joshua prepares for the end of his career in advance so losing boxing doesn't turn his life to chaos.",
+        "After loss, both narrow their circle to a few reliable people and family instead of many friends.",
+        "Fury chose a controversial persona deliberately, copying what made past champions memorable."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "athlete-identity-retirement-crisis",
+          "title": "Athlete Identity Retirement Crisis",
+          "e": "🏆"
+        },
+        {
+          "slug": "parking-trauma-for-the-mission",
+          "title": "Parking Trauma for the Mission"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-10"
     }
   ]
 }
