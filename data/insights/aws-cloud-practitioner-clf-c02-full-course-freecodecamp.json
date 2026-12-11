@@ -1,0 +1,125 @@
+{
+  "slug": "aws-cloud-practitioner-clf-c02-full-course-freecodecamp",
+  "sections": [
+    {
+      "title": "Exam basics",
+      "items": [
+        {
+          "e": "📝",
+          "q": "How is the CLF-C02 exam built?",
+          "a": "**65 questions** (50 scored, 15 unscored), **90 minutes**, pass mark about **70%**."
+        },
+        {
+          "e": "🎯",
+          "q": "What practice-exam score should you aim for?",
+          "a": "About **85%** on practice exams, which lands near **75%** on the real one; do not chase 100%."
+        },
+        {
+          "e": "⏳",
+          "q": "How long does it take to prepare?",
+          "a": "About **24 hours** on average, for example **1-2 hours a day for 14 days**; **30 hours** for a beginner."
+        },
+        {
+          "e": "🗂️",
+          "q": "What are the four exam domains?",
+          "a": "**Cloud concepts**, **security and compliance**, **cloud technology and services** (the biggest), and **billing, pricing and support**."
+        }
+      ]
+    },
+    {
+      "title": "Domain 1: Cloud concepts",
+      "items": [
+        {
+          "e": "☁️",
+          "q": "What are the seven advantages of cloud in this course?",
+          "a": "**Cost effective, global, secure, reliable, scalable, elastic and current**; AWS's own list adds agility and high availability."
+        },
+        {
+          "e": "📈",
+          "q": "What is the difference between scalable and elastic?",
+          "a": "**Scalable** means add or remove resources with demand; **elastic** means **automating** that during spikes and drops."
+        },
+        {
+          "e": "🏛️",
+          "q": "What are the five Well-Architected pillars?",
+          "a": "**Operational excellence, security, reliability, performance efficiency and cost optimization**; you can **trade off pillars** by context."
+        }
+      ]
+    },
+    {
+      "title": "Domain 2: Security and compliance",
+      "items": [
+        {
+          "e": "🤝",
+          "q": "Who secures what in the shared responsibility model?",
+          "a": "**AWS** secures the **physical** layer and managed service software; **you** secure **IAM, OS, firewalls and data configuration**."
+        },
+        {
+          "e": "🛡️",
+          "q": "What does zero trust mean?",
+          "a": "**Trust no one and verify everything**; **identity** becomes the primary security perimeter."
+        },
+        {
+          "e": "🧅",
+          "q": "What are the defense-in-depth layers?",
+          "a": "Data, applications, compute, network, perimeter, **identity and access**, and the **physical** layer."
+        },
+        {
+          "e": "🔍",
+          "q": "How do you build intelligent threat detection on AWS?",
+          "a": "Feed **CloudTrail** logs into **GuardDuty** and then **Detective**; it needs real expertise."
+        }
+      ]
+    },
+    {
+      "title": "Domain 3: Cloud technology and services",
+      "items": [
+        {
+          "e": "💾",
+          "q": "What are the three kinds of storage?",
+          "a": "**Block** (EBS), **file** (EFS) and **object** (S3), which stores a **key, value and metadata** in buckets."
+        },
+        {
+          "e": "🗃️",
+          "q": "When do you pick EFS over EBS?",
+          "a": "When **multiple VMs or users** need to share **one file system**; EBS is a drive for **one** VM."
+        },
+        {
+          "e": "🔤",
+          "q": "Why learn AWS initialisms?",
+          "a": "They let you read service names and questions **faster**, and people use the **short forms**; POLP is a **concept**, not a service."
+        }
+      ]
+    },
+    {
+      "title": "Domain 4: Billing, pricing and support",
+      "items": [
+        {
+          "e": "💸",
+          "q": "What are the five EC2 pricing models?",
+          "a": "**On-Demand, Spot, Reserved, Dedicated and Savings Plans**."
+        },
+        {
+          "e": "⚡",
+          "q": "When do you use Spot instances?",
+          "a": "For **interruptible** non-critical jobs; they save **up to 90%** but can be **stopped any time**."
+        },
+        {
+          "e": "📅",
+          "q": "What does Reserved pricing give you?",
+          "a": "**Up to 75%** off for **steady, predictable** use on a **1- or 3-year** term; you can resell unused ones."
+        },
+        {
+          "e": "🧑‍💼",
+          "q": "What does only the Enterprise support plan include?",
+          "a": "A **concierge team** and a **Technical Account Manager (TAM)**; Developer has **no third-party** support."
+        },
+        {
+          "e": "🧾",
+          "q": "What does consolidated billing do?",
+          "a": "Pays for **many accounts on one bill** from the management account and pools usage for **volume discounts**."
+        }
+      ]
+    }
+  ]
+}

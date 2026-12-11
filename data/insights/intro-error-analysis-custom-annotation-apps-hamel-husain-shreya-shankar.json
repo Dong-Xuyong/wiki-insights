@@ -1,0 +1,100 @@
+{
+  "slug": "intro-error-analysis-custom-annotation-apps-hamel-husain-shreya-shankar",
+  "sections": [
+    {
+      "title": "Why look at data",
+      "items": [
+        {
+          "e": "🔎",
+          "q": "What is the highest-ROI activity in building an AI product?",
+          "a": "**Looking at your data** (manual inspection); it also tells you **what to invest in and what to measure**."
+        },
+        {
+          "e": "🔨",
+          "q": "What is whack-a-mole in AI development?",
+          "a": "Fixing one problem with prompts or RAG tweaks while **breaking another**, with **no way to measure progress**."
+        },
+        {
+          "e": "🔢",
+          "q": "How many examples should you read?",
+          "a": "Start with **20**; Shankar uses about **30**; stop when **5-10 more** show **no new failure modes**."
+        }
+      ]
+    },
+    {
+      "title": "Custom annotation apps",
+      "items": [
+        {
+          "e": "🛠️",
+          "q": "Why build your own annotation app?",
+          "a": "You can **render outputs as users see them** (an email looks like an email), which cuts **friction** versus a spreadsheet."
+        },
+        {
+          "e": "⌨️",
+          "q": "Which features did the vibe-coded app have?",
+          "a": "**Hotkeys**, a **feedback box**, a **persistent feedback table** and **save/export**, in Flask plus HTML."
+        },
+        {
+          "e": "⏱️",
+          "q": "How long does it take to vibe-code one?",
+          "a": "Under **10 minutes** of round trip with AI-assisted coding; add features like **search** later."
+        },
+        {
+          "e": "🎙️",
+          "q": "How can you make note-taking easier?",
+          "a": "Use **voice transcription** (Mac Whisper, Whisper Flow) instead of typing."
+        }
+      ]
+    },
+    {
+      "title": "Annotating well",
+      "items": [
+        {
+          "e": "📝",
+          "q": "What do you write first when annotating?",
+          "a": "**Free-form notes** on what is wrong; **do not categorise or root-cause** yet."
+        },
+        {
+          "e": "🐢",
+          "q": "How fast should you go at first?",
+          "a": "**Slowly**: minutes per output on the first several; an hour here pays back **hugely**."
+        },
+        {
+          "e": "🌊",
+          "q": "What is criteria drift?",
+          "a": "Your **standards change** as you read more outputs, so you revisit earlier labels."
+        },
+        {
+          "e": "➖",
+          "q": "Should you write positive or critical feedback first?",
+          "a": "**Critical** first; add **affirmative** notes later, for instance when building an **LLM judge**."
+        },
+        {
+          "e": "🎯",
+          "q": "Do you need to list every problem?",
+          "a": "No, note the **smoking gun** for why the output is wrong."
+        }
+      ]
+    },
+    {
+      "title": "Next steps",
+      "items": [
+        {
+          "e": "📋",
+          "q": "What do you do with the notes afterwards?",
+          "a": "**Group them into categories** and make a **pivot table** of errors per category."
+        },
+        {
+          "e": "🚫",
+          "q": "Should you start with an LLM judge?",
+          "a": "No, **read the outputs yourself first**; the LLM will **anchor** you."
+        },
+        {
+          "e": "🔧",
+          "q": "What if many failure modes show up in 20 examples?",
+          "a": "Go back to **prompt engineering** first, then write **LLM-judge prompts** per failure mode."
+        }
+      ]
+    }
+  ]
+}

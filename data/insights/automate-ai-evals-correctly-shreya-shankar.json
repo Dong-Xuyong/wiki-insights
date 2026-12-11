@@ -1,0 +1,95 @@
+{
+  "slug": "automate-ai-evals-correctly-shreya-shankar",
+  "sections": [
+    {
+      "title": "Why evals can't be fully automated",
+      "items": [
+        {
+          "e": "🧠",
+          "q": "Why can't you fully automate evals?",
+          "a": "What good means lives **in your head, not in the traces**, so your **judgment is the differentiator**."
+        },
+        {
+          "e": "🤖",
+          "q": "What goes wrong when you ask an agent to evaluate your app?",
+          "a": "It **misses taste-specific issues**, gives **wrong priorities** and has **no reuse** across runs."
+        },
+        {
+          "e": "💾",
+          "q": "What should you persist between eval runs?",
+          "a": "The **failure modes and their definitions**, in memory or code, so the next run reuses them."
+        }
+      ]
+    },
+    {
+      "title": "The evals lifecycle",
+      "items": [
+        {
+          "e": "🔁",
+          "q": "What are the three steps of the evals lifecycle?",
+          "a": "**Analyze** failures, **measure** how prevalent each is, then **improve**."
+        },
+        {
+          "e": "📊",
+          "q": "How common are the top failure modes?",
+          "a": "About **80%** of issues come from **20%** of the failure modes (Pareto), so fix the common ones first."
+        },
+        {
+          "e": "🪜",
+          "q": "Where does AI help most in the lifecycle?",
+          "a": "**Later**: measurement and prompt optimization; the early **error analysis** is taste-specific."
+        }
+      ]
+    },
+    {
+      "title": "AI-assisted error analysis",
+      "items": [
+        {
+          "e": "🖥️",
+          "q": "What does the error analysis skill build?",
+          "a": "A **review app** with a **trace viewer, map view and progress view**."
+        },
+        {
+          "e": "✍️",
+          "q": "How do you give feedback in the review app?",
+          "a": "**In situ**: highlight the text and write the note; the agent **monitors** and builds the taxonomy."
+        },
+        {
+          "e": "🌳",
+          "q": "What do breadth and depth mean in annotation?",
+          "a": "**Breadth**: cover many failure modes; **depth**: find **many examples** of each."
+        },
+        {
+          "e": "🎲",
+          "q": "Why sample traces by cluster?",
+          "a": "So you don't review all of them; but the sample is a **guess**, not perfect."
+        }
+      ]
+    },
+    {
+      "title": "Loop, risk and worst cases",
+      "items": [
+        {
+          "e": "🔂",
+          "q": "Why review traces more than once?",
+          "a": "New **failure modes appear** on re-reading; Shankar found **\"matters\"** overuse only by the **third** essay."
+        },
+        {
+          "e": "🧭",
+          "q": "Who owns the failure taxonomy?",
+          "a": "**You**: let the agent **apply** your labels at scale, not invent new categories."
+        },
+        {
+          "e": "⚖️",
+          "q": "Should every AI app have the same accuracy bar?",
+          "a": "No: **internal tools** need less rigor than **customer-facing** apps; reason from **worst-case scenarios**."
+        },
+        {
+          "e": "🚨",
+          "q": "How do you find worst cases?",
+          "a": "Give an agent your **traces and app description** and ask what the **worst things for the user** could be."
+        }
+      ]
+    }
+  ]
+}

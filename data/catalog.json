@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 599,
-  "insightsCount": 586,
-  "conceptCount": 3824,
+  "videoCount": 602,
+  "insightsCount": 589,
+  "conceptCount": 3847,
   "sections": [
     {
       "id": "architecture",
@@ -59,7 +59,7 @@
     "performance": 72,
     "mind": 50,
     "relationships": 75,
-    "other": 90
+    "other": 93
   },
   "videos": [
     {
@@ -46304,6 +46304,243 @@
         }
       ],
       "conceptCount": 9,
+      "added": "2026-12-11"
+    },
+    {
+      "slug": "automate-ai-evals-correctly-shreya-shankar",
+      "title": "How to Automate AI Evals (Correctly)",
+      "video_id": "tqUDjc1HzO4",
+      "platform": "youtube",
+      "url": "https://youtu.be/tqUDjc1HzO4",
+      "duration_min": 28,
+      "creator": "shreya-shankar",
+      "updated": "2026-12-11",
+      "created": "2026-12-11",
+      "section": "other",
+      "tags": [
+        "evals",
+        "ai-engineering",
+        "error-analysis",
+        "agents"
+      ],
+      "keywords": [
+        "evals",
+        "ai-engineering",
+        "error-analysis",
+        "agents",
+        "ai engineering",
+        "error analysis",
+        "shreya shankar",
+        "AI Evals Lifecycle (Analyze, Measure, Improve)",
+        "AI Writing Slop Traits",
+        "AI-Assisted Error Analysis Review App",
+        "Eval Error Analysis (Open and Axial Coding)",
+        "Evals Cannot Be Fully Automated",
+        "Loop Over Traces for New Failure Modes",
+        "Risk-Based AI Evals"
+      ],
+      "summary": "shreya shankar opens the 12-part AI product engineering mini course hosted by hamel husain. Her thesis: vendors want to automate evals end to end, but you cannot farm evals out to your coding agent because what \"good\" means lives in your head, not in the traces (evals cannot be fully automated). You can still use AI to express and apply your judgment faster. She frames evals as a three-step lifecycle: analyze the failures, measure how prevalent each is (80% of issues come from 20% of failure modes), then improve (ai evals lifecycle analyze measure improve). AI is weakest in the early, taste-specific analysis and stronger toward measurement and prompt optimization.\n\nShe walks through three common mistakes. One: asking an agent to \"evaluate my app\": it misses taste-specific issues, mis-prioritises (and gives vague findings) and nothing is reused across runs. Instead use AI inside specific steps: her open-source error-analysis skill has the agent understand the data, design a visual encoding, build a review app (trace, map and progress views), cluster and sample, then monitor your in-situ annotations and build the failure taxonomy while you aim for breadth and depth (ai assisted error analysis review app). Two: reviewing each trace only once. Looping over the data surfaces new failure modes (she only noticed \"matters\" overuse by the third essay); have the agent back-apply each new annotation to already reviewed traces, but keep the taxonomy yours (loop over traces for new failure modes). Three: a uniform accuracy bar for every app. Internal Slack summarisers need less rigor than customer-facing apps, so reason about worst-case scenarios up front (sabotaged citations, leaked source material), with an agent's help, and work backwards to evals and guardrails (risk based ai evals).\n\nThe demo analyses 33 AI-generated blog articles (21 sampled) for \"AI slop\": colons, incomplete sentences, \"it's not X, it's Y\" framing and overuse of \"matters\" (ai writing slop traits). She ends: there will always be a human element, because only you can externalise your taste.",
+      "key_insights": [
+        "Do not ask an agent to \"do evals\"; split the workflow into steps and stay interactive.",
+        "Persist failure modes and definitions (memory or code) so later runs reuse them.",
+        "Analysis is the hardest step; AI automates measurement and prompt optimisation better.",
+        "Loop over your traces more than once; new failure modes appear on re-reading.",
+        "Let the agent apply your labels at scale; do not let it invent your taxonomy.",
+        "Scale eval rigor to the risk of the app, working back from worst-case scenarios."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-evals-lifecycle-analyze-measure-improve",
+          "title": "AI Evals Lifecycle (Analyze, Measure, Improve)"
+        },
+        {
+          "slug": "ai-writing-slop-traits",
+          "title": "AI Writing Slop Traits"
+        },
+        {
+          "slug": "ai-assisted-error-analysis-review-app",
+          "title": "AI-Assisted Error Analysis Review App"
+        },
+        {
+          "slug": "eval-error-analysis-open-axial-coding",
+          "title": "Eval Error Analysis (Open and Axial Coding)"
+        },
+        {
+          "slug": "evals-cannot-be-fully-automated",
+          "title": "Evals Cannot Be Fully Automated"
+        },
+        {
+          "slug": "loop-over-traces-for-new-failure-modes",
+          "title": "Loop Over Traces for New Failure Modes"
+        },
+        {
+          "slug": "risk-based-ai-evals",
+          "title": "Risk-Based AI Evals"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2026-12-11"
+    },
+    {
+      "slug": "aws-cloud-practitioner-clf-c02-full-course-freecodecamp",
+      "title": "AWS Certified Cloud Practitioner Certification Course 2026 (CLF-C02) - Pass the Exam!",
+      "video_id": "7HKot-brXFE",
+      "platform": "youtube",
+      "url": "https://youtu.be/7HKot-brXFE",
+      "duration_min": 827,
+      "creator": "freecodecamp",
+      "updated": "2026-12-11",
+      "created": "2026-12-11",
+      "section": "other",
+      "tags": [
+        "aws",
+        "cloud",
+        "certification",
+        "study"
+      ],
+      "keywords": [
+        "aws",
+        "cloud",
+        "certification",
+        "study",
+        "freecodecamp",
+        "AWS Benefits of the Cloud (Seven Advantages)",
+        "AWS Block, File and Object Storage",
+        "AWS CLF-C02 Exam Blueprint",
+        "AWS EC2 Pricing Models",
+        "AWS Identity, Zero Trust and Defense in Depth",
+        "AWS Organizations and Consolidated Billing",
+        "AWS Service Initialisms",
+        "AWS Shared Responsibility Model",
+        "AWS Support Plans",
+        "AWS Well-Architected Five Pillars"
+      ],
+      "summary": "andrew brown exampro's full freeCodeCamp course (about 13.8 hours, published 14 May 2026) for the entry-level AWS Certified Cloud Practitioner exam, CLF-C02. His method: go through key lectures to memorise, do hands-on labs in your own account, and take a practice exam (a free one is on exampro.co). The exam has 65 questions (50 scored), 90 minutes, a pass mark of about 70% and a three-year validity; aim for 85% on practice tests (aws clf c02 exam blueprint). The course is a 50,000-ft view of cloud and AWS, not proof you can build workloads. Summary organised below by the four exam domains; the video itself follows the chapter order listed at the end.\n\nDomain 1, Cloud concepts. What cloud computing is, the benefits of cloud (AWS's reworked list and Brown's seven advantages: cost effective, global, secure, reliable, scalable, elastic, current), digital transformation, global infrastructure (regions, availability zones, edge and local zones; AWS had grown from 32 to 39 launched regions) and cloud architecture (aws cloud benefits seven advantages, aws well architected five pillars).\n\nDomain 2, Security and compliance. The aws shared responsibility model (AWS: physical and the managed service software; customer: IAM, OS, firewalls, data configuration), the zero trust model with identity as the new perimeter, defense in depth and the CIA triad (aws identity zero trust defense in depth), plus governance with AWS Organizations and service control policies (aws organizations consolidated billing). AWS can do zero trust but needs CloudTrail, GuardDuty and Detective stitched together.\n\nDomain 3, Cloud technology and services (the largest part of the course). Compute, EC2 and containers, serverless, storage (aws block file object storage), databases, networking, application integration, logging, ML/AI and big data, provisioning and Windows on AWS. Brown ends with a memory aid of AWS service initialisms (aws service initialisms).\n\nDomain 4, Billing, pricing and support. The five EC2 pricing models (aws ec2 pricing models), consolidated billing, free-forever services (which can still provision paid resources), Budgets and Cost Explorer, TCO and migration, and the four support plans (aws support plans).",
+      "key_insights": [
+        "Treat the exam as a bird's-eye view; do not skip it on the way to Solutions Architect, because it covers essential content.",
+        "Four domains; most points come from cloud technology and services, so know the core services.",
+        "Aim for 85% on practice exams to land around 75% on the real one; do not chase 100%.",
+        "Unscored questions exist: if one looks unfamiliar, keep calm and answer anyway (no penalty).",
+        "Shared responsibility: security of the cloud is AWS; configuration of what you run is yours.",
+        "Learn the support plans and EC2 pricing models; the exam asks about them directly."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "aws-cloud-benefits-seven-advantages",
+          "title": "AWS Benefits of the Cloud (Seven Advantages)"
+        },
+        {
+          "slug": "aws-block-file-object-storage",
+          "title": "AWS Block, File and Object Storage"
+        },
+        {
+          "slug": "aws-clf-c02-exam-blueprint",
+          "title": "AWS CLF-C02 Exam Blueprint"
+        },
+        {
+          "slug": "aws-ec2-pricing-models",
+          "title": "AWS EC2 Pricing Models"
+        },
+        {
+          "slug": "aws-identity-zero-trust-defense-in-depth",
+          "title": "AWS Identity, Zero Trust and Defense in Depth"
+        },
+        {
+          "slug": "aws-organizations-consolidated-billing",
+          "title": "AWS Organizations and Consolidated Billing"
+        },
+        {
+          "slug": "aws-service-initialisms",
+          "title": "AWS Service Initialisms"
+        },
+        {
+          "slug": "aws-shared-responsibility-model",
+          "title": "AWS Shared Responsibility Model"
+        },
+        {
+          "slug": "aws-support-plans",
+          "title": "AWS Support Plans"
+        },
+        {
+          "slug": "aws-well-architected-five-pillars",
+          "title": "AWS Well-Architected Five Pillars"
+        }
+      ],
+      "conceptCount": 10,
+      "added": "2026-12-11"
+    },
+    {
+      "slug": "intro-error-analysis-custom-annotation-apps-hamel-husain-shreya-shankar",
+      "title": "Intro To Error Analysis: Creating Custom Data Annotation Apps (4k version)",
+      "video_id": "qH1dZ8JLLdU",
+      "platform": "youtube",
+      "url": "https://youtu.be/qH1dZ8JLLdU",
+      "duration_min": 42,
+      "creator": "hamel-husain",
+      "updated": "2026-12-11",
+      "created": "2026-12-11",
+      "section": "other",
+      "tags": [
+        "evals",
+        "ai-engineering",
+        "error-analysis",
+        "vibe-coding"
+      ],
+      "keywords": [
+        "evals",
+        "ai-engineering",
+        "error-analysis",
+        "vibe-coding",
+        "ai engineering",
+        "error analysis",
+        "vibe coding",
+        "hamel husain",
+        "AI Evals Lifecycle (Analyze, Measure, Improve)",
+        "Annotation Criteria Drift",
+        "Custom Data Annotation App",
+        "Eval Error Analysis (Open and Axial Coding)",
+        "Look at Your Data First (Manual Audit)",
+        "Whack-a-Mole Prompt Fixing"
+      ],
+      "summary": "A lightning lesson from hamel husain and shreya shankar, previewing their AI evals course. Teams jump to frameworks (which RAG database, which agent framework) and rarely look at data, which is what they are stuck on. Manual inspection of data is the highest-ROI activity in building an AI product, and error analysis is the structured, time-tested way to do it: it shows what to invest in and what to measure (look at data first manual audit). Stages: look at data and annotate with free-form notes, group the notes into categories (LLMs can help at small scale), turn the result into a pivot table of error counts per category, ship improvements, and iterate. Without this, you play whack-a-mole with prompts and RAG tweaks (whack a mole prompt fixing).\n\nThe case study is a basic AI recruiter that writes personalised emails to resumes from a Kaggle dataset using Llama 3 70B; some emails feel wrong (they sound like rejections, greet \"Dear HR manager\", mix up sender and recipient, invent skills). Shankar vibe-codes a custom annotation app live (Flask plus HTML, resume left, email centre, feedback box right, arrow-key hotkeys, a persistent feedback table, save and export), and the hosts explain why custom beats Excel: a viewer can render the email as an email (custom data annotation app). They annotate several emails slowly, writing free-form notes, not root-causing, and watch criteria drift as they read (annotation criteria drift). Q&A: read around 20 to 30 examples and stop when new ones show no new failure modes; do not start with an LLM judge; focus on critical feedback early, add affirmative feedback when building an LLM judge; use voice transcription for notes. After categorising, go back to prompt engineering if failures are everywhere, or write LLM-judge prompts per failure mode (eval error analysis open axial coding).",
+      "key_insights": [
+        "Look at data before frameworks or LLM judges; 20 examples is enough to start.",
+        "Vibe-code your own viewer in minutes; render outputs the way users see them.",
+        "Write free-form notes on what is wrong; do not categorise or root-cause yet.",
+        "Slow down at first; minutes per output is normal for the first several.",
+        "Your criteria will drift; that is a reason to re-read, not a bug.",
+        "Stop when 5-10 more examples show nothing new."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-evals-lifecycle-analyze-measure-improve",
+          "title": "AI Evals Lifecycle (Analyze, Measure, Improve)"
+        },
+        {
+          "slug": "annotation-criteria-drift",
+          "title": "Annotation Criteria Drift"
+        },
+        {
+          "slug": "custom-data-annotation-app",
+          "title": "Custom Data Annotation App"
+        },
+        {
+          "slug": "eval-error-analysis-open-axial-coding",
+          "title": "Eval Error Analysis (Open and Axial Coding)"
+        },
+        {
+          "slug": "look-at-data-first-manual-audit",
+          "title": "Look at Your Data First (Manual Audit)"
+        },
+        {
+          "slug": "whack-a-mole-prompt-fixing",
+          "title": "Whack-a-Mole Prompt Fixing"
+        }
+      ],
+      "conceptCount": 6,
       "added": "2026-12-11"
     }
   ]
