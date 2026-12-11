@@ -1,0 +1,60 @@
+{
+  "slug": "jre-2595-jessica-jackson-josh-dubin",
+  "sections": [
+    {
+      "title": "Supervision",
+      "items": [
+        {
+          "e": "📊",
+          "q": "Where are most people in the US justice system?",
+          "a": "On **supervision**: about **4.5 million** on probation or parole vs **1.8 million** in prison."
+        },
+        {
+          "e": "⛓️",
+          "q": "What is a technical violation?",
+          "a": "Going back to prison for **breaking a rule**, not a crime, like **opening a car loan** without permission."
+        },
+        {
+          "e": "📜",
+          "q": "Why are supervision rules a problem?",
+          "a": "They are **applied to everyone** instead of being **tailored to the crime**."
+        }
+      ]
+    },
+    {
+      "title": "Wrongful convictions",
+      "items": [
+        {
+          "e": "👁️",
+          "q": "How can an eyewitness be sure and wrong?",
+          "a": "A **suggestive lineup** can create **sincere certainty** about the wrong person."
+        },
+        {
+          "e": "🧬",
+          "q": "What happened in the Ronald Cotton case?",
+          "a": "The victim was **100% sure** it was him; **DNA later cleared** him."
+        },
+        {
+          "e": "🎤",
+          "q": "Why do indictment press conferences matter?",
+          "a": "They present charges **as fact**, which undercuts the **presumption of innocence**."
+        }
+      ]
+    },
+    {
+      "title": "Changing the system",
+      "items": [
+        {
+          "e": "🗳️",
+          "q": "How has Reform Alliance made progress?",
+          "a": "**23 bills in 12 states**, many of them **conservative states**."
+        },
+        {
+          "e": "📰",
+          "q": "Why does public fear stay high?",
+          "a": "Media favours **rare tragedies** over the **many success stories** of people who come home."
+        }
+      ]
+    }
+  ]
+}

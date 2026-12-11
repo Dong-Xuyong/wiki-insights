@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 597,
-  "insightsCount": 584,
-  "conceptCount": 3813,
+  "videoCount": 599,
+  "insightsCount": 586,
+  "conceptCount": 3824,
   "sections": [
     {
       "id": "architecture",
@@ -57,9 +57,9 @@
     "build": 71,
     "human": 30,
     "performance": 72,
-    "mind": 49,
+    "mind": 50,
     "relationships": 75,
-    "other": 89
+    "other": 90
   },
   "videos": [
     {
@@ -46166,6 +46166,145 @@
       ],
       "conceptCount": 2,
       "added": "2026-12-10"
+    },
+    {
+      "slug": "jre-2595-jessica-jackson-josh-dubin",
+      "title": "Joe Rogan Experience #2595 - Jessica Jackson & Josh Dubin",
+      "video_id": "3SgEFvDzIxs",
+      "platform": "youtube",
+      "url": "https://youtu.be/3SgEFvDzIxs",
+      "duration_min": 151,
+      "creator": "joe-rogan",
+      "updated": "2026-12-11",
+      "created": "2026-12-11",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "criminal-justice",
+        "law"
+      ],
+      "keywords": [
+        "podcast",
+        "criminal-justice",
+        "law",
+        "criminal justice",
+        "joe rogan",
+        "Suggestive Identification Confabulation",
+        "Supervision Technical Violation Trap"
+      ],
+      "summary": "joe rogan hosts jessica jackson, CEO of the reform alliance and a driver of the 2018 First Step Act, and wrongful-conviction lawyer josh dubin. Jackson explains that about 4.5 million Americans are on probation or parole versus 1.8 million in prison, and that supervision conditions are applied to everyone rather than tailored to the crime. People get sent back for technical violations, not new crimes: a man jailed for two months for opening a car loan without permission, a man who missed a parole call and died after being returned to Parchman prison (supervision technical violation trap). Reform Alliance, started after Meek Mill's release, has passed 23 bills in 12 states, many conservative, and is pushing the Safer Supervision Act.\n\nDubin covers the Nelson Cruz case, tied to Brooklyn detectives with more than 20 overturned convictions, and the judge who presided while showing signs of Alzheimer's. He explains eyewitness confabulation through the Ronald Cotton case, where a suggestive lineup made a victim 100% sure of the wrong man (suggestive identification confabulation). They argue that press conferences at indictment undermine the presumption of innocence, that the media prefers tragedy to redemption stories, and that violent offenders and non-violent drug or white-collar cases need different treatment. Dubin also defends a client against a publisher's allegations. Squarespace and other sponsor reads.",
+      "key_insights": [
+        "Most of the US justice system is supervision, not prison: about 4.5 million on probation or parole vs 1.8 million inside.",
+        "Blanket supervision conditions send people back for technical violations, like opening a bank account or missing one call.",
+        "A suggestive lineup can make an eyewitness sincerely certain of the wrong person.",
+        "Reform has moved fastest by passing bills state by state, often in conservative states.",
+        "Media coverage favours rare failures over common success stories, which skews public fear."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "suggestive-identification-confabulation",
+          "title": "Suggestive Identification Confabulation"
+        },
+        {
+          "slug": "supervision-technical-violation-trap",
+          "title": "Supervision Technical Violation Trap"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-11"
+    },
+    {
+      "slug": "science-of-meditation-practices-huberman-essentials",
+      "title": "Essentials: The Science of Meditation & Effective Meditation Practices",
+      "video_id": "XViYVrtQgYo",
+      "platform": "youtube",
+      "url": "https://youtu.be/XViYVrtQgYo",
+      "duration_min": 36,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-11",
+      "created": "2026-12-11",
+      "section": "mind",
+      "tags": [
+        "health",
+        "neuroscience",
+        "meditation",
+        "huberman-lab"
+      ],
+      "keywords": [
+        "health",
+        "neuroscience",
+        "meditation",
+        "huberman-lab",
+        "huberman lab",
+        "andrew huberman",
+        "Breath Pattern Attention Load",
+        "Interoception–Exteroception Continuum",
+        "Meditation Breath Alertness Rule",
+        "Meditation Challenge Principle",
+        "Meditation Consistency Over Duration",
+        "Meditation Refocus Practice",
+        "Space-Time Bridging Protocol",
+        "Wandering Mind Is an Unhappy Mind",
+        "Yoga Nidra vs Focus Meditation"
+      ],
+      "summary": "andrew huberman's Essentials cut (10 December 2026) of his full meditation episode (how meditation works science based meditations huberman). Meditation is not one thing, just as \"exercise\" is not: pick the practice for the goal. The core circuit is a triad of the left dorsolateral prefrontal cortex (interprets and decides), the anterior cingulate cortex and the insula (read bodily signals and check if they fit the situation). Closing your eyes shuts down the main exteroceptive channel and shifts attention along the Interoception–Exteroception Continuum toward the inside, ramping up ACC and insula activity. The Killingsworth and Gilbert study (Wandering Mind Is an Unhappy Mind) shows what people think predicts happiness better than what they do.\n\nThe tools: test whether you are inward- or outward-biased right now and do the opposite for about three minutes, because friction is what drives change (Meditation Challenge Principle); treat every return from mind-wandering as a rep (Meditation Refocus Practice); choose a dose you can keep, since about 3 minutes daily already helps and a once-a-week meditator should go 10-30 minutes (meditation consistency over duration). Longer inhales make you alert and longer exhales calm you (Meditation Breath Alertness Rule), and the more deliberate the breathing pattern, the more attention it takes (breath pattern attention load). Meditation does not replace lost sleep; Yoga Nidra vs Focus Meditation and NSDR do that better. He ends with the Space-Time Bridging Protocol. Sponsor reads for Eight Sleep, Waking Up and AG1.",
+      "key_insights": [
+        "Closing your eyes alone moves attention inward and turns up the ACC and insula.",
+        "Test your bias first: if inward is easy, practise outward focus for 3 minutes, and vice versa.",
+        "Mind-wandering and coming back is the training; a session with no wandering changes nothing.",
+        "Pick a dose you will actually keep: 3 minutes daily, or 10-30 minutes if you only manage once a week.",
+        "Use natural cyclic breathing if you are stuck in your head; use a deliberate pattern to pull yourself back into your body.",
+        "For sleep or lost sleep, use yoga nidra or NSDR rather than focus meditation."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "breath-pattern-attention-load",
+          "title": "Breath Pattern Attention Load"
+        },
+        {
+          "slug": "interoception-exteroception-continuum",
+          "title": "Interoception–Exteroception Continuum",
+          "e": "👁️"
+        },
+        {
+          "slug": "meditation-breath-alertness-rule",
+          "title": "Meditation Breath Alertness Rule",
+          "e": "🌬️"
+        },
+        {
+          "slug": "meditation-challenge-principle",
+          "title": "Meditation Challenge Principle",
+          "e": "🎯"
+        },
+        {
+          "slug": "meditation-consistency-over-duration",
+          "title": "Meditation Consistency Over Duration"
+        },
+        {
+          "slug": "meditation-refocus-practice",
+          "title": "Meditation Refocus Practice",
+          "e": "🪜"
+        },
+        {
+          "slug": "space-time-bridging-protocol",
+          "title": "Space-Time Bridging Protocol",
+          "e": "🌌"
+        },
+        {
+          "slug": "wandering-mind-unhappy-mind",
+          "title": "Wandering Mind Is an Unhappy Mind",
+          "e": "☁️"
+        },
+        {
+          "slug": "yoga-nidra-vs-focus-meditation",
+          "title": "Yoga Nidra vs Focus Meditation",
+          "e": "🧘"
+        }
+      ],
+      "conceptCount": 9,
+      "added": "2026-12-11"
     }
   ]
 }
