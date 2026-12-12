@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 602,
-  "insightsCount": 589,
-  "conceptCount": 3847,
+  "videoCount": 607,
+  "insightsCount": 594,
+  "conceptCount": 3867,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 167,
+    "agents": 168,
     "systems": 36,
-    "build": 71,
+    "build": 72,
     "human": 30,
     "performance": 72,
     "mind": 50,
     "relationships": 75,
-    "other": 93
+    "other": 96
   },
   "videos": [
     {
@@ -46542,6 +46542,302 @@
       ],
       "conceptCount": 6,
       "added": "2026-12-11"
+    },
+    {
+      "slug": "a-new-era-laravel-framework-dubbing-primetime",
+      "title": "A New Era",
+      "video_id": "6cReLg7e6Zo",
+      "platform": "youtube",
+      "url": "https://youtu.be/6cReLg7e6Zo",
+      "duration_min": 15,
+      "creator": "the-primetime",
+      "updated": "2026-12-12",
+      "created": "2026-12-12",
+      "section": "other",
+      "tags": [
+        "web-development",
+        "frameworks",
+        "ai-coding",
+        "rust"
+      ],
+      "keywords": [
+        "web-development",
+        "frameworks",
+        "ai-coding",
+        "rust",
+        "web development",
+        "ai coding",
+        "the primetime",
+        "Framework as Intelligence Cache",
+        "Framework Dubbing",
+        "Token Spend ROI"
+      ],
+      "summary": "the primetime reacts (11 December 2026) to laravel being rewritten from PHP into Go and Rust by Taylor Otwell, with PHP still maintained. He calls this framework dubbing: not a line-by-line \"slop fork\" translation but the same framework ideas re-expressed idiomatically in each language. His case is that Go and Rust lack a true full-stack framework (ORM, routing, front end, Stripe billing, queues and cron jobs, OAuth, email, a unified file system for local or S3 storage, and testing with mocks), which is why Stack Overflow survey data shows almost nobody picks them for web apps. He predicts more big frameworks will go multilingual and that moving to faster languages could cut server costs roughly tenfold.\n\nThe bigger takeaways are about AI. Capable models existed for months, yet nobody produced a Laravel for Rust or Go until the expert did it, so expertise still matters and AI does not output quality by default. Quoting Aaron Francis, a framework is an intelligence cache (framework as intelligence cache): adopting one means adopting years of good decisions instead of spending tokens to rebuild them, in line with his rule \"don't solve a $100 problem with $1,000 of tokens\" (token spend roi). Sponsor read for Grok Build (formerly Cursor).",
+      "key_insights": [
+        "Framework dubbing re-expresses a framework's ideas idiomatically in a new language instead of translating code line by line.",
+        "Even with strong models available, the Rust and Go Laravel only appeared when the expert built it: expertise still sets quality.",
+        "A framework is an intelligence cache: adopt years of baked-in decisions instead of paying tokens to reinvent them.",
+        "Don't solve a $100 problem with $1,000 of tokens."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "framework-as-intelligence-cache",
+          "title": "Framework as Intelligence Cache"
+        },
+        {
+          "slug": "framework-dubbing",
+          "title": "Framework Dubbing"
+        },
+        {
+          "slug": "token-spend-roi",
+          "title": "Token Spend ROI"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "forget-agi-low-hanging-fruit-lucas-meijer",
+      "title": "Forget AGI. You're Surrounded by Low-Hanging Fruit — Lucas Meijer",
+      "video_id": "-ZQHi-OiED0",
+      "platform": "youtube",
+      "url": "https://youtu.be/-ZQHi-OiED0",
+      "duration_min": 53,
+      "creator": "ai-engineer",
+      "updated": "2026-12-12",
+      "created": "2026-12-12",
+      "section": "agents",
+      "tags": [
+        "ai-engineering",
+        "coding-agents",
+        "workflow",
+        "agents"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "coding-agents",
+        "workflow",
+        "agents",
+        "ai engineering",
+        "coding agents",
+        "ai engineer",
+        "Agent Verification",
+        "Agent-Prepared Evaluation",
+        "Decisions Not Questions Plan",
+        "Human-in-the-Loop vs AFK Tasks",
+        "Restrict Agent Freedom with a Design Catalog",
+        "Solve Problems You Actually Have",
+        "Static Simplify Follow-up Prompt"
+      ],
+      "summary": "lucas meijer's AI Engineer workshop (11 December 2026) argues against building elaborate \"architect astronaut\" agent setups: solve problems you actually have and only add process when the same pain shows up again. His cheapest fix for agent codebase rot is a single static simplify follow up prompt fired after every task (review your whole body of work, simplify, reuse shared code, delete dead code and leftovers, list shortcuts you took), plus reading diff stats split into production code and tests as a red-flag check against his own intuition of how big the change should be. He admits no one he asked has a code-review workflow they are fully happy with.\n\nFor aligning before work, he adapted matt pocock's grill-me idea into a decisions not questions plan: the agent states its recommended answer to every open question as a decision, so he only has to veto the few he disagrees with. For evaluating, he makes the agent do the legwork of his evaluation (agent prepared evaluation): open the inline browser on the exact lesson, show the state that proves the change works, and narrate it, like a simultaneous chess exhibition where the board must be ready when the master arrives. When output is wrong, the most valuable move is to fix the machine, not the output: an AGENTS.md line, better CLI help, more verification (an iOS emulator ended a recurring soft-keyboard bug) or restrict agent freedom design catalog, forcing the agent to use only components from a design catalog. He closes with fire-and-forget workspaces that land in main or come back with a problem, an agent that roasts his product like a new user, and the view that juniors who are eager to learn can learn faster than ever.",
+      "key_insights": [
+        "Fire one fixed follow-up prompt after every agent task: simplify, reuse, delete dead code and leftovers, and list the shortcuts taken.",
+        "Check diff stats against your gut, split into production code and tests; a large implementation diff for a small ask is a red flag.",
+        "Ask the agent to turn its recommendations into decisions so you only veto the ones you disagree with.",
+        "Make the agent set up your evaluation: open the exact page or state that proves the change works.",
+        "When the agent keeps getting something wrong, change the system (AGENTS.md, CLI help, tests, a design catalog) instead of re-prompting.",
+        "Only build process for problems you actually have; wait until the same pain repeats."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-verification",
+          "title": "Agent Verification",
+          "e": "✅"
+        },
+        {
+          "slug": "agent-prepared-evaluation",
+          "title": "Agent-Prepared Evaluation"
+        },
+        {
+          "slug": "decisions-not-questions-plan",
+          "title": "Decisions Not Questions Plan"
+        },
+        {
+          "slug": "human-in-the-loop-vs-afk-tasks",
+          "title": "Human-in-the-Loop vs AFK Tasks",
+          "e": "⌨️"
+        },
+        {
+          "slug": "restrict-agent-freedom-design-catalog",
+          "title": "Restrict Agent Freedom with a Design Catalog"
+        },
+        {
+          "slug": "solve-problems-you-actually-have",
+          "title": "Solve Problems You Actually Have"
+        },
+        {
+          "slug": "static-simplify-follow-up-prompt",
+          "title": "Static Simplify Follow-up Prompt"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "hashicorp-github-actions-secrets-breach-fireship",
+      "title": "The company that guards your secrets just lost its own...",
+      "video_id": "JQ9DVTD6fGw",
+      "platform": "youtube",
+      "url": "https://youtu.be/JQ9DVTD6fGw",
+      "duration_min": 5,
+      "creator": "fireship",
+      "updated": "2026-12-12",
+      "created": "2026-12-12",
+      "section": "other",
+      "tags": [
+        "security",
+        "devops",
+        "supply-chain",
+        "github-actions"
+      ],
+      "keywords": [
+        "security",
+        "devops",
+        "supply-chain",
+        "github-actions",
+        "supply chain",
+        "github actions",
+        "fireship",
+        "Branch-Push Workflow Secret Exfiltration",
+        "Third-Party Script Supply-Chain Risk"
+      ],
+      "summary": "fireship's Code Report (11 December 2026) on the hashicorp breach. An official HashiCorp bot account active since 2021 pushed a branch to the Vault repo containing one workflow named \"docs check\" that wrote eight repository secrets to a file and sent them to a remote server. It worked because GitHub runs a workflow file on a pushed branch with full access to the repo's secrets, with no approval and no merge needed (branch push workflow secret exfiltration). The only oddity, an IBM email on the bot, raised no flags because ibm bought HashiCorp. One stolen AWS key had already been rotated three weeks earlier.\n\nThe attackers repeated it on 11 more repos (Consul, Packer and the AWS, Google and Azure Terraform providers). When GitHub started holding runs for approval, they switched to saving secrets as build artifacts and printing them hex-encoded in public logs to dodge masking. Aikido reported they got production release keys, a signing-service login, a Terraform registry token and a Vercel deploy token. HashiCorp later found unauthorized access in HCP Terraform and shut it down, with no update since, a case of poor incident communication. Advice: commit Terraform lock files and pause Dependabot for HashiCorp packages (third party script supply chain risk). Sponsor read for Macroscope's Murmur.",
+      "key_insights": [
+        "GitHub runs a workflow on any pushed branch with the repo's secrets, so a compromised bot account needs no merge or review.",
+        "Attackers dodged secret masking by printing secrets hex-encoded in public logs and saving them as build artifacts.",
+        "Rotating keys regularly limits damage even when they are stolen.",
+        "If you depend on Terraform, commit the lock file and pause automatic dependency upgrades until the vendor gives the all-clear."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "branch-push-workflow-secret-exfiltration",
+          "title": "Branch-Push Workflow Secret Exfiltration"
+        },
+        {
+          "slug": "third-party-script-supply-chain-risk",
+          "title": "Third-Party Script Supply-Chain Risk"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "jre-mma-show-190-arman-tsarukyan",
+      "title": "JRE MMA Show #190 with Arman Tsarukyan",
+      "video_id": "zBhEoGRhM0s",
+      "platform": "youtube",
+      "url": "https://youtu.be/zBhEoGRhM0s",
+      "duration_min": 131,
+      "creator": "joe-rogan",
+      "updated": "2026-12-12",
+      "created": "2026-12-12",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "mma",
+        "training",
+        "recovery"
+      ],
+      "keywords": [
+        "podcast",
+        "mma",
+        "training",
+        "recovery",
+        "joe rogan",
+        "Copied Protocol Trap",
+        "MMA Weight-Class Gap",
+        "Sport Skill over Conditioning"
+      ],
+      "summary": "joe rogan talks with UFC lightweight arman tsarukyan, who breaks the idea that a fighter from a well-off family cannot be hungry. He played hockey as a child, wrestled briefly but quit over weight cuts at age seven, tried construction work with his father and hated it, and only started MMA at 17 in Khabarovsk, signing with the UFC at 22 and taking his debut against Islam Makhachev on short notice. As a teenager he copied a water-loading cut he saw on Khabib's YouTube, misjudged it and woke up 12 lbs over with three hours left (copied protocol trap).\n\nHe explains why at American Top Team he cut strength and conditioning to one session a week to prioritize wrestling, sparring and technique (sport skill over conditioning), and why he never leaves the gym without 10-15 minutes of stretching. His title shot against Makhachev fell through with a back injury; he had surgery on 1 December to remove bone fragments, is pain-free, and can train hard from 1 January. They cover Russian-Armenian sauna culture (hours with friends, venik leaves, cold river or snow), Khabib's discipline, likely rule changes (banning oblique kicks to the knee, possibly allowing knees to the head on the ground), and matchmaking at lightweight.",
+      "key_insights": [
+        "Copying an elite athlete's protocol without testing it on yourself can fail badly.",
+        "Tsarukyan trains strength and conditioning once a week so most sessions go to wrestling, sparring and technique.",
+        "He never leaves the gym without 10-15 minutes of stretching.",
+        "Even with a title shot on the line, a chronic injury eventually forced surgery; now he is pain-free and back to hard training in January."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "copied-protocol-trap",
+          "title": "Copied Protocol Trap"
+        },
+        {
+          "slug": "mma-weight-class-gap",
+          "title": "MMA Weight-Class Gap"
+        },
+        {
+          "slug": "sport-skill-over-conditioning",
+          "title": "Sport Skill over Conditioning"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-12"
+    },
+    {
+      "slug": "tej-lalvani-billion-dollar-business-lessons-simon-squibb",
+      "title": "Everything I Learned Building A $1B Business In 20 Minutes",
+      "video_id": "hcJDlUJSwQg",
+      "platform": "youtube",
+      "url": "https://youtu.be/hcJDlUJSwQg",
+      "duration_min": 21,
+      "creator": "simon-squibb",
+      "updated": "2026-12-12",
+      "created": "2026-12-12",
+      "section": "build",
+      "tags": [
+        "business",
+        "entrepreneurship",
+        "money"
+      ],
+      "keywords": [
+        "business",
+        "entrepreneurship",
+        "money",
+        "simon squibb",
+        "Business Evolution, Not Failure",
+        "Calculated Risk: Saying No",
+        "Good Debt vs Bad Debt",
+        "Improve When Not Broken",
+        "Niche as Beachhead"
+      ],
+      "summary": "simon squibb interviews former Dragons' Den investor tej lalvani, who grew his father's vitamin company Vitabiotics into a billion-dollar business, across eight lessons. Start from an urgent problem you have yourself and be indispensable to a few people rather than everything to everyone. Pregnacare created a tiny category, which Lalvani treats as a niche as beachhead to expand from (before, during and after pregnancy, then Menopace, Jointace and Wellkid), not as a ceiling. Passion is overused; what matters is being driven and focused enough to beat people who eat, breathe and sleep the same thing. There is no perfect launch timing: his wife launched her beauty tool direct-to-consumer during COVID and it took off.\n\nHe warns that success breeds confidence, comfort and then complacency, so improve when not broken: keep making small improvements and stay close to the detail (he read every customer email for five years, and acting on one email grew a market 1,000% over 10 years). Problems are opportunities: when a trademark squatter got Vitabiotics pulled from Alibaba, a direct appeal built a lasting relationship, showing that reputation can override a contract. Persistence won retail shelf space for Wellkid after 18 months of pitches. He took calculated risk say no positions: three years refusing Walgreens' sale-or-return terms, then pulling back from a national rollout that needed $20-40 million of advertising and testing on Amazon instead. He avoids debt, reinvests profits and advertised more during COVID when ads were 50-70% cheaper. On selling the company after 33 years: the goal was market leadership, not an exit. Sponsor read for HubSpot.",
+      "key_insights": [
+        "Be indispensable to a few people before trying to serve everyone.",
+        "Treat a small niche as a beachhead to expand from, not as a ceiling.",
+        "Improve while things are working; success breeds comfort and then complacency.",
+        "Stay close to the detail: one customer email led to Lalvani's biggest international break.",
+        "Say no to deals whose downside could ruin you, even if the upside looks huge.",
+        "When ads get cheap in a downturn, competitors pull back and your money goes further."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "business-evolution-not-failure",
+          "title": "Business Evolution, Not Failure"
+        },
+        {
+          "slug": "calculated-risk-say-no",
+          "title": "Calculated Risk: Saying No"
+        },
+        {
+          "slug": "good-debt-vs-bad-debt",
+          "title": "Good Debt vs Bad Debt",
+          "e": "🏠"
+        },
+        {
+          "slug": "improve-when-not-broken",
+          "title": "Improve When Not Broken"
+        },
+        {
+          "slug": "niche-as-beachhead",
+          "title": "Niche as Beachhead"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-12"
     }
   ]
 }

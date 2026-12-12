@@ -1,0 +1,65 @@
+{
+  "slug": "forget-agi-low-hanging-fruit-lucas-meijer",
+  "sections": [
+    {
+      "title": "Keep the codebase clean",
+      "items": [
+        {
+          "e": "🧹",
+          "q": "How do you stop agent code from rotting?",
+          "a": "Fire one **static follow-up prompt** after every task: simplify, reuse, **delete dead code** and list shortcuts taken."
+        },
+        {
+          "e": "📊",
+          "q": "What quick check flags an overbuilt change?",
+          "a": "Compare **diff stats** to your gut, split into **production code and tests**."
+        },
+        {
+          "e": "🎯",
+          "q": "When should you add more agent process?",
+          "a": "Only for **problems you actually have**, once the **same pain repeats**."
+        }
+      ]
+    },
+    {
+      "title": "Align and evaluate",
+      "items": [
+        {
+          "e": "📝",
+          "q": "How can planning with an agent take less attention?",
+          "a": "Have it state each recommendation as a **decision**, so you only **veto** the ones you disagree with."
+        },
+        {
+          "e": "🔍",
+          "q": "How do you review agent work faster?",
+          "a": "Make the agent **do the evaluation legwork**: open the **exact screen** that proves the change works."
+        },
+        {
+          "e": "♟️",
+          "q": "What is the chess analogy for many agents?",
+          "a": "Like a simultaneous exhibition: each board must be **ready when you arrive**, so the system serves **the operator's attention**."
+        }
+      ]
+    },
+    {
+      "title": "Fix the machine",
+      "items": [
+        {
+          "e": "🔧",
+          "q": "What do you do when an agent keeps getting it wrong?",
+          "a": "**Fix the machine, not the output**: an AGENTS.md line, better CLI help or **more verification**."
+        },
+        {
+          "e": "🎨",
+          "q": "How do you stop inconsistent UI from agents?",
+          "a": "Build a **design catalog** and force the agent to use **only those components**."
+        },
+        {
+          "e": "📱",
+          "q": "What did giving the agent an iOS emulator do?",
+          "a": "A recurring **soft-keyboard bug** went away because the agent could **see the result itself**."
+        }
+      ]
+    }
+  ]
+}

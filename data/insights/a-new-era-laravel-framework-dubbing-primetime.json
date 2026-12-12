@@ -1,0 +1,45 @@
+{
+  "slug": "a-new-era-laravel-framework-dubbing-primetime",
+  "sections": [
+    {
+      "title": "Framework dubbing",
+      "items": [
+        {
+          "e": "🗣️",
+          "q": "What is framework dubbing?",
+          "a": "Rewriting a framework's ideas **idiomatically in a new language**, not a **line-by-line slop fork**."
+        },
+        {
+          "e": "🦀",
+          "q": "Why does a Go and Rust Laravel matter?",
+          "a": "Go and Rust lack a **true full-stack framework** with billing, queues, auth and storage built in."
+        },
+        {
+          "e": "💸",
+          "q": "What is the cost argument?",
+          "a": "Faster languages could cut server bills by **roughly 10x**."
+        }
+      ]
+    },
+    {
+      "title": "Lessons for the AI era",
+      "items": [
+        {
+          "e": "🧑‍🏫",
+          "q": "Why didn't AI build this earlier?",
+          "a": "Capable models existed for months, but it took **the expert** to do it: **expertise still sets quality**."
+        },
+        {
+          "e": "🧠",
+          "q": "Why use a framework when AI can write everything?",
+          "a": "A framework is an **intelligence cache**: you adopt **years of good decisions** for free."
+        },
+        {
+          "e": "🪙",
+          "q": "What is Prime's token rule?",
+          "a": "**Don't solve a $100 problem with $1,000 of tokens.**"
+        }
+      ]
+    }
+  ]
+}
