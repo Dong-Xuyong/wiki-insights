@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 607,
-  "insightsCount": 594,
-  "conceptCount": 3867,
+  "videoCount": 609,
+  "insightsCount": 596,
+  "conceptCount": 3883,
   "sections": [
     {
       "id": "architecture",
@@ -52,7 +52,7 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 168,
+    "agents": 170,
     "systems": 36,
     "build": 72,
     "human": 30,
@@ -46838,6 +46838,176 @@
       ],
       "conceptCount": 5,
       "added": "2026-12-12"
+    },
+    {
+      "slug": "earning-autonomy-missions-to-workstreams-luke-alvoeiro-factory",
+      "title": "Earning Autonomy: From Missions to Workstreams — Luke Alvoeiro, Factory",
+      "video_id": "PEkRWqhBbl4",
+      "platform": "youtube",
+      "url": "https://youtu.be/PEkRWqhBbl4",
+      "duration_min": 16,
+      "creator": "ai-engineer",
+      "updated": "2026-12-13",
+      "created": "2026-12-13",
+      "section": "agents",
+      "tags": [
+        "ai-engineering",
+        "coding-agents",
+        "software-factory",
+        "autonomy"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "coding-agents",
+        "software-factory",
+        "autonomy",
+        "ai engineering",
+        "coding agents",
+        "software factory",
+        "ai engineer",
+        "Agent Corrections Become Lint Rules",
+        "Code Mode for Agents",
+        "Light vs Dark Software Factory",
+        "Orchestrator Workstream",
+        "Policy-from-Mainline Risk Judge",
+        "Regret-Free Merge Rate",
+        "Shared Agent File System",
+        "Signal Inventory",
+        "Workstream Autonomy Levels"
+      ],
+      "summary": "luke alvoeiro, who leads the core agent team at factory ai, argues that the teams getting the most from coding agents ramp autonomy gradually, one checkpoint at a time, rather than handing over the most work on day one. A software factory is a loop that takes in signals (a Sentry alert, a Slack idea), turns them into changes, validates them and learns from production; the best ones are built around people, not lights-out (Light vs Dark Software Factory).\n\nFactory's earlier Missions product assumed you could plan everything up front, grew from about 60 to 200+ features once adversarial review ran at every milestone, and kept context with one person. Rebuilding it like an operating system meant: a cheaper agent via programmatic tool calling (Code Mode for Agents) — moving 150 Linear tickets drops from ~30 inference calls and a million tokens to one generated program and ~60k tokens; reusable sandbox environments that can run in your own VPC; and workstreams (orchestrator workstream): a standing goal with a team of agents, an identity, an environment and memory, orchestrated with short instructions (delegate first, give each agent an area of ownership) instead of a rigid DAG. A workstream can set up intake and triage itself (pull Slack bug reports every 30 minutes, dedupe against Linear and Sentry), and agents share a file system of memory and versioned skills (shared agent file system).\n\nEach stage maps to an autonomy level (workstream autonomy levels): at L1 the workstream pauses for human review at the spec, the PR and the merge; at L4 it auto-merges. The owner raises the level when proposals and PRs keep landing at the expected quality. Every PR gets code, security and QA review, then a risk judge that builds the diff but reads its policy from the main branch so a change cannot rewrite its own rules (policy from mainline risk judge). Each week agents mine which review comments authors acted on into review guidelines (Agent Corrections Become Lint Rules), and daily jobs trace reverts and hotfixes back to their PRs. The north-star metric is the regret free merge rate, measured side by side for agent and human PRs; L4 is earned when agent changes break things less often than human ones. In one October week Factory shipped ~800 PRs, 99% written by Droid and 52% originating from workstreams. His ask (signal inventory): write down your signals, pick the one that wastes the most time, and give it to a workstream at L1.",
+      "key_insights": [
+        "Raise agent autonomy one checkpoint at a time: L1 reviews spec, PR and merge; L4 auto-merges once the evidence supports it.",
+        "Track the regret-free merge rate (merges that never need a revert or follow-up fix) for agent and human PRs side by side.",
+        "Let the risk judge read its policy from the main branch so a change cannot rewrite the rules it is judged by.",
+        "Programmatic tool calling turned 150 ticket moves from about a million tokens into one program of about 60k tokens.",
+        "Mine the review comments authors actually act on into review guidelines every week.",
+        "List your signals, pick the one you waste the most time on, and hand it to a workstream at L1."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-corrections-become-lint-rules",
+          "title": "Agent Corrections Become Lint Rules",
+          "e": "🔁"
+        },
+        {
+          "slug": "code-mode-agents",
+          "title": "Code Mode for Agents",
+          "e": "💻"
+        },
+        {
+          "slug": "light-vs-dark-software-factory",
+          "title": "Light vs Dark Software Factory",
+          "e": "🏭"
+        },
+        {
+          "slug": "orchestrator-workstream",
+          "title": "Orchestrator Workstream"
+        },
+        {
+          "slug": "policy-from-mainline-risk-judge",
+          "title": "Policy-from-Mainline Risk Judge"
+        },
+        {
+          "slug": "regret-free-merge-rate",
+          "title": "Regret-Free Merge Rate"
+        },
+        {
+          "slug": "shared-agent-file-system",
+          "title": "Shared Agent File System"
+        },
+        {
+          "slug": "signal-inventory",
+          "title": "Signal Inventory"
+        },
+        {
+          "slug": "workstream-autonomy-levels",
+          "title": "Workstream Autonomy Levels"
+        }
+      ],
+      "conceptCount": 9,
+      "added": "2026-12-13"
+    },
+    {
+      "slug": "run-company-agent-swarms-karan-vaidya-composio",
+      "title": "What It Takes to Run a Company on Agent Swarms — Karan Vaidya, Composio",
+      "video_id": "UexsaUJzmjg",
+      "platform": "youtube",
+      "url": "https://youtu.be/UexsaUJzmjg",
+      "duration_min": 23,
+      "creator": "ai-engineer",
+      "updated": "2026-12-13",
+      "created": "2026-12-13",
+      "section": "agents",
+      "tags": [
+        "ai-engineering",
+        "agents",
+        "security",
+        "sre",
+        "multi-agent"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "agents",
+        "security",
+        "sre",
+        "multi-agent",
+        "ai engineering",
+        "multi agent",
+        "ai engineer",
+        "Agent Firewall",
+        "Agent On-Call Triage",
+        "Agent Security & Permissions",
+        "Agent Swarm Ops Loop",
+        "AI-Accelerated Exploitation",
+        "Page Now or Morning Queue",
+        "Surface and Pattern Agents"
+      ],
+      "summary": "karan vaidya, co-founder and CTO of composio, walks through how Composio runs company operations (security, SRE, go-to-market and hiring) on background agent swarms. Coding agents became nearly autonomous because code has a single repo of context, tests, git history and code review; company work is spread across 100+ apps with no verifiability and no undo, so it is a harder problem.\n\nEvery swarm follows the same loop (agent swarm ops loop): a trigger (a cron such as every 30 minutes, or an event such as a deploy), a fan-out with one agent per surface area (Datadog logs, CloudTrail, Cloudflare audit logs, CVE feeds), a judge step that compares activity against known patterns, and a report to the right human. Clear threats page someone immediately; borderline findings go into a queue published the next morning (page now or morning queue) so engineers can sleep. The security swarm runs a parent every three hours that reads CVE feeds, vendor and GitHub advisories, breach write-ups and researcher posts, and a child every 30 minutes that maps live activity to those patterns. Cross-surface attacks are caught by adding pattern-based agents that watch one attack pattern across many surfaces (surface and pattern agents). The SRE swarm triggers on deploys and config changes (about 70% of incidents) and, about 14 minutes after a bad deploy, suggests a rollback to the owner in the Slack thread (agent on call triage).\n\nHe cites Mandiant data that the gap from patch to exploitation went from 63 days to minus seven, with 80-90% of attacks run by agents (AI-Accelerated Exploitation), so defence has to be automated too. Swarms need connectivity to many apps but with granular, scoped access and never write access to production (Agent Security & Permissions), plus an agent firewall that screens untrusted inputs (CVE feeds, GitHub issues) for prompt injection and blocks misaligned outbound actions. In Q&A: a self-improving research agent added three or four agents a day, so swarms need periodic pruning of duplicates; for a startup, adding a swarm is cheaper than hiring.",
+      "key_insights": [
+        "Run every operations swarm on one loop: trigger (cron or event), fan out one agent per surface, judge against known patterns, report to the right human.",
+        "Page a human only for clear threats; queue borderline findings and publish them in the morning so nobody is woken for noise.",
+        "Give each agent one surface to avoid context conflicts, and add pattern-based agents to correlate one attack pattern across surfaces.",
+        "Patch-to-exploit time is now negative (63 days to minus seven), so defence must be automated and continuous.",
+        "Agents that read untrusted text need scoped credentials and a firewall on both inputs (prompt injection) and outputs (misaligned actions).",
+        "Self-improving swarms grow fast; prune duplicate agents regularly to control token cost."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-firewall",
+          "title": "Agent Firewall"
+        },
+        {
+          "slug": "agent-on-call-triage",
+          "title": "Agent On-Call Triage"
+        },
+        {
+          "slug": "agent-security-permissions",
+          "title": "Agent Security & Permissions",
+          "e": "🔒"
+        },
+        {
+          "slug": "agent-swarm-ops-loop",
+          "title": "Agent Swarm Ops Loop"
+        },
+        {
+          "slug": "ai-accelerated-exploitation",
+          "title": "AI-Accelerated Exploitation",
+          "e": "🤖"
+        },
+        {
+          "slug": "page-now-or-morning-queue",
+          "title": "Page Now or Morning Queue"
+        },
+        {
+          "slug": "surface-and-pattern-agents",
+          "title": "Surface and Pattern Agents"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2026-12-13"
     }
   ]
 }

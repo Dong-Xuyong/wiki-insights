@@ -1,0 +1,65 @@
+{
+  "slug": "earning-autonomy-missions-to-workstreams-luke-alvoeiro-factory",
+  "sections": [
+    {
+      "title": "Earn autonomy",
+      "items": [
+        {
+          "e": "🎚️",
+          "q": "How do Factory's autonomy levels work?",
+          "a": "At **L1** humans review the spec, PR and merge; at **L4** the workstream **auto-merges** by default."
+        },
+        {
+          "e": "📈",
+          "q": "When should you raise an agent's autonomy?",
+          "a": "When proposals and PRs **keep landing at the quality you expect**; trust is earned **one checkpoint at a time**."
+        },
+        {
+          "e": "🚗",
+          "q": "What bar lets agent PRs merge on their own?",
+          "a": "Like self-driving cars: once agent changes **break things less often than human ones**."
+        }
+      ]
+    },
+    {
+      "title": "Measure and guard",
+      "items": [
+        {
+          "e": "✅",
+          "q": "What is the regret-free merge rate?",
+          "a": "The share of merges that **never need a revert or follow-up fix**, tracked for **agents and humans side by side**."
+        },
+        {
+          "e": "⚖️",
+          "q": "How do you stop a PR gaming its own review?",
+          "a": "The risk judge **reads its policy from the main branch**, so a change **can't rewrite its rules**."
+        },
+        {
+          "e": "📝",
+          "q": "How does review quality improve over time?",
+          "a": "Each week agents **mine the comments authors acted on** into **review guidelines**."
+        }
+      ]
+    },
+    {
+      "title": "Build the factory",
+      "items": [
+        {
+          "e": "🧠",
+          "q": "What is a workstream?",
+          "a": "A **standing goal** with a team of agents, an **identity, environment and memory**, run by an orchestrator."
+        },
+        {
+          "e": "💻",
+          "q": "Why use programmatic tool calling?",
+          "a": "One generated program moved 150 tickets with **~60k tokens instead of ~1M**."
+        },
+        {
+          "e": "📡",
+          "q": "What is the first step toward a software factory?",
+          "a": "**Name your signals**, pick the one that **wastes the most time**, and give it to a workstream at L1."
+        }
+      ]
+    }
+  ]
+}

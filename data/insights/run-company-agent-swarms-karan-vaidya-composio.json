@@ -1,0 +1,65 @@
+{
+  "slug": "run-company-agent-swarms-karan-vaidya-composio",
+  "sections": [
+    {
+      "title": "The swarm loop",
+      "items": [
+        {
+          "e": "🔁",
+          "q": "What loop does every Composio agent swarm follow?",
+          "a": "**Trigger, fan out, judge, report**: a cron or event starts it, agents read their surfaces, judge against patterns and tag the right human."
+        },
+        {
+          "e": "⏰",
+          "q": "What kinds of triggers start a swarm?",
+          "a": "A **cron** (every 30 minutes or every three hours) or an **event** such as a deploy or config change."
+        },
+        {
+          "e": "🌙",
+          "q": "How do always-on agents avoid waking people for noise?",
+          "a": "They **page only clear threats** and put borderline findings in a **morning queue**."
+        }
+      ]
+    },
+    {
+      "title": "Splitting the work",
+      "items": [
+        {
+          "e": "🧩",
+          "q": "How should you divide work across monitoring agents?",
+          "a": "Give **one surface per agent** (Datadog, CloudTrail, Cloudflare) so their **contexts don't conflict**."
+        },
+        {
+          "e": "🕸️",
+          "q": "How do you catch an attack spread across systems?",
+          "a": "Add **pattern-based agents** that follow one attack pattern **across many surfaces**."
+        },
+        {
+          "e": "🧹",
+          "q": "What happens when a swarm improves itself?",
+          "a": "It can add **three or four agents a day**, so you must **prune duplicates** to control cost."
+        }
+      ]
+    },
+    {
+      "title": "Security first",
+      "items": [
+        {
+          "e": "⚡",
+          "q": "Why must defence be automated now?",
+          "a": "Patch-to-exploit time went from **63 days to minus seven**, and most attacks are **run by agents**."
+        },
+        {
+          "e": "🔑",
+          "q": "How much access should swarm agents get?",
+          "a": "**Scoped, granular access** to many apps, and **never write access to production**."
+        },
+        {
+          "e": "🛡️",
+          "q": "What is an agent firewall?",
+          "a": "A layer that screens **untrusted inputs for prompt injection** and **blocks misaligned actions** going out."
+        }
+      ]
+    }
+  ]
+}
