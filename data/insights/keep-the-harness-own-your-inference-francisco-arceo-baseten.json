@@ -1,0 +1,85 @@
+{
+  "slug": "keep-the-harness-own-your-inference-francisco-arceo-baseten",
+  "sections": [
+    {
+      "title": "Two runtimes",
+      "items": [
+        {
+          "e": "🔁",
+          "q": "Where does a coding agent's loop actually run?",
+          "a": "In **two runtimes**: the **client harness** runs local tools and the **server** runs its own agentic loop."
+        },
+        {
+          "e": "🧰",
+          "q": "Which tools can run on the API server instead of your laptop?",
+          "a": "**Web search, file search, a shell, image generation and skills in containers**."
+        },
+        {
+          "e": "☁️",
+          "q": "What are managed agents, technically?",
+          "a": "**Harnesses deployed as servers**, which is why \"**the API is becoming the runtime**\"."
+        }
+      ]
+    },
+    {
+      "title": "State and compaction",
+      "items": [
+        {
+          "e": "📨",
+          "q": "What does a stateful API like Responses send each turn?",
+          "a": "Only the **marginal turn plus the previous response ID**; the server **rehydrates the full history**."
+        },
+        {
+          "e": "⚡",
+          "q": "Why does sending only the new turn matter for long sessions?",
+          "a": "It saves **network traffic** and gives **KV and prompt caching hints**, gains that compound over time."
+        },
+        {
+          "e": "🗜️",
+          "q": "What must survive a compaction event?",
+          "a": "**Task constraints, unfinished work, retrieved documents and tool results**; superfluous logs get compressed."
+        }
+      ]
+    },
+    {
+      "title": "RAG and memory",
+      "items": [
+        {
+          "e": "📂",
+          "q": "What makes hosted file search the easiest RAG API?",
+          "a": "The server **chunks, embeds, runs hybrid search and reranks** for you and returns **citations**."
+        },
+        {
+          "e": "📊",
+          "q": "How did the open file search compare with OpenAI's?",
+          "a": "Roughly **on par** on **NFCorpus, SciFact and ArguAna** with default settings."
+        },
+        {
+          "e": "🧠",
+          "q": "What three parts make agent memory work?",
+          "a": "**Good search, persistence and compaction**: memory is **a system, not a feature**."
+        }
+      ]
+    },
+    {
+      "title": "Serving at scale",
+      "items": [
+        {
+          "e": "🖥️",
+          "q": "Why split the agent server from GPU inference?",
+          "a": "State hydration and tool calling are **CPU-bound**, so keeping them off GPUs avoids **wasting GPU cycles**."
+        },
+        {
+          "e": "🔀",
+          "q": "What is disaggregated serving?",
+          "a": "Running **prefill and decode on separate pods**, with a router sending requests to the pod holding the **KV cache**."
+        },
+        {
+          "e": "🐝",
+          "q": "Why do agent swarms benefit from shared cache prefixes?",
+          "a": "Branching from a **shared checkpoint** avoids **cold starts** and saves compute and time."
+        }
+      ]
+    }
+  ]
+}

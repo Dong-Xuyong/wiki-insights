@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 609,
-  "insightsCount": 596,
-  "conceptCount": 3883,
+  "videoCount": 611,
+  "insightsCount": 598,
+  "conceptCount": 3899,
   "sections": [
     {
       "id": "architecture",
@@ -52,9 +52,9 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 170,
+    "agents": 171,
     "systems": 36,
-    "build": 72,
+    "build": 73,
     "human": 30,
     "performance": 72,
     "mind": 50,
@@ -47008,6 +47008,174 @@
       ],
       "conceptCount": 7,
       "added": "2026-12-13"
+    },
+    {
+      "slug": "agentic-code-review-omnigent-elise-gonzales-databricks",
+      "title": "Agentic Code Review with Omnigent — Elise Gonzales & Bradford Chang, Databricks",
+      "video_id": "TqWEJhxcWzk",
+      "platform": "youtube",
+      "url": "https://youtu.be/TqWEJhxcWzk",
+      "duration_min": 62,
+      "creator": "ai-engineer",
+      "updated": "2026-12-14",
+      "created": "2026-12-14",
+      "section": "agents",
+      "tags": [
+        "ai-engineering",
+        "coding-agents",
+        "code-review",
+        "agent-security"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "coding-agents",
+        "code-review",
+        "agent-security",
+        "ai engineering",
+        "coding agents",
+        "code review",
+        "agent security",
+        "ai engineer",
+        "Code Review Agent Blueprint (Model Inversion)",
+        "Cross-Vendor Agent Review",
+        "Policy Is Not a Sandbox",
+        "Repro-First Issue Agent",
+        "Review Focus Prompt",
+        "Yaml Reviewed Agents"
+      ],
+      "summary": "elise gonzales (product manager) and bradford chang (solution architect) from databricks run a hands-on AI Engineer workshop on agentic pull-request review with Omnigent, Databricks' open-source meta-harness that wraps claude code, codex and other harnesses behind one declarative YAML config. Their starting point: Omnigent's own repo took about 4,400 PRs in a month, far more than humans can review line by line, so the bottleneck is now human attention. Agents should take the first pass (reproduce bugs, review diffs, propose fixes) and people should spend their attention on the decisions that matter: is the fix correct, is this the direction we want?\n\nThe workshop wires a review bot into GitHub that runs the same review in two harnesses with two models (Claude Code with Sonnet, Codex with a GPT model) and then consolidates the findings (cross vendor agent review). In the demo only Claude Code noticed that the new tests could not catch a data leak, which is why they now mix vendors. The review is tuned through a focus line in YAML (review focus prompt): changing it from \"correctness and privacy\" to \"production readiness, backward compatibility, failure handling and missing tests; cite file/line evidence, explain impact, suggest a test; skip style-only feedback\" removed the style nits on the next run. Swapping Sonnet for Opus is a one-word config change.\n\nA human-triggered repair agent then fixes the flagged bug (a notes export that ignored the owner filter) and adds a regression test. A declarative policy (no repo-wide search) is enforced by a hook across harnesses: the blocked tool call doesn't fail the run, the agent just works without it. They stress that a policy is not a sandbox; use OS-level sandboxing or a throwaway machine as well (policy is not a sandbox). Their real pipeline reproduces every new issue with an agent before a resolver agent proposes a PR (repro first issue agent), alongside auto-triage, fast first replies, second-model review, sensitive-path policies, scheduled sweeps and release notes.",
+      "key_insights": [
+        "Human attention is the bottleneck once agents generate thousands of PRs: let agents take the first pass and keep people for the decisions.",
+        "Run the same PR review in two harnesses with two vendors' models and consolidate; each catches findings the other misses.",
+        "Tune the reviewer with an explicit focus line (production readiness, backward compatibility, failure handling, missing tests) and tell it to skip style nits.",
+        "Ask for file/line evidence, the impact and a test that would catch it for every finding.",
+        "Policies enforced by hooks work across harnesses but are not a sandbox; combine them with OS or machine sandboxing (defence in depth).",
+        "Have an agent reproduce every new issue before a fix agent proposes a PR."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "code-review-agent-model-inversion",
+          "title": "Code Review Agent Blueprint (Model Inversion)",
+          "e": "🔄"
+        },
+        {
+          "slug": "cross-vendor-agent-review",
+          "title": "Cross-Vendor Agent Review"
+        },
+        {
+          "slug": "policy-is-not-a-sandbox",
+          "title": "Policy Is Not a Sandbox"
+        },
+        {
+          "slug": "repro-first-issue-agent",
+          "title": "Repro-First Issue Agent"
+        },
+        {
+          "slug": "review-focus-prompt",
+          "title": "Review Focus Prompt"
+        },
+        {
+          "slug": "yaml-reviewed-agents",
+          "title": "Yaml Reviewed Agents"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-14"
+    },
+    {
+      "slug": "keep-the-harness-own-your-inference-francisco-arceo-baseten",
+      "title": "Keep the Harness, Own Your Inference — Francisco Javier Arceo, Baseten",
+      "video_id": "8qaJcrhTraA",
+      "platform": "youtube",
+      "url": "https://youtu.be/8qaJcrhTraA",
+      "duration_min": 40,
+      "creator": "ai-engineer",
+      "updated": "2026-12-14",
+      "created": "2026-12-14",
+      "section": "build",
+      "tags": [
+        "ai-engineering",
+        "inference",
+        "open-weight-models",
+        "rag",
+        "agents"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "inference",
+        "open-weight-models",
+        "rag",
+        "agents",
+        "ai engineering",
+        "open weight models",
+        "ai engineer",
+        "Auto-Compaction Threshold",
+        "CPU/GPU Disaggregated Agent Serving",
+        "Hosted File Search RAG",
+        "Kv Cache Agent Latency",
+        "Memory as a System",
+        "Open-weight vs closed LLMs",
+        "Prefill vs Decode Bottlenecks",
+        "Server-Side Compaction",
+        "Stateful Marginal-Turn API",
+        "Two-Runtime Agent Loop"
+      ],
+      "summary": "francisco arceo, an open-source maintainer and forward-deployed engineer at baseten, opens up what happens between a coding harness (codex or claude code) and the frontier labs' servers, and shows his open-source vllm Agentic API that reproduces it with open-weight models on a single DGX Spark. The agent loop spans two runtimes (two runtime agent loop): the client harness runs local tools (read a file, run a shell command), while the server runs its own agentic loop with server-side tools such as web search, file search, a shell, image generation, skills and containers. \"The API is becoming the runtime.\"\n\nopenai's Responses API is stateful: the client sends only the marginal turn plus the previous response ID over a websocket, and the server rehydrates the full history (stateful marginal turn api); Anthropic has adopted the same pattern. That cuts network traffic and gives hints for KV and prompt caching, which compound over long sessions. Compaction is moving server-side too because labs can RL on it (server side compaction): a good compaction keeps task constraints, unfinished work, retrieved source documents and tool results and drops superfluous logs, while the server keeps the full history for audit.\n\nThe file search tool is \"the easiest RAG API you could ever get\" (hosted file search rag): upload files to a vector store and the server chunks, embeds, runs hybrid keyword-plus-vector search with reranking and returns citations; his open version benchmarks on par with OpenAI on NFCorpus, SciFact and ArguAna. Memory is now a system, not a feature (memory as system): good search, persistence and compaction together. At fleet scale he runs a disaggregated deployment (cpu gpu disaggregated agent serving): the CPU-bound agentic server (state hydration, tool calling) sits apart from GPU prefill and decode pods routed by llm-d. Next comes server-side agent swarms that branch from shared cache prefixes.",
+      "key_insights": [
+        "The agent loop spans two runtimes: the client harness runs local tools while the server runs its own loop with web search, file search, shell and compaction.",
+        "Stateful APIs send only the marginal turn plus a response ID; the server rehydrates history, saving bandwidth and helping KV/prompt caching.",
+        "A compaction must keep task constraints, unfinished work, retrieved documents and tool results, and drop superfluous logs.",
+        "Hosted file search hides chunking, embedding, hybrid search and reranking behind one tool, but you should still tune it on your own data.",
+        "Treat memory as a system: search, persistence and compaction together.",
+        "Separate the CPU-bound agent server (state, tools) from GPU prefill and decode so agent workloads don't waste GPU cycles."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "auto-compaction-threshold",
+          "title": "Auto-Compaction Threshold"
+        },
+        {
+          "slug": "cpu-gpu-disaggregated-agent-serving",
+          "title": "CPU/GPU Disaggregated Agent Serving"
+        },
+        {
+          "slug": "hosted-file-search-rag",
+          "title": "Hosted File Search RAG"
+        },
+        {
+          "slug": "kv-cache-agent-latency",
+          "title": "Kv Cache Agent Latency"
+        },
+        {
+          "slug": "memory-as-system",
+          "title": "Memory as a System"
+        },
+        {
+          "slug": "open-weight-vs-closed-llms",
+          "title": "Open-weight vs closed LLMs",
+          "e": "⚖️"
+        },
+        {
+          "slug": "prefill-vs-decode-bottlenecks",
+          "title": "Prefill vs Decode Bottlenecks"
+        },
+        {
+          "slug": "server-side-compaction",
+          "title": "Server-Side Compaction"
+        },
+        {
+          "slug": "stateful-marginal-turn-api",
+          "title": "Stateful Marginal-Turn API"
+        },
+        {
+          "slug": "two-runtime-agent-loop",
+          "title": "Two-Runtime Agent Loop"
+        }
+      ],
+      "conceptCount": 10,
+      "added": "2026-12-14"
     }
   ]
 }

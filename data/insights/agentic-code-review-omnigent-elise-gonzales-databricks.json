@@ -1,0 +1,85 @@
+{
+  "slug": "agentic-code-review-omnigent-elise-gonzales-databricks",
+  "sections": [
+    {
+      "title": "Why agent review now",
+      "items": [
+        {
+          "e": "📈",
+          "q": "Why can't humans review every PR on busy repos anymore?",
+          "a": "Omnigent's repo took about **4,400 PRs in a month**, so **human attention** became the bottleneck."
+        },
+        {
+          "e": "🧭",
+          "q": "How should agents and people split the work on PRs?",
+          "a": "Agents take the **first pass** (repro, review, fixes) and people keep **the decisions that matter**: is the fix right and is it the direction we want?"
+        },
+        {
+          "e": "🔍",
+          "q": "What did the agent catch in Omnigent's real PR example?",
+          "a": "A deep bug where replies could be **permanently lost**, flagged **before an engineer even looked**, so the submitter fixed it first."
+        }
+      ]
+    },
+    {
+      "title": "Mixing harnesses",
+      "items": [
+        {
+          "e": "🤝",
+          "q": "What is cross-vendor agent review?",
+          "a": "Running the **same PR review in two harnesses with two vendors' models** and then **consolidating the findings**."
+        },
+        {
+          "e": "🧪",
+          "q": "Why mix Claude Code and Codex on one review?",
+          "a": "Each catches **different findings**; in the demo only one noticed the **new tests could not catch a data leak**."
+        },
+        {
+          "e": "🔄",
+          "q": "How hard is it to swap the reviewing model in Omnigent?",
+          "a": "It's a **one-word YAML change** (Sonnet to Opus), so you can **test new models** quickly."
+        }
+      ]
+    },
+    {
+      "title": "Tuning the reviewer",
+      "items": [
+        {
+          "e": "🎯",
+          "q": "What should a review focus line ask for?",
+          "a": "**Production readiness, backward compatibility, failure handling and missing tests**, prioritising what could break existing users."
+        },
+        {
+          "e": "📌",
+          "q": "What should every AI review finding include?",
+          "a": "**File/line evidence**, the **impact** and a **test that would catch it**."
+        },
+        {
+          "e": "✂️",
+          "q": "How do you stop an AI reviewer from nitpicking?",
+          "a": "Tell it to **skip style-only feedback** in the focus line; the nits vanished on the next run."
+        }
+      ]
+    },
+    {
+      "title": "Safety and repair",
+      "items": [
+        {
+          "e": "🛑",
+          "q": "Is a hook-enforced policy enough to keep agents safe?",
+          "a": "No: **a policy is not a sandbox**; add OS-level or **throwaway-machine sandboxing** for defence in depth."
+        },
+        {
+          "e": "🪝",
+          "q": "What happens when a policy blocks an agent's tool call?",
+          "a": "The call is **blocked by a hook** but the run **doesn't fail**; the agent carries on without it."
+        },
+        {
+          "e": "🐞",
+          "q": "What runs first when a new issue is filed at Omnigent?",
+          "a": "An agent tries to **reproduce the issue**, then a **resolver agent** proposes a fix PR for maintainers."
+        }
+      ]
+    }
+  ]
+}
