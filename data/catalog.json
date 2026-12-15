@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 611,
-  "insightsCount": 598,
-  "conceptCount": 3899,
+  "videoCount": 616,
+  "insightsCount": 603,
+  "conceptCount": 3929,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 171,
+    "agents": 173,
     "systems": 36,
     "build": 73,
     "human": 30,
-    "performance": 72,
+    "performance": 73,
     "mind": 50,
-    "relationships": 75,
-    "other": 96
+    "relationships": 76,
+    "other": 97
   },
   "videos": [
     {
@@ -47176,6 +47176,365 @@
       ],
       "conceptCount": 10,
       "added": "2026-12-14"
+    },
+    {
+      "slug": "gpt-6-3-astra-openai-comeback-code-report-fireship",
+      "title": "OpenAI just crashed Anthropic's trillion-dollar party...",
+      "video_id": "kQf7sUyjQ_o",
+      "platform": "youtube",
+      "url": "https://youtu.be/kQf7sUyjQ_o",
+      "duration_min": 6,
+      "creator": "fireship",
+      "updated": "2026-12-15",
+      "created": "2026-12-15",
+      "section": "agents",
+      "tags": [
+        "ai-news",
+        "llm-models",
+        "benchmarks"
+      ],
+      "keywords": [
+        "ai-news",
+        "llm-models",
+        "benchmarks",
+        "ai news",
+        "llm models",
+        "fireship",
+        "Benchmark Integrity Failures",
+        "Cost-per-Task Benchmarking",
+        "Inference-time scaling",
+        "Interoperable Context Standard",
+        "Persistent Deadline Reasoning"
+      ],
+      "summary": "A Code Report from fireship dated 14 December 2026. After the disappointing GPT 6.2, Google's Gemini 4 Neon and anthropic's trillion-dollar IPO, openai shipped GPT-6.3 Astra just 24 days later; sam altman's launch post even said \"please forgive us for the last model\". Headline features: the model natively watches video and hears audio (it catches tone of voice rather than reading a transcript), and a new persistent mode where instead of a reasoning effort you give it a deadline (say 24 hours) and it keeps working until done (persistent deadline reasoning). Pricing is unchanged at $8 in and $40 out per million tokens.\n\nOn OpenAI's own benchmarks it beats Claude Opus 5.5 and Gemini 4 Neon almost everywhere, but the real claim is cost per task: 67.3% on Terminal Bench at about $4.40 versus nearly $50 for claude fable 5.2 (cost per task benchmarking). The same week saw Google's Nano Banana 3 and a new interoperable context standard for sharing context between models (OpenAI, Microsoft, Nvidia and Notion as founders; Anthropic absent even though it builds on MCP) (interoperable context standard). The rest is Fireship's joke \"Thoroughbench\" 3D-horse test (it swaps horse for beaver to check for benchmaxing) and an Apify MCP sponsor segment. Dated model news, kept because Fireship is an always-ingest channel.",
+      "key_insights": [
+        "GPT-6.3 Astra adds native video and audio understanding, so it can pick up tone of voice.",
+        "Persistent mode replaces a reasoning-effort setting with a deadline: the model keeps working until the job is done.",
+        "Compare models on cost per task, not only accuracy: 67.3% on Terminal Bench at about $4.40 vs about $50.",
+        "A new interoperable context standard aims to share context between models; Anthropic is not a founding member.",
+        "Change one word of a pet benchmark prompt (horse to beaver) to check whether a model was tuned to it."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "benchmark-integrity-failures",
+          "title": "Benchmark Integrity Failures",
+          "e": "🔑"
+        },
+        {
+          "slug": "cost-per-task-benchmarking",
+          "title": "Cost-per-Task Benchmarking"
+        },
+        {
+          "slug": "inference-time-scaling",
+          "title": "Inference-time scaling",
+          "e": "🧠"
+        },
+        {
+          "slug": "interoperable-context-standard",
+          "title": "Interoperable Context Standard"
+        },
+        {
+          "slug": "persistent-deadline-reasoning",
+          "title": "Persistent Deadline Reasoning"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "jesus-historical-evidence-jeremiah-johnston-doac",
+      "title": "No.1 Christianity Expert: They're Lying About Jesus, I Have The Evidence! | Dr Jeremiah Johnston",
+      "video_id": "12IVOM1pccw",
+      "platform": "youtube",
+      "url": "https://youtu.be/12IVOM1pccw",
+      "duration_min": 137,
+      "creator": "the-diary-of-a-ceo",
+      "updated": "2026-12-15",
+      "created": "2026-12-15",
+      "section": "other",
+      "tags": [
+        "history",
+        "religion",
+        "evidence",
+        "interview"
+      ],
+      "keywords": [
+        "history",
+        "religion",
+        "evidence",
+        "interview",
+        "the diary of a ceo",
+        "Criterion of Embarrassment",
+        "Source Distance and Reliability"
+      ],
+      "summary": "steven bartlett interviews jeremiah johnston, a historical-Jesus scholar who calls himself the \"Christian Indiana Jones\", on the diary of a ceo. Johnston claims he can build 65 facts about Jesus's life, death and resurrection from first-century evidence without opening the Bible, using artifacts such as a first-century cup inscription, coins, a crucifixion nail and a crown-of-thorns replica he hands to Steven. He argues the Great Isaiah Scroll from the Dead Sea Scrolls matches modern Bibles closely, so prophecies were not distorted like a game of telephone, and that the Shroud of Turin's carbon dating sampled a patched edge of the cloth; he presents it as physical evidence of the resurrection. These are his claims, and many historians and scientists dispute the shroud and resurrection readings.\n\nOn method, he leans on the historian's criterion of embarrassment (criterion of embarrassment): writers inventing a story would not include details that hurt their own case. He compares the source gap for Jesus favourably with Alexander the Great, whose main biographers wrote about 400 years later. Steven pushes back that mainstream scholars see the gospels as anonymous and written 40 to 70 years after the events in Greek by people who never met Jesus, and says he wouldn't trust an anonymous account of his own week written 70 years later; Johnston cites an early-dating view placing them in the 50s (source distance reliability). Later parts cover the Tyrian-silver betrayal coins, how God judges those who never heard the message, women in the early church, and Johnston's family grief. Off-goal for Dong; kept because DOAC is an always-ingest channel.",
+      "key_insights": [
+        "The criterion of embarrassment: details that hurt the author's own case are more likely to be true.",
+        "Judge a historical source by how long after the events it was written and who wrote it.",
+        "Steven Bartlett's pushback: anonymous accounts written decades later deserve caution.",
+        "Johnston's shroud and resurrection claims are contested; treat them as one scholar's case, not settled fact."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "criterion-of-embarrassment",
+          "title": "Criterion of Embarrassment"
+        },
+        {
+          "slug": "source-distance-reliability",
+          "title": "Source Distance and Reliability"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "multiplayer-software-factories-patrick-debois-tessl",
+      "title": "Multiplayer Software Factories — Patrick Debois, Tessl",
+      "video_id": "jff02Et8VvA",
+      "platform": "youtube",
+      "url": "https://youtu.be/jff02Et8VvA",
+      "duration_min": 32,
+      "creator": "ai-engineer",
+      "updated": "2026-12-15",
+      "created": "2026-12-15",
+      "section": "agents",
+      "tags": [
+        "ai-engineering",
+        "coding-agents",
+        "software-factory",
+        "devops"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "coding-agents",
+        "software-factory",
+        "devops",
+        "ai engineering",
+        "coding agents",
+        "software factory",
+        "ai engineer",
+        "Factory Decision Ledger",
+        "Factory Platform Team",
+        "Frozen Agent World",
+        "Intent-Level Merge Validation",
+        "Light vs Dark Software Factory",
+        "Merge Risk Three Axes",
+        "Options, Not Open Questions",
+        "Risk-Tiered Agent Controls",
+        "Speculative Merge Queue"
+      ],
+      "summary": "patrick debois (the \"father of DevOps\", now at tessl) argues that most software-factory talk is about a solo factory: one developer and their agents on a laptop. Once a whole company (engineering, product, sales, support) feeds one pipeline, the factory becomes multiplayer, and concurrency becomes the normal state. PR volume multiplies, agents trip over each other's merge conflicts, \"agent turf wars\" appear when two people's agents implement conflicting features, CI turns into the slow and expensive bottleneck, new \"agent incident\" tickets arrive, and the factory itself starts generating maintenance tickets nobody owns.\n\nOn the technical side he maps the strategies teams are trying. Split the work up front by domain, directory, file or even function so agents don't collide, then let an agent claim a task and declare what it touches. Freeze the agent's world (frozen agent world): fork test data, context, APIs and versions so the environment doesn't change mid-run. When conflicts still happen, agents can wait on a lock, retry, renegotiate the ticket's scope, or merge semantically. Passing tests is not enough: two individually valid PRs can break each other's intent (one switches a total function to cents, another builds an invoice page on the old dollars), so merges need intent checks (intent level merge validation). Speculative merge queues test combinations of PRs ahead of time so only the affected team rebases (speculative merge queue). Git, PRs and planning boards are being reimagined as a new concurrency infra layer.\n\nOn the human side, people and agents now plan together in Slack; agents should offer options (A, B, C) rather than open questions (options not open questions), and decisions should go into a shared, searchable decision ledger rather than scattered tickets (factory decision ledger). Make changes small, and focus review on risk: a docs change is not an auth change, so combine likelihood (better harnesses), impact (which folder/code owner) and recoverability (canaries, rollback) instead of chasing a fully dark factory. Daily factory summaries keep engineering, sales and support in the loop, and maintaining the factory becomes a platform-team job (factory platform team). Tessl's own open problems: runaway agents, per-feature cost budgets, and nightly maintenance of stale context and skills.",
+      "key_insights": [
+        "Once several teams feed one factory, concurrency is the normal state: merge conflicts, agent turf wars, CI cost and factory maintenance all multiply.",
+        "Split work by domain, directory, file or function and have agents claim tasks and declare what they touch before they start.",
+        "Freeze each agent's world (test data, context, API versions) so the environment doesn't shift mid-run.",
+        "Two valid PRs can still break each other's intent; check that the intent of a merge still holds, not just that tests pass.",
+        "Speculative merge queues test combinations of PRs ahead of time so only the affected team has to rebase.",
+        "Agents should ask with options (A, B, C) rather than open questions, and log decisions in a shared ledger.",
+        "Size review effort by risk (likelihood, impact, recoverability) instead of aiming for a fully dark factory.",
+        "Maintaining the factory (context, skills, agent updates) becomes a platform-team job."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "factory-decision-ledger",
+          "title": "Factory Decision Ledger"
+        },
+        {
+          "slug": "factory-platform-team",
+          "title": "Factory Platform Team"
+        },
+        {
+          "slug": "frozen-agent-world",
+          "title": "Frozen Agent World"
+        },
+        {
+          "slug": "intent-level-merge-validation",
+          "title": "Intent-Level Merge Validation"
+        },
+        {
+          "slug": "light-vs-dark-software-factory",
+          "title": "Light vs Dark Software Factory",
+          "e": "🏭"
+        },
+        {
+          "slug": "merge-risk-three-axes",
+          "title": "Merge Risk Three Axes"
+        },
+        {
+          "slug": "options-not-open-questions",
+          "title": "Options, Not Open Questions"
+        },
+        {
+          "slug": "risk-tiered-agent-controls",
+          "title": "Risk-Tiered Agent Controls",
+          "e": "🚦"
+        },
+        {
+          "slug": "speculative-merge-queue",
+          "title": "Speculative Merge Queue"
+        }
+      ],
+      "conceptCount": 9,
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "one-habit-fixes-speaking-problems-pause-vinh-giang",
+      "title": "The One Habit That Fixes Most Speaking Problems",
+      "video_id": "45ajSk2Nunk",
+      "platform": "youtube",
+      "url": "https://youtu.be/45ajSk2Nunk",
+      "duration_min": 20,
+      "creator": "vinh-giang",
+      "updated": "2026-12-15",
+      "created": "2026-12-15",
+      "section": "relationships",
+      "tags": [
+        "communication",
+        "public-speaking",
+        "delivery",
+        "listening"
+      ],
+      "keywords": [
+        "communication",
+        "public-speaking",
+        "delivery",
+        "listening",
+        "public speaking",
+        "vinh giang",
+        "Meeting Contribution",
+        "Pause for Contribution",
+        "Pause to De-escalate",
+        "Pause to Reset",
+        "Three Second Pause",
+        "Twelve Strategic Pauses"
+      ],
+      "summary": "vinh giang says the one skill that fixes most speaking problems (freezing, rambling, going blank) is being comfortable with silence. Pausing gives listeners time to process, makes the ums and ahs disappear, and raises clarity, authority and credibility. Most people only pause by accident; good communicators pause on purpose. He lists twelve strategic pauses in three groups (twelve strategic pauses).\n\nWhen you speak: (1) replace non-words and filler words with a pause and a breath (his student Stewart's before/after); (2) pause to think when put on the spot, 3 to 5 seconds or even 10 (he shows elon musk pausing before a hard answer); (3) pause for context: if the question is vague, ask \"what makes you ask that?\"; (4) pause for emphasis right after an important point, like paragraphs in writing; (5) pause for emotion to amplify the feeling behind your words.\n\nWhen you listen: (6) pause for contribution: ask your team a question and count to 10 before answering it yourself (pause for contribution); (7) pause to create space when someone vents: let them feel heard, then \"tell me more\"; (8) pause to de-escalate a heated moment, a trick from jefferson fisher: breathe, then \"did you say that to hurt me?\", \"say that again\", or \"I don't respond to that volume\" (pause to de escalate).\n\nWhen you present: (9) pause before you start to calm nerves, turn attention to the audience and let the room settle; (10) pause to build anticipation before a key point; (11) pause for laughter instead of talking over it; (12) pause to reset when you lose your thread: freezing is a reaction, pausing is a choice, and 3 to 5 seconds usually brings the thought back (pause to reset). Part of the video is a New Year sale for his programs.",
+      "key_insights": [
+        "Replace every um, ah or filler word with a short pause and a breath.",
+        "When put on the spot, give yourself 3 to 5 seconds (10 if needed) before answering; it reads as thoughtfulness.",
+        "If a question is vague, pause and ask 'what makes you ask that?' to get context and time.",
+        "Pause right after an important point so it sinks in, like a paragraph break.",
+        "Ask your team a question and count to 10 in your head before answering it yourself.",
+        "When someone vents, pause and say 'tell me more' instead of rushing to advice.",
+        "In a heated moment, pause and breathe; silence can never be misquoted.",
+        "If you lose your train of thought, pause calmly for 3 to 5 seconds instead of apologising."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "meeting-contribution",
+          "title": "Meeting Contribution",
+          "e": "🎤"
+        },
+        {
+          "slug": "pause-for-contribution",
+          "title": "Pause for Contribution"
+        },
+        {
+          "slug": "pause-to-de-escalate",
+          "title": "Pause to De-escalate"
+        },
+        {
+          "slug": "pause-to-reset",
+          "title": "Pause to Reset"
+        },
+        {
+          "slug": "three-second-pause",
+          "title": "Three Second Pause",
+          "e": "⏸️"
+        },
+        {
+          "slug": "twelve-strategic-pauses",
+          "title": "Twelve Strategic Pauses"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-15"
+    },
+    {
+      "slug": "whole-body-health-vigor-daniel-lieberman-huberman",
+      "title": "Maximize Whole-Body Health & Vigor with Science | Dr. Daniel Lieberman",
+      "video_id": "FKK-gwyFvz8",
+      "platform": "youtube",
+      "url": "https://youtu.be/FKK-gwyFvz8",
+      "duration_min": 148,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-15",
+      "created": "2026-12-15",
+      "section": "performance",
+      "tags": [
+        "health",
+        "exercise",
+        "longevity",
+        "evolution"
+      ],
+      "keywords": [
+        "health",
+        "exercise",
+        "longevity",
+        "evolution",
+        "andrew huberman",
+        "Back Endurance Predicts Back Pain",
+        "Evolution as Information, Not Blueprint",
+        "Evolutionary Mismatch Disease",
+        "Fox Approach to Exercise",
+        "Hard Chewing and Jaw Development",
+        "Movement Diet vs Exercise",
+        "Peak Bone Mass Loading",
+        "Weight Training Longevity Priority"
+      ],
+      "summary": "andrew huberman hosts Harvard evolutionary biologist daniel lieberman (author of *Exercised* and *Fed Up*). Lieberman's frame: almost all modern chronic disease comes from an evolutionary mismatch (evolutionary mismatch disease): too many calories, too little sleep and too little movement for bodies that evolved for scarcity and daily physical work. Our bodies can only spend energy on a few things (growth, maintenance, movement, storage, reproduction), so excess energy ends up in the wrong place, as with insulin resistance. Non-industrial groups such as the Tsimane of Bolivia show almost no coronary calcification with age on a fairly high-carb diet, because they move a lot and eat no ultra-processed food; those who move to cities lose that. But he warns against the paleo fantasy: our ancestors evolved to have babies, not to be healthy, so what they did is information, not a blueprint (evolution as information not blueprint).\n\nBone is living tissue: osteocytes act like strain gauges and trigger remodelling, so bones need nutrition (protein, calcium and phosphate) plus loading. You reach peak bone mass between about 20 and 30 and then slowly lose it, so build as much as possible when young and slow the loss with impact and strength work (peak bone mass loading). Volleyball players have the highest bone mass; swimming does little for bone; most bone loading comes from muscle force. Chewing hard foods while growing shapes the jaw and airway, and nasal breathing matters for facial development (hard chewing jaw development).\n\nThe biggest predictor of lower back pain is low back muscle endurance, not one bad lift; rural Kenyans who never train have strong, fatigue-resistant backs from daily carrying, so modern people need to replace that work with exercise, for example morning planks, back-endurance work or walking with a weight vest or loaded backpack (back endurance predicts back pain). He rejects strength-versus-cardio camps: be a fox, not a hedgehog, and combine resistance training, endurance and some high-intensity work, plus sleep and real food (fox approach exercise). He also explains why he runs barefoot (fun, sensory feedback, calluses built over weeks) and why squatting, barefoot walking and nasal breathing now feel strange only because we've drifted from our bodies.",
+      "key_insights": [
+        "Most chronic disease is a mismatch between bodies built for scarcity and movement and a world of excess calories, too little sleep and too little activity.",
+        "What our ancestors did is information, not a blueprint: they evolved to reproduce, not to be healthy.",
+        "Bones need protein, minerals and loading; peak bone mass comes between about 20 and 30, so build it early and slow the loss with impact and strength work.",
+        "Jumping sports and lifting load bone; swimming barely does.",
+        "Low back muscle endurance is the biggest predictor of lower back pain; train it with planks, back-endurance work or loaded walks.",
+        "Be a fox about exercise: combine strength, endurance and some intensity rather than picking a camp.",
+        "Basics beat hacks: strength plus cardio, no ultra-processed diet and enough sleep."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "back-endurance-predicts-back-pain",
+          "title": "Back Endurance Predicts Back Pain"
+        },
+        {
+          "slug": "evolution-as-information-not-blueprint",
+          "title": "Evolution as Information, Not Blueprint"
+        },
+        {
+          "slug": "evolutionary-mismatch-disease",
+          "title": "Evolutionary Mismatch Disease"
+        },
+        {
+          "slug": "fox-approach-exercise",
+          "title": "Fox Approach to Exercise"
+        },
+        {
+          "slug": "hard-chewing-jaw-development",
+          "title": "Hard Chewing and Jaw Development"
+        },
+        {
+          "slug": "movement-diet-vs-exercise",
+          "title": "Movement Diet vs Exercise",
+          "e": "🪑"
+        },
+        {
+          "slug": "peak-bone-mass-loading",
+          "title": "Peak Bone Mass Loading"
+        },
+        {
+          "slug": "weight-training-longevity-priority",
+          "title": "Weight Training Longevity Priority",
+          "e": "🏋️"
+        }
+      ],
+      "conceptCount": 8,
+      "added": "2026-12-15"
     }
   ]
 }

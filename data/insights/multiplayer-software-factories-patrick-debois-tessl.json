@@ -1,0 +1,85 @@
+{
+  "slug": "multiplayer-software-factories-patrick-debois-tessl",
+  "sections": [
+    {
+      "title": "Solo vs multiplayer",
+      "items": [
+        {
+          "e": "👥",
+          "q": "What makes a software factory multiplayer?",
+          "a": "Engineering, product, sales and support all feed **one pipeline and one backlog**, so concurrency becomes **the normal state**."
+        },
+        {
+          "e": "⚔️",
+          "q": "What new problems appear when many people's agents hit one main branch?",
+          "a": "More merge conflicts, **agent turf wars** over conflicting features, and **CI becoming the slow, expensive bottleneck**."
+        },
+        {
+          "e": "🧾",
+          "q": "What new ticket types does a busy factory create?",
+          "a": "**Agent incidents** (\"the agent did this\") and **maintenance tickets about the factory itself** that nobody owns."
+        }
+      ]
+    },
+    {
+      "title": "Avoiding agent collisions",
+      "items": [
+        {
+          "e": "✂️",
+          "q": "How do teams split work so agents don't collide?",
+          "a": "Carve ownership by **domain, directory, file or even function**, then have an agent **claim the task and declare what it touches**."
+        },
+        {
+          "e": "🧊",
+          "q": "What does freezing an agent's world mean?",
+          "a": "Fork its **test data, context and API versions** so nothing shifts under it mid-run, like freezing the world for a test."
+        },
+        {
+          "e": "🔀",
+          "q": "What can an agent do when it still hits a conflict?",
+          "a": "Wait on a lock, retry, **renegotiate the ticket's scope**, or merge semantically by function."
+        }
+      ]
+    },
+    {
+      "title": "Merging safely",
+      "items": [
+        {
+          "e": "💸",
+          "q": "How can two valid PRs still break the product?",
+          "a": "One switches `total` to **cents** while another builds an invoice page expecting dollars: each passes tests, but the **intent clashes**."
+        },
+        {
+          "e": "🚆",
+          "q": "What is a speculative merge queue?",
+          "a": "CI that **tests combinations of pending PRs ahead of time** so **only the affected team rebases**."
+        },
+        {
+          "e": "⚖️",
+          "q": "How should review effort be sized?",
+          "a": "By **risk**: a docs change is not an auth change, so weigh **likelihood, impact and recoverability** instead of going fully dark."
+        }
+      ]
+    },
+    {
+      "title": "Humans in the factory",
+      "items": [
+        {
+          "e": "🅰️",
+          "q": "How should agents ask people for decisions?",
+          "a": "With **options (A, B, C)** rather than open questions, which are far easier to answer."
+        },
+        {
+          "e": "📒",
+          "q": "Where should factory decisions live?",
+          "a": "In a shared, searchable **decision ledger**, not scattered across tickets or one person's notes."
+        },
+        {
+          "e": "🛠️",
+          "q": "Who maintains the factory itself?",
+          "a": "A **platform team for coding**: factory engineers who keep context, skills and agents up to date."
+        }
+      ]
+    }
+  ]
+}

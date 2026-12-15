@@ -1,0 +1,60 @@
+{
+  "slug": "gpt-6-3-astra-openai-comeback-code-report-fireship",
+  "sections": [
+    {
+      "title": "GPT-6.3 Astra",
+      "items": [
+        {
+          "e": "🚀",
+          "q": "How fast did GPT-6.3 Astra follow GPT 6.2?",
+          "a": "Just **24 days** later, with Sam Altman writing **\"please forgive us for the last model\"**."
+        },
+        {
+          "e": "🎧",
+          "q": "What new input ability does Astra have?",
+          "a": "It **natively watches video and hears audio**, so it catches **tone of voice** instead of reading a transcript."
+        },
+        {
+          "e": "⏳",
+          "q": "What is Astra's persistent mode?",
+          "a": "You give it a **deadline** (say 24 hours) instead of a reasoning effort, and it **keeps working until done**."
+        }
+      ]
+    },
+    {
+      "title": "Cost and benchmarks",
+      "items": [
+        {
+          "e": "💰",
+          "q": "What was Astra's real benchmark flex?",
+          "a": "**Cost per task**: 67.3% on Terminal Bench at about **$4.40** versus nearly $50 for Claude Fable 5.2."
+        },
+        {
+          "e": "🐴",
+          "q": "How did Fireship test for benchmaxing?",
+          "a": "He swapped one word, **horse for beaver**, to see if the model was **tuned to the test prompt**."
+        },
+        {
+          "e": "🏷️",
+          "q": "What did Astra's pricing look like?",
+          "a": "Unchanged at **$8 in and $40 out** per million tokens."
+        }
+      ]
+    },
+    {
+      "title": "Industry moves",
+      "items": [
+        {
+          "e": "🔗",
+          "q": "What is the interoperable context standard?",
+          "a": "A new standard for **sharing context between models**, founded by OpenAI, Microsoft, Nvidia and Notion."
+        },
+        {
+          "e": "🚫",
+          "q": "Which lab is missing from interoperable context?",
+          "a": "**Anthropic**, even though the standard **builds on its Model Context Protocol**."
+        }
+      ]
+    }
+  ]
+}
