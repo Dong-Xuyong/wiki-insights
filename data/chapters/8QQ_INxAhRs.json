@@ -1,0 +1,38 @@
+{
+ "video_id": "8QQ_INxAhRs",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Claude as an AI operating system"
+  },
+  {
+   "start_seconds": 250,
+   "title": "Projects and the routing tree"
+  },
+  {
+   "start_seconds": 586,
+   "title": "Goals, Google Workspace and gut checks"
+  },
+  {
+   "start_seconds": 1028,
+   "title": "Skills, Claude Code and MCP servers"
+  },
+  {
+   "start_seconds": 1214,
+   "title": "Choosing the model"
+  },
+  {
+   "start_seconds": 1383,
+   "title": "Permission layers and email access"
+  },
+  {
+   "start_seconds": 1570,
+   "title": "Claude as a thought partner"
+  },
+  {
+   "start_seconds": 1760,
+   "title": "Shared knowledge and trusted sources"
+  }
+ ]
+}

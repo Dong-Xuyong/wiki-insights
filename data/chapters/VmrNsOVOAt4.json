@@ -1,0 +1,38 @@
+{
+ "video_id": "VmrNsOVOAt4",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Changes & Claude Code"
+  },
+  {
+   "start_seconds": 236,
+   "title": "Corporate Sponsorships"
+  },
+  {
+   "start_seconds": 324,
+   "title": "Automated Checks & Human Approval"
+  },
+  {
+   "start_seconds": 510,
+   "title": "Log Discussion"
+  },
+  {
+   "start_seconds": 596,
+   "title": "Agents & AI Checking"
+  },
+  {
+   "start_seconds": 701,
+   "title": "Nobody Else & Moves"
+  },
+  {
+   "start_seconds": 848,
+   "title": "Coordination Discussion"
+  },
+  {
+   "start_seconds": 976,
+   "title": "Technical Substrate"
+  }
+ ]
+}

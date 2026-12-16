@@ -1,0 +1,26 @@
+{
+ "video_id": "OuNKBjuV7A4",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Legendary Developer"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Command Line"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Frameworks & Programming Language"
+  },
+  {
+   "start_seconds": 234,
+   "title": "Writing Code & Coding"
+  },
+  {
+   "start_seconds": 359,
+   "title": "PRs Discussion"
+  }
+ ]
+}

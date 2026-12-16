@@ -1,0 +1,26 @@
+{
+ "video_id": "AFQW-b2WaRU",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Git's very first commit"
+  },
+  {
+   "start_seconds": 64,
+   "title": "Trees, blobs and packfiles"
+  },
+  {
+   "start_seconds": 252,
+   "title": "Why the spokes design failed"
+  },
+  {
+   "start_seconds": 505,
+   "title": "Rendezvous hashing across nodes"
+  },
+  {
+   "start_seconds": 673,
+   "title": "Technical details and wrap-up"
+  }
+ ]
+}

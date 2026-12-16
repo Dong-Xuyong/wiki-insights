@@ -1,0 +1,26 @@
+{
+ "video_id": "b2tjnxX8IHU",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Gas Discussion"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Opus 5.5 & Software Engineering"
+  },
+  {
+   "start_seconds": 168,
+   "title": "Output & Per Million"
+  },
+  {
+   "start_seconds": 295,
+   "title": "Realistic Horse & Alignment"
+  },
+  {
+   "start_seconds": 357,
+   "title": "Code Change"
+  }
+ ]
+}

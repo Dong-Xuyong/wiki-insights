@@ -1,0 +1,22 @@
+{
+ "video_id": "TbkUKCm3CHQ",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "AI Changed & Large Language"
+  },
+  {
+   "start_seconds": 124,
+   "title": "Fast & Cheap"
+  },
+  {
+   "start_seconds": 187,
+   "title": "Confidence & Zero-shot Classifiers"
+  },
+  {
+   "start_seconds": 251,
+   "title": "Mux & Run"
+  }
+ ]
+}

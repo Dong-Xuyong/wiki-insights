@@ -1,0 +1,26 @@
+{
+ "video_id": "FluKUJyeYD8",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "GPT-6 Astra arrives"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Coincidental timing and early reports"
+  },
+  {
+   "start_seconds": 105,
+   "title": "Finding a crash in vendor code"
+  },
+  {
+   "start_seconds": 169,
+   "title": "Early access reviews"
+  },
+  {
+   "start_seconds": 381,
+   "title": "Code Rabbit security sponsor"
+  }
+ ]
+}

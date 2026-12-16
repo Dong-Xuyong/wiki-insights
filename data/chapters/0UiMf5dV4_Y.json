@@ -1,0 +1,26 @@
+{
+ "video_id": "0UiMf5dV4_Y",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why dates are a hard problem"
+  },
+  {
+   "start_seconds": 61,
+   "title": "Counting days with a formula"
+  },
+  {
+   "start_seconds": 312,
+   "title": "Simplifying the day algorithm"
+  },
+  {
+   "start_seconds": 396,
+   "title": "Signed numbers in binary"
+  },
+  {
+   "start_seconds": 627,
+   "title": "Bitwise tricks and Hacker's Delight"
+  }
+ ]
+}

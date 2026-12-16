@@ -1,0 +1,58 @@
+{
+ "video_id": "DwoWIf8f2yQ",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why big labs avoid local AI"
+  },
+  {
+   "start_seconds": 396,
+   "title": "Security and attack surface"
+  },
+  {
+   "start_seconds": 886,
+   "title": "Cloud agents and free tools"
+  },
+  {
+   "start_seconds": 1246,
+   "title": "Apple and Windows local hardware"
+  },
+  {
+   "start_seconds": 1684,
+   "title": "Fully local markdown workflows"
+  },
+  {
+   "start_seconds": 2087,
+   "title": "Frontier intelligence and synthetic data"
+  },
+  {
+   "start_seconds": 2593,
+   "title": "Polishing the local experience"
+  },
+  {
+   "start_seconds": 2907,
+   "title": "Software stack and data centers"
+  },
+  {
+   "start_seconds": 3226,
+   "title": "Linux, VMs and sandboxing"
+  },
+  {
+   "start_seconds": 3894,
+   "title": "Hybrid versus fully local"
+  },
+  {
+   "start_seconds": 4207,
+   "title": "Cloud models and what you give away"
+  },
+  {
+   "start_seconds": 4843,
+   "title": "Hermes and automatic knowledge"
+  },
+  {
+   "start_seconds": 5263,
+   "title": "Sovereign AI and the bigger risk"
+  }
+ ]
+}

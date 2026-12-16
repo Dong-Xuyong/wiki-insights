@@ -1,0 +1,26 @@
+{
+ "video_id": "SMGg7iisHmc",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Biggest Risk"
+  },
+  {
+   "start_seconds": 42,
+   "title": "PHP & Stringing Together"
+  },
+  {
+   "start_seconds": 189,
+   "title": "Certificate Authority & Number Between"
+  },
+  {
+   "start_seconds": 250,
+   "title": "API Keys"
+  },
+  {
+   "start_seconds": 312,
+   "title": "Guardian & Agent"
+  }
+ ]
+}

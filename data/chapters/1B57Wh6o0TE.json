@@ -1,0 +1,38 @@
+{
+ "video_id": "1B57Wh6o0TE",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Two billion tokens with Opus"
+  },
+  {
+   "start_seconds": 85,
+   "title": "Benchmarks versus previous Opus"
+  },
+  {
+   "start_seconds": 297,
+   "title": "A modest capability jump"
+  },
+  {
+   "start_seconds": 454,
+   "title": "Complex app prompt test"
+  },
+  {
+   "start_seconds": 547,
+   "title": "Bridge Space build and bugs"
+  },
+  {
+   "start_seconds": 763,
+   "title": "Six hours of UltraCode agents"
+  },
+  {
+   "start_seconds": 878,
+   "title": "Bugs and text rendering errors"
+  },
+  {
+   "start_seconds": 990,
+   "title": "Verdict for real production work"
+  }
+ ]
+}
