@@ -88,7 +88,14 @@ def fetch_transcript(video_id, meta=None):
     try:
         import youtube_transcript_api as yta
         api = yta.YouTubeTranscriptApi(); tl = api.list(video_id)
-        tr = next((t for t in tl if not t.is_generated), None) or next(iter(tl), None)
+        ml = ((meta or {}).get("language") or "").split("-")[0]
+        L = list(tl)
+        # manual English (English videos) > YouTube ASR (original audio language) > manual original language
+        tr = (next((t for t in L if not t.is_generated and t.language_code.startswith("en") and ml in ("", "en")), None)
+              or next((t for t in L if t.is_generated and t.language_code.split("-")[0] == (ml or "en")), None)
+              or next((t for t in L if t.is_generated), None)
+              or next((t for t in L if ml and t.language_code.split("-")[0] == ml), None)
+              or (L[0] if L else None))
         if tr is not None:
             f = tr.fetch()
             return [[round(s.start, 2), s.text] for s in f.snippets]
