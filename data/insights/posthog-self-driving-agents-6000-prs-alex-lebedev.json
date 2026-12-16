@@ -1,0 +1,105 @@
+{
+  "slug": "posthog-self-driving-agents-6000-prs-alex-lebedev",
+  "sections": [
+    {
+      "title": "How self-driving works",
+      "items": [
+        {
+          "e": "🚗",
+          "q": "What does PostHog's self-driving system do?",
+          "a": "It watches product signals and **turns problems into a mergeable PR or a report** with little human input, so the **product mostly runs itself**."
+        },
+        {
+          "e": "📡",
+          "q": "Where do its signals come from?",
+          "a": "About **40 sources**: error tracking, session **replay vision**, Linear and GitHub issues, plus **scheduled scouts**."
+        },
+        {
+          "e": "🧹",
+          "q": "What happens to a signal before any code is written?",
+          "a": "It is **denoised, safety-checked and grouped** with related signals, then researched for **actionability and money at stake**."
+        },
+        {
+          "e": "📝",
+          "q": "Why are plain reports a product, not a fallback?",
+          "a": "About **half of customers only want the real pain point** found; their own agents can fix it once they know it."
+        }
+      ]
+    },
+    {
+      "title": "Scouts",
+      "items": [
+        {
+          "e": "🔭",
+          "q": "What is a scout?",
+          "a": "A **scheduled agent that does one specific job**, like spotting churn risk, flaky CI or wrong competitor pages."
+        },
+        {
+          "e": "🧠",
+          "q": "What made scouts actually effective?",
+          "a": "**Long-term memory** in markdown files, so they **improve over the first few days** instead of repeating mistakes."
+        },
+        {
+          "e": "💸",
+          "q": "How do scouts avoid wasting money?",
+          "a": "They run a **cheap check first** and only start a **full sandbox when they find something**."
+        },
+        {
+          "e": "👀",
+          "q": "Who checks the scouts?",
+          "a": "An **agent feedback scout** verifies problems other scouts report; it caught **secret keys leaking in CI logs** and fixed them in about 40 minutes."
+        }
+      ]
+    },
+    {
+      "title": "Keeping humans sane",
+      "items": [
+        {
+          "e": "⏱️",
+          "q": "Why wait 15 minutes before fixing a new issue?",
+          "a": "Big problems arrive from **many users at once**; the buffer turns 300 reports into **one report and one fix**."
+        },
+        {
+          "e": "📊",
+          "q": "How does PostHog keep the report inbox readable?",
+          "a": "A small **ranking model predicts which reports get opened, acted on and fixed**, so humans see a **short list**."
+        },
+        {
+          "e": "🤫",
+          "q": "What is the main selling point beyond accuracy?",
+          "a": "**Telling humans less**: reports must be real and **few enough to actually read**."
+        }
+      ]
+    },
+    {
+      "title": "Trusting the output",
+      "items": [
+        {
+          "e": "✅",
+          "q": "How do they know a merged fix actually worked?",
+          "a": "A **cheap follow-up check**, like one CI call confirming the failing test **stopped failing**; if not, the agent tries again."
+        },
+        {
+          "e": "🧱",
+          "q": "How is AI code review structured?",
+          "a": "**Review, validation and implementation run in separate isolated agents**, often from **different vendors**."
+        },
+        {
+          "e": "🗑️",
+          "q": "How many raw review findings survive?",
+          "a": "**Fewer than 10%**; most LLM review comments are **noise** until another agent validates them."
+        },
+        {
+          "e": "🧪",
+          "q": "How do they benchmark a code reviewer?",
+          "a": "On **33 past incidents**: would the reviewer have **caught the PR that caused each one**?"
+        },
+        {
+          "e": "🎯",
+          "q": "Why benchmark instead of trusting vibes?",
+          "a": "At about **2.5 trillion tokens a month**, even a **5% better model choice** is a lot of money."
+        }
+      ]
+    }
+  ]
+}

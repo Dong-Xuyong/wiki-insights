@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 616,
-  "insightsCount": 603,
-  "conceptCount": 3929,
+  "videoCount": 618,
+  "insightsCount": 605,
+  "conceptCount": 3944,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 173,
+    "agents": 174,
     "systems": 36,
     "build": 73,
     "human": 30,
     "performance": 73,
     "mind": 50,
     "relationships": 76,
-    "other": 97
+    "other": 98
   },
   "videos": [
     {
@@ -47535,6 +47535,164 @@
       ],
       "conceptCount": 8,
       "added": "2026-12-15"
+    },
+    {
+      "slug": "jre-2596-william-shatner",
+      "title": "Joe Rogan Experience #2596 - William Shatner",
+      "video_id": "pnnw0oOLBJU",
+      "platform": "youtube",
+      "url": "https://youtu.be/pnnw0oOLBJU",
+      "duration_min": 200,
+      "creator": "joe-rogan",
+      "updated": "2026-12-16",
+      "created": "2026-12-16",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "conversation",
+        "mma",
+        "nature"
+      ],
+      "keywords": [
+        "podcast",
+        "conversation",
+        "mma",
+        "nature",
+        "joe rogan",
+        "Archery as Single-Point Meditation",
+        "Brief Creative Window",
+        "Combat as Problem Solving"
+      ],
+      "summary": "joe rogan hosts william shatner, who at 95 is touring a heavy-metal album. The three-hour conversation wanders widely. It opens on the UFC fight where Diego Lopes knocked out Charles Oliveira; Rogan describes fighting as high-level problem solving with dire physical consequences, where you must stay empty and stoic so years of training flow on their own (combat as problem solving). Shatner recalls nearly fighting a young driver in a road-rage stop who turned out to be his own stunt double, and Rogan explains why cars put people on edge.\n\nThey move through religion and tribalism, the Russian fox-domestication experiment and Colossal's revived dire wolves, their dogs, mammoth bones from a Yukon gold mine, lunar regolith and moon bases, and a long disagreement about elon musk, USAID and government waste. Shatner says he and his daughter both beat stage-4 cancer four years ago and now host a podcast called No Time But Now, built on the idea that our creative window is only about 50 years, so we must remember how brief life is (brief creative window). Later topics include COVID-era media coverage, cobalt mining in Congo, Somali piracy, Iran, wolf and elk management and wild-game eating.\n\nNear the end Shatner describes bow-hunting a Kodiak bear in the 1960s with an early compound bow taught by Fred Bear, and they bond over Zen in the Art of Archery: Rogan says full draw demands so much concentration that it clears the mind of everything else, almost like meditation (archery single point meditation). Shatner recalls the sadness of his overview effect from space at the harm done to the planet, an eight-day war-canoe trip from Montreal to New York as a camp counsellor, and his heavy-metal covers of Enter Sandman and Crazy Train.",
+      "key_insights": [
+        "Rogan frames fighting as problem solving under pressure: train so deeply that you can stay calm and let the training run.",
+        "Emotion and adrenaline (road rage, blood lust) override judgment fast; heightened driving states make people quick to escalate.",
+        "Shatner's No Time But Now: the creative window is short, so remembering life's brevity pushes you to learn and create now.",
+        "A task that needs total concentration, like aiming at full draw, can work as moving meditation that clears the mind.",
+        "Mostly an off-goal, wide-ranging conversation (MMA, domestication, Musk and USAID, COVID media, wildlife, hunting)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "archery-single-point-meditation",
+          "title": "Archery as Single-Point Meditation"
+        },
+        {
+          "slug": "brief-creative-window",
+          "title": "Brief Creative Window"
+        },
+        {
+          "slug": "combat-as-problem-solving",
+          "title": "Combat as Problem Solving"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-16"
+    },
+    {
+      "slug": "posthog-self-driving-agents-6000-prs-alex-lebedev",
+      "title": "Our Agents Shipped 6,000 PRs. Now They Build Features — Alex Lebedev, PostHog",
+      "video_id": "bQp756z71R0",
+      "platform": "youtube",
+      "url": "https://youtu.be/bQp756z71R0",
+      "duration_min": 59,
+      "creator": "ai-engineer",
+      "updated": "2026-12-16",
+      "created": "2026-12-16",
+      "section": "agents",
+      "tags": [
+        "ai-engineering",
+        "coding-agents",
+        "observability",
+        "evals"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "coding-agents",
+        "observability",
+        "evals",
+        "ai engineering",
+        "coding agents",
+        "ai engineer",
+        "Agent Memory Markdown",
+        "Cross-Vendor Agent Review",
+        "Human Attention Paces Agents",
+        "Incident Replay Code Review Benchmark",
+        "Isolated Review, Validate, Implement",
+        "Issue Batching Window",
+        "Post-Merge Follow-Up Checks",
+        "Private Replay Benchmarks",
+        "Production Observability Loops",
+        "Report Ranking Model",
+        "Scheduled Scout Agents",
+        "Signal-to-Report Pipeline"
+      ],
+      "summary": "alex lebedev from posthog's AI research and \"self-driving\" team shows a system that watches a product and fixes it with little human input. Its agents have shipped thousands of PRs, launched about 3 million sandboxes across roughly 10,000 organisations, and one customer has merged over 3,000 of its PRs; inside PostHog it now opens up to 10,000 PRs a month. A live demo starts from a planted bug in his small music app: error tracking and replay vision (a vision encoder PostHog trained on session recordings to spot frustrated users) notice the dead button, the system writes a report and a PR, he merges it, and the fix ships.\n\nThe architecture has three layers: triggers (Linear or GitHub issues, error tracking, about 40 data sources), scouts (scheduled agents that each do one job) and a heavy pipeline. Each signal is ingested, denoised, safety-checked, grouped semantically so a hundred complaints become one issue, then researched for actionability and money at stake, ending in either a mergeable PR or a plain report (signal to report pipeline). Reports turned out to be a product in their own right: about half of customers only want the real pain point found and let their own agents fix it. New issues wait about 15 minutes before work starts, so duplicate reports from many users collapse into one fix (issue batching window).\n\nPostHog runs about 90 scouts (churn risk, competitor comparison pages, CI flakiness, feature-flag cleanup, personal scouts), which only became effective once they got long-term memory in markdown files; each does a cheap check before paying for a full sandbox, and an \"agent feedback\" scout verifies problems other scouts report, for example finding secret keys leaking in CI logs and fixing them in about 40 minutes (scheduled scout agents). Scouts are tuned with rubrics and benchmark trials across models and effort levels instead of vibes, because at about 2.5 trillion tokens a month a 5% better choice is real money. A small ranking model predicts which reports a team will open, act on and fix, so the inbox shows a short list rather than hundreds of reports (report ranking model).\n\nFor trust, every merge gets cheap follow-up checks (did the failing test actually stop failing?) so wrong fixes resurface (post merge follow up checks). Code review keeps review, validation and implementation in separate isolated agents, with different vendors at different steps: no model reviews code it wrote, validates its own findings or implements findings it validated, and under 10% of raw findings survive (isolated review validate implement). They benchmark review on 33 real past incidents: given the PR that caused each one, would the reviewer have caught it (incident replay code review benchmark)? His lessons: benchmarks over vibes, send humans less, almost any problem yields to enough agent attempts, memory is what makes it pay, and humans still decide what merges.",
+      "key_insights": [
+        "A self-driving product loop turns signals (errors, session replays, issues) into either a mergeable PR or a report; finding the real problem is often worth more than the code.",
+        "Group signals semantically and wait about 15 minutes before acting, so 300 reports of one bug become one fix instead of 300 PRs.",
+        "Research actionability and the money attached before fixing: not every problem is worth an agent run.",
+        "Scheduled single-purpose scouts only became effective with long-term memory; give them a cheap pre-check before paying for a full sandbox.",
+        "Tune agents with rubrics and benchmark trials across models and effort levels; at trillions of tokens a month, vibes are too expensive.",
+        "Rank what you show humans: a model that predicts which reports get opened, acted on and fixed keeps the inbox short.",
+        "Keep review, validation and implementation in separate isolated agents, ideally from different vendors; most raw review findings are noise.",
+        "Add cheap follow-up checks after every merge so a wrong fix is caught automatically."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-memory-markdown",
+          "title": "Agent Memory Markdown",
+          "e": "📝"
+        },
+        {
+          "slug": "cross-vendor-agent-review",
+          "title": "Cross-Vendor Agent Review"
+        },
+        {
+          "slug": "human-attention-paces-agents",
+          "title": "Human Attention Paces Agents"
+        },
+        {
+          "slug": "incident-replay-code-review-benchmark",
+          "title": "Incident Replay Code Review Benchmark"
+        },
+        {
+          "slug": "isolated-review-validate-implement",
+          "title": "Isolated Review, Validate, Implement"
+        },
+        {
+          "slug": "issue-batching-window",
+          "title": "Issue Batching Window"
+        },
+        {
+          "slug": "post-merge-follow-up-checks",
+          "title": "Post-Merge Follow-Up Checks"
+        },
+        {
+          "slug": "private-replay-benchmarks",
+          "title": "Private Replay Benchmarks"
+        },
+        {
+          "slug": "production-observability-loops",
+          "title": "Production Observability Loops",
+          "e": "📡"
+        },
+        {
+          "slug": "report-ranking-model",
+          "title": "Report Ranking Model"
+        },
+        {
+          "slug": "scheduled-scout-agents",
+          "title": "Scheduled Scout Agents"
+        },
+        {
+          "slug": "signal-to-report-pipeline",
+          "title": "Signal-to-Report Pipeline"
+        }
+      ],
+      "conceptCount": 12,
+      "added": "2026-12-16"
     }
   ]
 }
