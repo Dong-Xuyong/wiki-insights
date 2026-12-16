@@ -1,0 +1,34 @@
+{
+ "video_id": "nPeqb7so9L4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 46,
+   "title": "Download & Setup"
+  },
+  {
+   "start_seconds": 275,
+   "title": "Initializing The Database"
+  },
+  {
+   "start_seconds": 432,
+   "title": "Populate Database"
+  },
+  {
+   "start_seconds": 679,
+   "title": "Schedule Recurring Database Updates"
+  },
+  {
+   "start_seconds": 725,
+   "title": "Demo Connect to Other AIs"
+  },
+  {
+   "start_seconds": 816,
+   "title": "Connecting Other Devices"
+  }
+ ]
+}

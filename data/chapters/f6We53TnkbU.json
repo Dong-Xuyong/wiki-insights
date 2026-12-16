@@ -1,0 +1,38 @@
+{
+ "video_id": "f6We53TnkbU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction to Jev"
+  },
+  {
+   "start_seconds": 78,
+   "title": "How Jev works"
+  },
+  {
+   "start_seconds": 203,
+   "title": "Jev vs traditional LLMs"
+  },
+  {
+   "start_seconds": 320,
+   "title": "Architecture and performance"
+  },
+  {
+   "start_seconds": 459,
+   "title": "Practical use cases"
+  },
+  {
+   "start_seconds": 643,
+   "title": "Reliability and accuracy"
+  },
+  {
+   "start_seconds": 763,
+   "title": "Building a business with Jev"
+  },
+  {
+   "start_seconds": 1883,
+   "title": "Conclusion"
+  }
+ ]
+}

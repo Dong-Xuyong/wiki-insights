@@ -1,0 +1,54 @@
+{
+ "video_id": "438fSpJ-FjE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 105,
+   "title": "Agentic AI meets ontologies"
+  },
+  {
+   "start_seconds": 203,
+   "title": "Why language models need guardrails"
+  },
+  {
+   "start_seconds": 341,
+   "title": "Loops and computability"
+  },
+  {
+   "start_seconds": 447,
+   "title": "Inside an agent tool loop"
+  },
+  {
+   "start_seconds": 549,
+   "title": "Where guardrails fit"
+  },
+  {
+   "start_seconds": 691,
+   "title": "Claude Code hooks"
+  },
+  {
+   "start_seconds": 807,
+   "title": "Defining terms before building an ontology"
+  },
+  {
+   "start_seconds": 981,
+   "title": "Reusing existing ontologies"
+  },
+  {
+   "start_seconds": 1113,
+   "title": "OntoExplorer"
+  },
+  {
+   "start_seconds": 1228,
+   "title": "RDFS and OWL reasoning"
+  },
+  {
+   "start_seconds": 1456,
+   "title": "Validation, policy and provenance"
+  }
+ ]
+}

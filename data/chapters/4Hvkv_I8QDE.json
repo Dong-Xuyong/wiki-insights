@@ -1,0 +1,30 @@
+{
+ "video_id": "4Hvkv_I8QDE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 79,
+   "title": "Obsidian Major Features"
+  },
+  {
+   "start_seconds": 399,
+   "title": "AI Second Brain"
+  },
+  {
+   "start_seconds": 742,
+   "title": "AI Database"
+  },
+  {
+   "start_seconds": 990,
+   "title": "LLM Wiki"
+  },
+  {
+   "start_seconds": 1455,
+   "title": "Quiz"
+  }
+ ]
+}

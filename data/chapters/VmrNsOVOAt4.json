@@ -1,0 +1,38 @@
+{
+ "video_id": "VmrNsOVOAt4",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Anthropic's human attention post"
+  },
+  {
+   "start_seconds": 236,
+   "title": "No sponsorships, community support"
+  },
+  {
+   "start_seconds": 324,
+   "title": "Automated checks and human approval"
+  },
+  {
+   "start_seconds": 510,
+   "title": "Database transactions as a principle"
+  },
+  {
+   "start_seconds": 596,
+   "title": "Auditing agents reliably"
+  },
+  {
+   "start_seconds": 701,
+   "title": "The new bottleneck for teams"
+  },
+  {
+   "start_seconds": 848,
+   "title": "Supervising a portfolio of agents"
+  },
+  {
+   "start_seconds": 976,
+   "title": "Automating the business stack"
+  }
+ ]
+}

@@ -1,0 +1,82 @@
+{
+ "video_id": "QMtY2ZVLyUY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction and the agent loop"
+  },
+  {
+   "start_seconds": 250,
+   "title": "Compaction: managing a growing context"
+  },
+  {
+   "start_seconds": 372,
+   "title": "External context and recursive language models"
+  },
+  {
+   "start_seconds": 554,
+   "title": "Code as the interface to tools"
+  },
+  {
+   "start_seconds": 633,
+   "title": "Continual harnesses and reusable learning"
+  },
+  {
+   "start_seconds": 819,
+   "title": "Sandbox boundaries and reward hacking"
+  },
+  {
+   "start_seconds": 965,
+   "title": "Orchestrators and specialized workers"
+  },
+  {
+   "start_seconds": 1100,
+   "title": "Agent communication and monitoring"
+  },
+  {
+   "start_seconds": 1324,
+   "title": "Autoresearch and the limits of repeated search"
+  },
+  {
+   "start_seconds": 1560,
+   "title": "Failure modes: benchmarks, persistence and verification"
+  },
+  {
+   "start_seconds": 1861,
+   "title": "Manufacturing data and expert feedback"
+  },
+  {
+   "start_seconds": 2027,
+   "title": "Industrial quoting and domain expertise"
+  },
+  {
+   "start_seconds": 2271,
+   "title": "Agent assisted video editing"
+  },
+  {
+   "start_seconds": 2506,
+   "title": "Harnesses, explicit rules and expert review"
+  },
+  {
+   "start_seconds": 2764,
+   "title": "The outer loop and context memory hierarchy"
+  },
+  {
+   "start_seconds": 2938,
+   "title": "Using specialized models as tools"
+  },
+  {
+   "start_seconds": 3039,
+   "title": "Learned context editing"
+  },
+  {
+   "start_seconds": 3155,
+   "title": "Continual training and model collapse risks"
+  },
+  {
+   "start_seconds": 3370,
+   "title": "Practical steps: traces, outcomes and feedback"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "video_id": "_uyN-ie7L9g",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 153,
+   "title": "Trust and the limits of verification"
+  },
+  {
+   "start_seconds": 359,
+   "title": "Common agent failure modes"
+  },
+  {
+   "start_seconds": 443,
+   "title": "How institutions manufacture trust"
+  },
+  {
+   "start_seconds": 650,
+   "title": "Four layers of agent trust and the model"
+  },
+  {
+   "start_seconds": 861,
+   "title": "Bounding agents and protecting credentials"
+  },
+  {
+   "start_seconds": 990,
+   "title": "Base policies and human signed ceilings"
+  },
+  {
+   "start_seconds": 1145,
+   "title": "Watching agents and automated checks"
+  },
+  {
+   "start_seconds": 1292,
+   "title": "Session security reviews and OpenTelemetry"
+  },
+  {
+   "start_seconds": 1407,
+   "title": "Responding and limiting the blast radius"
+  },
+  {
+   "start_seconds": 1526,
+   "title": "Build trustworthy systems for the next model"
+  }
+ ]
+}

@@ -1,0 +1,110 @@
+{
+ "video_id": "7HKot-brXFE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 67,
+   "title": "Exam overview"
+  },
+  {
+   "start_seconds": 130,
+   "title": "Value of certification"
+  },
+  {
+   "start_seconds": 224,
+   "title": "Study and exam logistics"
+  },
+  {
+   "start_seconds": 304,
+   "title": "Cloud computing concepts"
+  },
+  {
+   "start_seconds": 530,
+   "title": "Amazon and AWS history"
+  },
+  {
+   "start_seconds": 746,
+   "title": "Cloud service providers"
+  },
+  {
+   "start_seconds": 841,
+   "title": "Core AWS services"
+  },
+  {
+   "start_seconds": 1139,
+   "title": "Compute models"
+  },
+  {
+   "start_seconds": 1429,
+   "title": "Deployment models"
+  },
+  {
+   "start_seconds": 1612,
+   "title": "Getting started with AWS"
+  },
+  {
+   "start_seconds": 1714,
+   "title": "Regions and zones"
+  },
+  {
+   "start_seconds": 1785,
+   "title": "Edge and hybrid services"
+  },
+  {
+   "start_seconds": 1853,
+   "title": "Well-Architected Framework"
+  },
+  {
+   "start_seconds": 2247,
+   "title": "Cloud adoption framework"
+  },
+  {
+   "start_seconds": 2355,
+   "title": "Business-centric services"
+  },
+  {
+   "start_seconds": 2471,
+   "title": "Support and billing"
+  },
+  {
+   "start_seconds": 2538,
+   "title": "Compliance and security"
+  },
+  {
+   "start_seconds": 2664,
+   "title": "Security tools"
+  },
+  {
+   "start_seconds": 2850,
+   "title": "Infrastructure as Code"
+  },
+  {
+   "start_seconds": 3026,
+   "title": "Identity and access"
+  },
+  {
+   "start_seconds": 3114,
+   "title": "Application integration"
+  },
+  {
+   "start_seconds": 3239,
+   "title": "Storage services"
+  },
+  {
+   "start_seconds": 3328,
+   "title": "Database services"
+  },
+  {
+   "start_seconds": 3418,
+   "title": "Machine learning"
+  },
+  {
+   "start_seconds": 3465,
+   "title": "Migration and tooling"
+  }
+ ]
+}

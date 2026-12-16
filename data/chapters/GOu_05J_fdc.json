@@ -1,0 +1,58 @@
+{
+ "video_id": "GOu_05J_fdc",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Stream start and chat"
+  },
+  {
+   "start_seconds": 730,
+   "title": "Skill setup and banning Cursor"
+  },
+  {
+   "start_seconds": 1174,
+   "title": "Phones, Vim and Australians"
+  },
+  {
+   "start_seconds": 1642,
+   "title": "Kimu client and API token"
+  },
+  {
+   "start_seconds": 3449,
+   "title": "Sloppy security hole"
+  },
+  {
+   "start_seconds": 4246,
+   "title": "Primary keys and sharable IDs"
+  },
+  {
+   "start_seconds": 4889,
+   "title": "Building a particle effect"
+  },
+  {
+   "start_seconds": 5546,
+   "title": "Car-buying tangent"
+  },
+  {
+   "start_seconds": 6009,
+   "title": "ISO server queries"
+  },
+  {
+   "start_seconds": 6545,
+   "title": "Jira, Linear and security issues"
+  },
+  {
+   "start_seconds": 6974,
+   "title": "MCP, Zig and handwriting"
+  },
+  {
+   "start_seconds": 8668,
+   "title": "Custom harness with Sam Lambert"
+  },
+  {
+   "start_seconds": 9074,
+   "title": "Wrap-up and Anthropic money"
+  }
+ ]
+}

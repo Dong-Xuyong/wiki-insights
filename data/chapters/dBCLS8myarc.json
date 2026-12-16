@@ -1,0 +1,58 @@
+{
+ "video_id": "dBCLS8myarc",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Stream start and model chat"
+  },
+  {
+   "start_seconds": 791,
+   "title": "Reading files and CurseForge"
+  },
+  {
+   "start_seconds": 1591,
+   "title": "Boss fights and combat events"
+  },
+  {
+   "start_seconds": 2411,
+   "title": "Legacy achievement system"
+  },
+  {
+   "start_seconds": 3316,
+   "title": "Auction house and players"
+  },
+  {
+   "start_seconds": 4098,
+   "title": "Plan mode and kill statistics"
+  },
+  {
+   "start_seconds": 4802,
+   "title": "Gold and damage tracking"
+  },
+  {
+   "start_seconds": 5524,
+   "title": "Live updates after combat"
+  },
+  {
+   "start_seconds": 6270,
+   "title": "Shadow layers and damage types"
+  },
+  {
+   "start_seconds": 7143,
+   "title": "Competitive parsing and speedruns"
+  },
+  {
+   "start_seconds": 8512,
+   "title": "Guild chat and Discord"
+  },
+  {
+   "start_seconds": 9241,
+   "title": "Discord bots and ping roles"
+  },
+  {
+   "start_seconds": 9678,
+   "title": "Wrap-up and the trading API"
+  }
+ ]
+}

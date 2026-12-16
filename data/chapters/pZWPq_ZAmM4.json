@@ -1,0 +1,54 @@
+{
+ "video_id": "pZWPq_ZAmM4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why Lovable's first agent framework failed"
+  },
+  {
+   "start_seconds": 232,
+   "title": "Building products and business outcomes"
+  },
+  {
+   "start_seconds": 468,
+   "title": "Removing the limits on agent runtime"
+  },
+  {
+   "start_seconds": 531,
+   "title": "Inboxes and agent communication"
+  },
+  {
+   "start_seconds": 606,
+   "title": "Git inspired histories and agent forks"
+  },
+  {
+   "start_seconds": 670,
+   "title": "Separating prompts from task history"
+  },
+  {
+   "start_seconds": 783,
+   "title": "Stateless workers and uninterrupted deployments"
+  },
+  {
+   "start_seconds": 870,
+   "title": "Checkpointing computers and fast resume"
+  },
+  {
+   "start_seconds": 976,
+   "title": "Forking sandboxes and copy on write memory"
+  },
+  {
+   "start_seconds": 1082,
+   "title": "Rewriting Vite in Rust"
+  },
+  {
+   "start_seconds": 1153,
+   "title": "Inner verification and feedback loops"
+  },
+  {
+   "start_seconds": 1207,
+   "title": "Product feedback and business metrics"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "video_id": "hUCn9ZnXujQ",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction and workshop goal"
+  },
+  {
+   "start_seconds": 180,
+   "title": "Tools, context and guardrails"
+  },
+  {
+   "start_seconds": 386,
+   "title": "What fails without a harness"
+  },
+  {
+   "start_seconds": 508,
+   "title": "Why harnesses are domain specific"
+  },
+  {
+   "start_seconds": 678,
+   "title": "Starting with an empty conversation loop"
+  },
+  {
+   "start_seconds": 1029,
+   "title": "Adding file access and the agent tool loop"
+  },
+  {
+   "start_seconds": 1329,
+   "title": "Building a tool registry"
+  },
+  {
+   "start_seconds": 1586,
+   "title": "Usage budgets and permission gates"
+  },
+  {
+   "start_seconds": 1953,
+   "title": "Context management, caching and compaction"
+  },
+  {
+   "start_seconds": 2304,
+   "title": "Comparing cached and uncached requests"
+  },
+  {
+   "start_seconds": 2539,
+   "title": "Phases and subagents for longer tasks"
+  },
+  {
+   "start_seconds": 2750,
+   "title": "Running the harness locally with IBM Granite"
+  },
+  {
+   "start_seconds": 2920,
+   "title": "Changing domains: browser tools"
+  },
+  {
+   "start_seconds": 3135,
+   "title": "Build versus buy: managed harnesses"
+  },
+  {
+   "start_seconds": 3378,
+   "title": "Practical takeaways and evaluation"
+  },
+  {
+   "start_seconds": 3526,
+   "title": "Software factories and future harnesses"
+  }
+ ]
+}

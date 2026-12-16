@@ -1,0 +1,46 @@
+{
+ "video_id": "xRJMiaUoD_8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The sweet side of the Bitter Lesson"
+  },
+  {
+   "start_seconds": 87,
+   "title": "Rethinking Bash, React and AI art"
+  },
+  {
+   "start_seconds": 244,
+   "title": "Keeping AI adoption human centered"
+  },
+  {
+   "start_seconds": 280,
+   "title": "Industrial revolution and software renaissance"
+  },
+  {
+   "start_seconds": 353,
+   "title": "The jagged frontier and smooth interior"
+  },
+  {
+   "start_seconds": 559,
+   "title": "Visualizing model knowledge"
+  },
+  {
+   "start_seconds": 638,
+   "title": "When vibe coding loses the developer"
+  },
+  {
+   "start_seconds": 774,
+   "title": "Separating engine code from readable specs"
+  },
+  {
+   "start_seconds": 827,
+   "title": "Live demo: a scripting language for a game"
+  },
+  {
+   "start_seconds": 1000,
+   "title": "Designing a software renaissance"
+  }
+ ]
+}

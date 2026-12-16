@@ -1,0 +1,22 @@
+{
+ "video_id": "TbkUKCm3CHQ",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Removing language from the LLM"
+  },
+  {
+   "start_seconds": 124,
+   "title": "Thinking fast and slow"
+  },
+  {
+   "start_seconds": 187,
+   "title": "Confidence and zero-shot classifiers"
+  },
+  {
+   "start_seconds": 251,
+   "title": "Reading option probabilities"
+  }
+ ]
+}

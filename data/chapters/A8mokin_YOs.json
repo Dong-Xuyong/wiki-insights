@@ -1,0 +1,46 @@
+{
+ "video_id": "A8mokin_YOs",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "v1.1 Is Ready!"
+  },
+  {
+   "start_seconds": 37,
+   "title": "to-spec, /to-tickets"
+  },
+  {
+   "start_seconds": 154,
+   "title": "Grilling skill improvements"
+  },
+  {
+   "start_seconds": 246,
+   "title": "Complete development lifecycle flow"
+  },
+  {
+   "start_seconds": 405,
+   "title": "Code review with refactoring smells"
+  },
+  {
+   "start_seconds": 472,
+   "title": "Introducing Wayfinder for large plans"
+  },
+  {
+   "start_seconds": 681,
+   "title": "Supporting skills: research and prototype"
+  },
+  {
+   "start_seconds": 732,
+   "title": "TDD skill updates"
+  },
+  {
+   "start_seconds": 795,
+   "title": "Migration guide and closing thoughts"
+  },
+  {
+   "start_seconds": 839,
+   "title": "AI Coding Crash Course announcement"
+  }
+ ]
+}

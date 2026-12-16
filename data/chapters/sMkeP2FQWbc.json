@@ -1,0 +1,54 @@
+{
+ "video_id": "sMkeP2FQWbc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 73,
+   "title": "From dashboards to data grounded agents"
+  },
+  {
+   "start_seconds": 150,
+   "title": "Patterns from Ramp, Stripe and DoorDash"
+  },
+  {
+   "start_seconds": 272,
+   "title": "Reusing the modern data stack"
+  },
+  {
+   "start_seconds": 380,
+   "title": "Why the MCP web fails for analytics"
+  },
+  {
+   "start_seconds": 544,
+   "title": "Fivetran’s internal agent architecture"
+  },
+  {
+   "start_seconds": 638,
+   "title": "Giving agents a map of the database"
+  },
+  {
+   "start_seconds": 829,
+   "title": "Unstructured data and vector indexes"
+  },
+  {
+   "start_seconds": 887,
+   "title": "Building an F1 analyst with BigQuery and dbt"
+  },
+  {
+   "start_seconds": 1113,
+   "title": "Connectors, embeddings, evaluations and hybrid queries"
+  },
+  {
+   "start_seconds": 1310,
+   "title": "Live demo: asking the F1 data agent"
+  },
+  {
+   "start_seconds": 1584,
+   "title": "Why the data team should own context"
+  }
+ ]
+}

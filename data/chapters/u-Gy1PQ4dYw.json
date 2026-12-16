@@ -1,0 +1,54 @@
+{
+ "video_id": "u-Gy1PQ4dYw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 142,
+   "title": "Request routing before inference optimization"
+  },
+  {
+   "start_seconds": 325,
+   "title": "Predicting task success and cost"
+  },
+  {
+   "start_seconds": 430,
+   "title": "Controlling benchmark noise"
+  },
+  {
+   "start_seconds": 510,
+   "title": "Learning useful routing signals"
+  },
+  {
+   "start_seconds": 704,
+   "title": "Evaluating routers and latency"
+  },
+  {
+   "start_seconds": 863,
+   "title": "Prefix caching and session affinity"
+  },
+  {
+   "start_seconds": 935,
+   "title": "When context compaction pays off"
+  },
+  {
+   "start_seconds": 1076,
+   "title": "Agentic kernels in production"
+  },
+  {
+   "start_seconds": 1180,
+   "title": "Model and kernel level optimization"
+  },
+  {
+   "start_seconds": 1239,
+   "title": "Fusion and kernel launch overhead"
+  },
+  {
+   "start_seconds": 1365,
+   "title": "Image generation workloads and whole system results"
+  }
+ ]
+}

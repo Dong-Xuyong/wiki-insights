@@ -1,0 +1,42 @@
+{
+ "video_id": "M6mYodf0dJM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction and overview"
+  },
+  {
+   "start_seconds": 54,
+   "title": "Installing the skills repo"
+  },
+  {
+   "start_seconds": 274,
+   "title": "Running setup and configuration"
+  },
+  {
+   "start_seconds": 412,
+   "title": "Getting started with Ask Matt"
+  },
+  {
+   "start_seconds": 503,
+   "title": "Main workflow explained"
+  },
+  {
+   "start_seconds": 511,
+   "title": "Grill with docs interview session"
+  },
+  {
+   "start_seconds": 608,
+   "title": "Creating specs and tickets"
+  },
+  {
+   "start_seconds": 831,
+   "title": "Implementation and code review"
+  },
+  {
+   "start_seconds": 982,
+   "title": "Workflow recap and newsletter"
+  }
+ ]
+}

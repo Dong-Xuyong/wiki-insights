@@ -1,0 +1,38 @@
+{
+ "video_id": "c7k3ehM3oWI",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The promise of formal logic"
+  },
+  {
+   "start_seconds": 88,
+   "title": "Grockbot sponsor break"
+  },
+  {
+   "start_seconds": 137,
+   "title": "The limits of unit testing"
+  },
+  {
+   "start_seconds": 264,
+   "title": "Introducing the Bend language"
+  },
+  {
+   "start_seconds": 336,
+   "title": "Game proof demonstration"
+  },
+  {
+   "start_seconds": 458,
+   "title": "Building a cave wumpus game"
+  },
+  {
+   "start_seconds": 529,
+   "title": "Logic-driven development"
+  },
+  {
+   "start_seconds": 651,
+   "title": "Future of verified code"
+  }
+ ]
+}

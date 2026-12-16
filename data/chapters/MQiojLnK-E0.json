@@ -1,0 +1,46 @@
+{
+ "video_id": "MQiojLnK-E0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The challenge of PR reviews"
+  },
+  {
+   "start_seconds": 214,
+   "title": "The hybrid reviewer design"
+  },
+  {
+   "start_seconds": 333,
+   "title": "Anatomy of a schema change"
+  },
+  {
+   "start_seconds": 409,
+   "title": "Layer one: deterministic checks"
+  },
+  {
+   "start_seconds": 628,
+   "title": "Layer two: the AI agent"
+  },
+  {
+   "start_seconds": 879,
+   "title": "Escalation and human decision"
+  },
+  {
+   "start_seconds": 1008,
+   "title": "Learning and rule refinement"
+  },
+  {
+   "start_seconds": 1214,
+   "title": "Evaluating system performance"
+  },
+  {
+   "start_seconds": 1354,
+   "title": "Results and business impact"
+  },
+  {
+   "start_seconds": 1455,
+   "title": "Lessons learned and future"
+  }
+ ]
+}

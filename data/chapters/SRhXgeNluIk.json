@@ -1,0 +1,54 @@
+{
+ "video_id": "SRhXgeNluIk",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Evolution of software factories"
+  },
+  {
+   "start_seconds": 176,
+   "title": "Case study: Wyvern RPG"
+  },
+  {
+   "start_seconds": 216,
+   "title": "Managing a factory"
+  },
+  {
+   "start_seconds": 353,
+   "title": "The five horsemen of automation"
+  },
+  {
+   "start_seconds": 435,
+   "title": "Work and context management"
+  },
+  {
+   "start_seconds": 477,
+   "title": "Fuel and cost optimization"
+  },
+  {
+   "start_seconds": 626,
+   "title": "Context and memory control"
+  },
+  {
+   "start_seconds": 720,
+   "title": "Entourage and delegation"
+  },
+  {
+   "start_seconds": 759,
+   "title": "People management for agents"
+  },
+  {
+   "start_seconds": 917,
+   "title": "Model welfare and trust"
+  },
+  {
+   "start_seconds": 1045,
+   "title": "Leadership and agent roles"
+  },
+  {
+   "start_seconds": 1204,
+   "title": "Final reflections"
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "video_id": "OU0iA4Xo3Xw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 93,
+   "title": "From prompts to delegated workstreams"
+  },
+  {
+   "start_seconds": 210,
+   "title": "Development, migrations and automation use cases"
+  },
+  {
+   "start_seconds": 551,
+   "title": "Setting up compute, goals and involvement"
+  },
+  {
+   "start_seconds": 707,
+   "title": "Orchestrators, agents and machines"
+  },
+  {
+   "start_seconds": 967,
+   "title": "Shared context across a long project"
+  },
+  {
+   "start_seconds": 1094,
+   "title": "Pull requests and recurring automations"
+  },
+  {
+   "start_seconds": 1306,
+   "title": "Q&A: models and development workflows"
+  },
+  {
+   "start_seconds": 1467,
+   "title": "Dex Horthy: a running workstream demo"
+  },
+  {
+   "start_seconds": 1746,
+   "title": "RPI skills, planning and automation triggers"
+  },
+  {
+   "start_seconds": 2054,
+   "title": "Agent communication and human steering"
+  },
+  {
+   "start_seconds": 2181,
+   "title": "Planning and architecture on a larger team"
+  },
+  {
+   "start_seconds": 2367,
+   "title": "PR walkthroughs, semantic diffs and validation"
+  },
+  {
+   "start_seconds": 2520,
+   "title": "Turning review patterns into skills and lint rules"
+  },
+  {
+   "start_seconds": 2821,
+   "title": "Integration limits and trusting AI reviews"
+  },
+  {
+   "start_seconds": 2993,
+   "title": "Keeping specs and code aligned"
+  },
+  {
+   "start_seconds": 3110,
+   "title": "Worktrees versus cloud sandboxes"
+  },
+  {
+   "start_seconds": 3284,
+   "title": "Uses beyond engineering"
+  },
+  {
+   "start_seconds": 3353,
+   "title": "Review bottlenecks and measuring improvements"
+  },
+  {
+   "start_seconds": 3512,
+   "title": "Team collaboration and closing questions"
+  }
+ ]
+}

@@ -1,0 +1,38 @@
+{
+ "video_id": "KMOyP_ArDMo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "A string of hacks"
+  },
+  {
+   "start_seconds": 73,
+   "title": "Sponsor break"
+  },
+  {
+   "start_seconds": 108,
+   "title": "Polymarket breach"
+  },
+  {
+   "start_seconds": 244,
+   "title": "Polymarket aftermath"
+  },
+  {
+   "start_seconds": 277,
+   "title": "Binance's major loss"
+  },
+  {
+   "start_seconds": 505,
+   "title": "The incompetent exploit"
+  },
+  {
+   "start_seconds": 781,
+   "title": "Hardware wallet risks"
+  },
+  {
+   "start_seconds": 866,
+   "title": "Final reflections"
+  }
+ ]
+}

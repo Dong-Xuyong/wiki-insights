@@ -1,0 +1,66 @@
+{
+ "video_id": "8qaJcrhTraA",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction: owning your inference"
+  },
+  {
+   "start_seconds": 115,
+   "title": "The client and server agent loop"
+  },
+  {
+   "start_seconds": 427,
+   "title": "Demo: server tools with an open model"
+  },
+  {
+   "start_seconds": 547,
+   "title": "Two runtimes and cloud agents"
+  },
+  {
+   "start_seconds": 626,
+   "title": "Stateful responses and conversations"
+  },
+  {
+   "start_seconds": 743,
+   "title": "Files, retrieval and server tools"
+  },
+  {
+   "start_seconds": 849,
+   "title": "Skills, containers and context management"
+  },
+  {
+   "start_seconds": 1007,
+   "title": "Tracing responses and tool calls"
+  },
+  {
+   "start_seconds": 1229,
+   "title": "API contracts and persistent state"
+  },
+  {
+   "start_seconds": 1346,
+   "title": "File search and retrieval demo"
+  },
+  {
+   "start_seconds": 1524,
+   "title": "Fixing code with Codex and vLLM"
+  },
+  {
+   "start_seconds": 1692,
+   "title": "What survives compaction"
+  },
+  {
+   "start_seconds": 1802,
+   "title": "Kubernetes and disaggregated serving"
+  },
+  {
+   "start_seconds": 1946,
+   "title": "Scaling toward agent swarms"
+  },
+  {
+   "start_seconds": 2214,
+   "title": "Live Codex demo on remote inference"
+  }
+ ]
+}

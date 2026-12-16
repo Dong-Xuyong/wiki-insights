@@ -1,0 +1,74 @@
+{
+ "video_id": "bCljOfCH8Ms",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 210,
+   "title": "The Three Ms of AI"
+  },
+  {
+   "start_seconds": 690,
+   "title": "The Four Cs of an AIOS"
+  },
+  {
+   "start_seconds": 900,
+   "title": "Mapping Your Tools"
+  },
+  {
+   "start_seconds": 1230,
+   "title": "Cloning the Repo & VS Code Setup"
+  },
+  {
+   "start_seconds": 1740,
+   "title": "The Onboarding Skill"
+  },
+  {
+   "start_seconds": 2190,
+   "title": "Connecting ClickUp"
+  },
+  {
+   "start_seconds": 2850,
+   "title": "Audit & Level Up Skills"
+  },
+  {
+   "start_seconds": 3090,
+   "title": "Google Workspace CLI"
+  },
+  {
+   "start_seconds": 3960,
+   "title": "Capabilities & Building Skills"
+  },
+  {
+   "start_seconds": 5130,
+   "title": "Live Skill Build"
+  },
+  {
+   "start_seconds": 5730,
+   "title": "Cadence & Cloud Routines"
+  },
+  {
+   "start_seconds": 6990,
+   "title": "Loop & Reminders"
+  },
+  {
+   "start_seconds": 7500,
+   "title": "Karpathy's LLM Wiki"
+  },
+  {
+   "start_seconds": 8610,
+   "title": "Dashboards with Artifacts"
+  },
+  {
+   "start_seconds": 8850,
+   "title": "Daily Loop & Success Criteria"
+  },
+  {
+   "start_seconds": 9120,
+   "title": "Final Thoughts"
+  }
+ ]
+}

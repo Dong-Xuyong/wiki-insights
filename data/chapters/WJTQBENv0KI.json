@@ -1,0 +1,74 @@
+{
+ "video_id": "WJTQBENv0KI",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 47,
+   "title": "What's your agent's goal?"
+  },
+  {
+   "start_seconds": 76,
+   "title": "Breaking down a bookkeeper's job"
+  },
+  {
+   "start_seconds": 163,
+   "title": "Building a benchmark"
+  },
+  {
+   "start_seconds": 200,
+   "title": "Before and after you have users"
+  },
+  {
+   "start_seconds": 266,
+   "title": "Data is the bottleneck"
+  },
+  {
+   "start_seconds": 288,
+   "title": "Building synthetic businesses"
+  },
+  {
+   "start_seconds": 345,
+   "title": "Evals are just back-tests"
+  },
+  {
+   "start_seconds": 428,
+   "title": "How each task is graded"
+  },
+  {
+   "start_seconds": 554,
+   "title": "Accuracy vs. pass@k"
+  },
+  {
+   "start_seconds": 624,
+   "title": "Picking a model"
+  },
+  {
+   "start_seconds": 678,
+   "title": "Why models fail: reasoning"
+  },
+  {
+   "start_seconds": 738,
+   "title": "Experiments that failed"
+  },
+  {
+   "start_seconds": 816,
+   "title": "Skill ablation"
+  },
+  {
+   "start_seconds": 901,
+   "title": "Testing memories"
+  },
+  {
+   "start_seconds": 1021,
+   "title": "Regression testing in the background"
+  },
+  {
+   "start_seconds": 1087,
+   "title": "Takeaways"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "video_id": "MBHOH1NmDqc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Borrowing the self driving stack"
+  },
+  {
+   "start_seconds": 112,
+   "title": "Perception: a speculative transcriber"
+  },
+  {
+   "start_seconds": 264,
+   "title": "Eager generation and background tool calls"
+  },
+  {
+   "start_seconds": 366,
+   "title": "Control: streaming speech synthesis"
+  },
+  {
+   "start_seconds": 417,
+   "title": "The prefix cache"
+  },
+  {
+   "start_seconds": 517,
+   "title": "Hiding the seam between cache and provider"
+  },
+  {
+   "start_seconds": 621,
+   "title": "A full clinic booking call"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "wEsjK3Smovw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 67,
+   "title": "Lesson 1 - What is Happening to Junior Software Engineers?"
+  },
+  {
+   "start_seconds": 196,
+   "title": "Lesson 2 - How Top 1% AI-Native Software Engineers Orchestrate Agents"
+  },
+  {
+   "start_seconds": 215,
+   "title": "Build it up piecemeal"
+  },
+  {
+   "start_seconds": 279,
+   "title": "Context switching"
+  },
+  {
+   "start_seconds": 345,
+   "title": "Agent-Friendly Codebase"
+  },
+  {
+   "start_seconds": 406,
+   "title": "When you get spaghetti code"
+  },
+  {
+   "start_seconds": 519,
+   "title": "Lesson 3 - Functional Software vs Incredible Software"
+  },
+  {
+   "start_seconds": 659,
+   "title": "Lesson 4 - Why the world still needs junior software engineers"
+  },
+  {
+   "start_seconds": 792,
+   "title": "Next Episode"
+  }
+ ]
+}

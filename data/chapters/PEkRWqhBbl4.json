@@ -1,0 +1,42 @@
+{
+ "video_id": "PEkRWqhBbl4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction: the software factory"
+  },
+  {
+   "start_seconds": 129,
+   "title": "What Missions taught Factory"
+  },
+  {
+   "start_seconds": 235,
+   "title": "An operating system for coding agents"
+  },
+  {
+   "start_seconds": 345,
+   "title": "Scalable sandbox environments"
+  },
+  {
+   "start_seconds": 414,
+   "title": "Workstreams: goals, identity and orchestration"
+  },
+  {
+   "start_seconds": 568,
+   "title": "Earning autonomy one checkpoint at a time"
+  },
+  {
+   "start_seconds": 618,
+   "title": "Shared memory and agent collaboration"
+  },
+  {
+   "start_seconds": 690,
+   "title": "Validation and learning from production"
+  },
+  {
+   "start_seconds": 811,
+   "title": "Workstreams in production and choosing a signal"
+  }
+ ]
+}

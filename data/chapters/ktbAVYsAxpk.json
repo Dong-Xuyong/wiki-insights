@@ -1,0 +1,74 @@
+{
+ "video_id": "ktbAVYsAxpk",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction to agent scaling"
+  },
+  {
+   "start_seconds": 32,
+   "title": "The harness as a product"
+  },
+  {
+   "start_seconds": 51,
+   "title": "Evolving agent use cases"
+  },
+  {
+   "start_seconds": 75,
+   "title": "Focusing on the harness"
+  },
+  {
+   "start_seconds": 103,
+   "title": "Integration and validation"
+  },
+  {
+   "start_seconds": 281,
+   "title": "Managing project knowledge"
+  },
+  {
+   "start_seconds": 319,
+   "title": "CLI and agent automation"
+  },
+  {
+   "start_seconds": 358,
+   "title": "Agent orchestration at scale"
+  },
+  {
+   "start_seconds": 384,
+   "title": "System failures and bottlenecks"
+  },
+  {
+   "start_seconds": 519,
+   "title": "Addressing concurrency issues"
+  },
+  {
+   "start_seconds": 533,
+   "title": "Implementing a fair queue"
+  },
+  {
+   "start_seconds": 539,
+   "title": "Performance and growth"
+  },
+  {
+   "start_seconds": 572,
+   "title": "The merge bottleneck"
+  },
+  {
+   "start_seconds": 644,
+   "title": "The future of automations"
+  },
+  {
+   "start_seconds": 698,
+   "title": "Future challenges"
+  },
+  {
+   "start_seconds": 733,
+   "title": "Key takeaways"
+  },
+  {
+   "start_seconds": 767,
+   "title": "Closing thoughts"
+  }
+ ]
+}

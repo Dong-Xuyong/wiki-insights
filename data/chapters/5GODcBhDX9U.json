@@ -1,0 +1,38 @@
+{
+ "video_id": "5GODcBhDX9U",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "A week testing both models"
+  },
+  {
+   "start_seconds": 85,
+   "title": "SWE-Bench Pro results"
+  },
+  {
+   "start_seconds": 214,
+   "title": "Subscription limits and gaslighting"
+  },
+  {
+   "start_seconds": 340,
+   "title": "GPT Image and image creation"
+  },
+  {
+   "start_seconds": 445,
+   "title": "Design Arena and front-end design"
+  },
+  {
+   "start_seconds": 615,
+   "title": "Token speed and efficiency"
+  },
+  {
+   "start_seconds": 870,
+   "title": "Rate limits and hallucinations"
+  },
+  {
+   "start_seconds": 1324,
+   "title": "Final verdict and recommendation"
+  }
+ ]
+}

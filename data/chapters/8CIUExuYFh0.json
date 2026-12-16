@@ -1,0 +1,26 @@
+{
+ "video_id": "8CIUExuYFh0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 38,
+   "title": "Level 1"
+  },
+  {
+   "start_seconds": 261,
+   "title": "Level 2"
+  },
+  {
+   "start_seconds": 463,
+   "title": "Level 3"
+  },
+  {
+   "start_seconds": 810,
+   "title": "Level 4"
+  }
+ ]
+}

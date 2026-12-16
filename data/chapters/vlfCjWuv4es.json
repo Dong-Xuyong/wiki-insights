@@ -1,0 +1,38 @@
+{
+ "video_id": "vlfCjWuv4es",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Evolution of workflow"
+  },
+  {
+   "start_seconds": 134,
+   "title": "Rethinking best practices"
+  },
+  {
+   "start_seconds": 251,
+   "title": "Managing auto mode"
+  },
+  {
+   "start_seconds": 330,
+   "title": "Safety and environment"
+  },
+  {
+   "start_seconds": 496,
+   "title": "Cloud-based environments"
+  },
+  {
+   "start_seconds": 653,
+   "title": "Verification strategies"
+  },
+  {
+   "start_seconds": 840,
+   "title": "Scaling with CI and PRs"
+  },
+  {
+   "start_seconds": 910,
+   "title": "Orchestration and conclusion"
+  }
+ ]
+}

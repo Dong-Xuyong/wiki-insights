@@ -1,0 +1,38 @@
+{
+ "video_id": "DTCyvo6cC54",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Levels of an AI second brain"
+  },
+  {
+   "start_seconds": 486,
+   "title": "Transcript wiki and Obsidian view"
+  },
+  {
+   "start_seconds": 631,
+   "title": "Auto memory and smart lookup"
+  },
+  {
+   "start_seconds": 1007,
+   "title": "Vector databases versus markdown"
+  },
+  {
+   "start_seconds": 1177,
+   "title": "Grill sessions and knowledge graphs"
+  },
+  {
+   "start_seconds": 1366,
+   "title": "GBrain entities and relationships"
+  },
+  {
+   "start_seconds": 1577,
+   "title": "When context becomes too much"
+  },
+  {
+   "start_seconds": 1785,
+   "title": "Syncing a team second brain"
+  }
+ ]
+}

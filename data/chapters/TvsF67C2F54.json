@@ -1,0 +1,70 @@
+{
+ "video_id": "TvsF67C2F54",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "A multi-million-line PR for Bun"
+  },
+  {
+   "start_seconds": 102,
+   "title": "Five rewrites in a month"
+  },
+  {
+   "start_seconds": 147,
+   "title": "Testing decides the approach"
+  },
+  {
+   "start_seconds": 237,
+   "title": "Why not rewrite Claude Code in Rust"
+  },
+  {
+   "start_seconds": 282,
+   "title": "4x less memory, 2x faster startup"
+  },
+  {
+   "start_seconds": 372,
+   "title": "Types as predictions"
+  },
+  {
+   "start_seconds": 417,
+   "title": "Tests that predate the project"
+  },
+  {
+   "start_seconds": 507,
+   "title": "Three versions that must agree"
+  },
+  {
+   "start_seconds": 552,
+   "title": "Write in batches, then fix"
+  },
+  {
+   "start_seconds": 646,
+   "title": "When the code was slop"
+  },
+  {
+   "start_seconds": 741,
+   "title": "140 agents at once"
+  },
+  {
+   "start_seconds": 786,
+   "title": "Build times and the fifth rewrite"
+  },
+  {
+   "start_seconds": 921,
+   "title": "Long-lived subagents"
+  },
+  {
+   "start_seconds": 1011,
+   "title": "Hourly scorecards and fuzzing"
+  },
+  {
+   "start_seconds": 1146,
+   "title": "What you actually do all day"
+  },
+  {
+   "start_seconds": 1236,
+   "title": "Lessons for large agent projects"
+  }
+ ]
+}

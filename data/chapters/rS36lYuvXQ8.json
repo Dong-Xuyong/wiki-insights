@@ -1,0 +1,38 @@
+{
+ "video_id": "rS36lYuvXQ8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The workarounds hiding in agent calls"
+  },
+  {
+   "start_seconds": 97,
+   "title": "Auditing 20,000 calls and misleading exit codes"
+  },
+  {
+   "start_seconds": 179,
+   "title": "The chat-history CLI case study"
+  },
+  {
+   "start_seconds": 272,
+   "title": "Smaller slices, compact results and batch requests"
+  },
+  {
+   "start_seconds": 393,
+   "title": "Skills and help text are the interface"
+  },
+  {
+   "start_seconds": 456,
+   "title": "Turn transcripts into replay tests"
+  },
+  {
+   "start_seconds": 559,
+   "title": "Agent mode and measuring useful outcomes"
+  },
+  {
+   "start_seconds": 614,
+   "title": "Design the interface, then test against real traces"
+  }
+ ]
+}

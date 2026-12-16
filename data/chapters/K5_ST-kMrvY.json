@@ -1,0 +1,50 @@
+{
+ "video_id": "K5_ST-kMrvY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Most AI steps are bounded decisions"
+  },
+  {
+   "start_seconds": 57,
+   "title": "LLMs, open models, fine-tuning or Jev"
+  },
+  {
+   "start_seconds": 147,
+   "title": "How Glean evaluates changes"
+  },
+  {
+   "start_seconds": 192,
+   "title": "Query classification"
+  },
+  {
+   "start_seconds": 237,
+   "title": "Expert routing at 8x lower latency"
+  },
+  {
+   "start_seconds": 327,
+   "title": "Ranking follow-up suggestions"
+  },
+  {
+   "start_seconds": 466,
+   "title": "Zero invalid outputs"
+  },
+  {
+   "start_seconds": 511,
+   "title": "Self-tuning thresholds"
+  },
+  {
+   "start_seconds": 601,
+   "title": "Consistent LLM-as-judge for citations"
+  },
+  {
+   "start_seconds": 736,
+   "title": "Security recall from 31.5% to 90.2"
+  },
+  {
+   "start_seconds": 871,
+   "title": "When to use a decision model"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "video_id": "jF3W7EkXd4k",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 78,
+   "title": "Namespace"
+  },
+  {
+   "start_seconds": 124,
+   "title": "Early life & Education"
+  },
+  {
+   "start_seconds": 172,
+   "title": "Quick Sort"
+  },
+  {
+   "start_seconds": 288,
+   "title": "Elliot Brothers"
+  },
+  {
+   "start_seconds": 358,
+   "title": "ALGOL W (billion dollar mistake)"
+  },
+  {
+   "start_seconds": 426,
+   "title": "the true cost of nul pointer"
+  },
+  {
+   "start_seconds": 500,
+   "title": "Communicating Sequential Processes (CSP)"
+  },
+  {
+   "start_seconds": 614,
+   "title": "Quotes"
+  },
+  {
+   "start_seconds": 681,
+   "title": "Sir Tony Hoare"
+  },
+  {
+   "start_seconds": 720,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,74 @@
+{
+ "video_id": "474j-n1Ltxc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 25,
+   "title": "Daksh Gupta & Greptile"
+  },
+  {
+   "start_seconds": 57,
+   "title": "From tab complete to fully autonomous agents"
+  },
+  {
+   "start_seconds": 129,
+   "title": "Are fully vibe-coded PRs any good?"
+  },
+  {
+   "start_seconds": 149,
+   "title": "How to detect vibe-coded PRs: author fields, co-author footers, branch prefixes"
+  },
+  {
+   "start_seconds": 229,
+   "title": "25%+ of PRs vibe coded, up from under 1% a year ago"
+  },
+  {
+   "start_seconds": 258,
+   "title": "What makes a pull request \"good\"?"
+  },
+  {
+   "start_seconds": 278,
+   "title": "Revert rates: Codex vs. Devin vs. humans"
+  },
+  {
+   "start_seconds": 328,
+   "title": "Do revert rates change with PR size?"
+  },
+  {
+   "start_seconds": 368,
+   "title": "Severity of issues found: P0s, P1s and P2s"
+  },
+  {
+   "start_seconds": 422,
+   "title": "Review rounds to reach a mergeable PR"
+  },
+  {
+   "start_seconds": 467,
+   "title": "Different failure modes: SQL injection, auth bypass, N+1 queries"
+  },
+  {
+   "start_seconds": 547,
+   "title": "Autonomous agents work in enterprise settings"
+  },
+  {
+   "start_seconds": 601,
+   "title": "What this means for code review: 50 vs. 1,000 commits a month"
+  },
+  {
+   "start_seconds": 651,
+   "title": "Rethinking code validation: three questions"
+  },
+  {
+   "start_seconds": 676,
+   "title": "How Greptile validates: blast radius + sandboxed browser agents"
+  },
+  {
+   "start_seconds": 716,
+   "title": "Closing"
+  }
+ ]
+}

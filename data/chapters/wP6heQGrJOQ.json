@@ -1,0 +1,46 @@
+{
+ "video_id": "wP6heQGrJOQ",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Honoring Tim Peters"
+  },
+  {
+   "start_seconds": 88,
+   "title": "Sponsor and Intro"
+  },
+  {
+   "start_seconds": 132,
+   "title": "The Zen of Python origin"
+  },
+  {
+   "start_seconds": 225,
+   "title": "Zen of Python aphorisms"
+  },
+  {
+   "start_seconds": 637,
+   "title": "History of import this"
+  },
+  {
+   "start_seconds": 819,
+   "title": "The impact of Timsort"
+  },
+  {
+   "start_seconds": 1065,
+   "title": "Docstrings and testing"
+  },
+  {
+   "start_seconds": 1272,
+   "title": "Controversies and community"
+  },
+  {
+   "start_seconds": 1548,
+   "title": "Reflection on legacy"
+  },
+  {
+   "start_seconds": 1650,
+   "title": "Humor and Python legacy"
+  }
+ ]
+}

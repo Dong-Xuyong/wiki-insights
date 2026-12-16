@@ -1,0 +1,74 @@
+{
+ "video_id": "Ay3wo9LdRwQ",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 40,
+   "title": "Neovim GUI"
+  },
+  {
+   "start_seconds": 127,
+   "title": "Sentry"
+  },
+  {
+   "start_seconds": 257,
+   "title": "back to Neovim GUI"
+  },
+  {
+   "start_seconds": 363,
+   "title": "Right Click Menu / context menu"
+  },
+  {
+   "start_seconds": 457,
+   "title": "Floating Markdown"
+  },
+  {
+   "start_seconds": 663,
+   "title": "in editor brain rot"
+  },
+  {
+   "start_seconds": 812,
+   "title": "Cursor SDK built-in"
+  },
+  {
+   "start_seconds": 957,
+   "title": "Drawn References"
+  },
+  {
+   "start_seconds": 1125,
+   "title": "Color Scheme modifier"
+  },
+  {
+   "start_seconds": 1436,
+   "title": "It runs DOOM"
+  },
+  {
+   "start_seconds": 1482,
+   "title": "How many languages now?"
+  },
+  {
+   "start_seconds": 1615,
+   "title": "Linear Integration"
+  },
+  {
+   "start_seconds": 1720,
+   "title": "What’s the competition look like?"
+  },
+  {
+   "start_seconds": 1847,
+   "title": "Daemon"
+  },
+  {
+   "start_seconds": 1941,
+   "title": "Ratings"
+  },
+  {
+   "start_seconds": 2350,
+   "title": "Outro"
+  }
+ ]
+}

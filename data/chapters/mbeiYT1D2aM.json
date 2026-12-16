@@ -1,0 +1,34 @@
+{
+ "video_id": "mbeiYT1D2aM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The Four-Model Showdown Setup"
+  },
+  {
+   "start_seconds": 165,
+   "title": "Speed Test: 55 Tokens vs 17 Tokens Per Second"
+  },
+  {
+   "start_seconds": 380,
+   "title": "Front-End Design Test: Therapy Dashboard"
+  },
+  {
+   "start_seconds": 732,
+   "title": "Kimi K3 Wins the Design Battle"
+  },
+  {
+   "start_seconds": 854,
+   "title": "Angry Birds Game Development Test"
+  },
+  {
+   "start_seconds": 1049,
+   "title": "Full Stack Test: Fable 5 One-Shots the AI Therapist"
+  },
+  {
+   "start_seconds": 1320,
+   "title": "Pricing, Hallucination Rates, and Final Verdict"
+  }
+ ]
+}

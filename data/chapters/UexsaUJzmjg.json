@@ -1,0 +1,50 @@
+{
+ "video_id": "UexsaUJzmjg",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 120,
+   "title": "Moving beyond coding agents"
+  },
+  {
+   "start_seconds": 216,
+   "title": "Triggers, focused agents and human review"
+  },
+  {
+   "start_seconds": 344,
+   "title": "Agent driven attacks and defense"
+  },
+  {
+   "start_seconds": 399,
+   "title": "The security monitoring swarm"
+  },
+  {
+   "start_seconds": 512,
+   "title": "Site reliability and deployment monitoring"
+  },
+  {
+   "start_seconds": 639,
+   "title": "Scoped access across company apps"
+  },
+  {
+   "start_seconds": 725,
+   "title": "Prompt injection defenses and Composio Firewall"
+  },
+  {
+   "start_seconds": 921,
+   "title": "Q&A: coordinating agents and detecting patterns"
+  },
+  {
+   "start_seconds": 1046,
+   "title": "Q&A: human feedback, memory and skills"
+  },
+  {
+   "start_seconds": 1128,
+   "title": "Q&A: costs and scaling agent swarms"
+  }
+ ]
+}

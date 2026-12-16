@@ -1,0 +1,66 @@
+{
+ "video_id": "BTtyguoPvBU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 12,
+   "title": "What Untangle does"
+  },
+  {
+   "start_seconds": 62,
+   "title": "Managing agents like managing people"
+  },
+  {
+   "start_seconds": 115,
+   "title": "The org chart in the age of agents"
+  },
+  {
+   "start_seconds": 160,
+   "title": "Talking to your manager agent"
+  },
+  {
+   "start_seconds": 209,
+   "title": "One manager, 20 builders"
+  },
+  {
+   "start_seconds": 305,
+   "title": "Review agents and QA"
+  },
+  {
+   "start_seconds": 384,
+   "title": "Watch the video before you ship"
+  },
+  {
+   "start_seconds": 502,
+   "title": "Stop coding locally"
+  },
+  {
+   "start_seconds": 523,
+   "title": "Running it across a team"
+  },
+  {
+   "start_seconds": 586,
+   "title": "The merge queue manager"
+  },
+  {
+   "start_seconds": 667,
+   "title": "How hiring changes"
+  },
+  {
+   "start_seconds": 744,
+   "title": "Ranking candidates with an agent"
+  },
+  {
+   "start_seconds": 804,
+   "title": "A paid trial project"
+  },
+  {
+   "start_seconds": 890,
+   "title": "Wrap-up"
+  }
+ ]
+}

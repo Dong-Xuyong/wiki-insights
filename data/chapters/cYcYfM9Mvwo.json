@@ -1,0 +1,66 @@
+{
+ "video_id": "cYcYfM9Mvwo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why Cloudflare became a neolab"
+  },
+  {
+   "start_seconds": 102,
+   "title": "From CDN to edge infrastructure"
+  },
+  {
+   "start_seconds": 147,
+   "title": "Workers and compute primitives"
+  },
+  {
+   "start_seconds": 192,
+   "title": "Storage for full-stack apps"
+  },
+  {
+   "start_seconds": 237,
+   "title": "Workers AI bets on small models"
+  },
+  {
+   "start_seconds": 282,
+   "title": "Models got bigger instead"
+  },
+  {
+   "start_seconds": 372,
+   "title": "Serving trillion-parameter models"
+  },
+  {
+   "start_seconds": 462,
+   "title": "Waiting for the east wind"
+  },
+  {
+   "start_seconds": 507,
+   "title": "System 1 models arrive"
+  },
+  {
+   "start_seconds": 597,
+   "title": "Training Clef in 48 hours"
+  },
+  {
+   "start_seconds": 687,
+   "title": "Cleric, the extraction model"
+  },
+  {
+   "start_seconds": 826,
+   "title": "Demo: triaging a CI failure"
+  },
+  {
+   "start_seconds": 1006,
+   "title": "2x faster, 72% cheaper, 94% fewer tokens"
+  },
+  {
+   "start_seconds": 1051,
+   "title": "What people are building"
+  },
+  {
+   "start_seconds": 1096,
+   "title": "Go onwards"
+  }
+ ]
+}

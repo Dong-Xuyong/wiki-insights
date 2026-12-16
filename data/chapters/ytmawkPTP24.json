@@ -1,0 +1,34 @@
+{
+ "video_id": "ytmawkPTP24",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The Microsoft outage"
+  },
+  {
+   "start_seconds": 61,
+   "title": "Understanding the crash"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Impact and recovery efforts"
+  },
+  {
+   "start_seconds": 180,
+   "title": "FAA ground stop analysis"
+  },
+  {
+   "start_seconds": 246,
+   "title": "Root cause and company response"
+  },
+  {
+   "start_seconds": 308,
+   "title": "Financial impact"
+  },
+  {
+   "start_seconds": 320,
+   "title": "Sponsor: Open Router"
+  }
+ ]
+}

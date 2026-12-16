@@ -1,0 +1,34 @@
+{
+ "video_id": "u97zh6Rx8to",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The pull request review bottleneck"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Findings versus merge risk"
+  },
+  {
+   "start_seconds": 165,
+   "title": "Damage, blast radius and complexity"
+  },
+  {
+   "start_seconds": 285,
+   "title": "Explain risk like a senior reviewer"
+  },
+  {
+   "start_seconds": 355,
+   "title": "Mitigate risk and assess it again"
+  },
+  {
+   "start_seconds": 399,
+   "title": "Three lanes for review and approval"
+  },
+  {
+   "start_seconds": 560,
+   "title": "Appendix: independent scoring and PR labels"
+  }
+ ]
+}

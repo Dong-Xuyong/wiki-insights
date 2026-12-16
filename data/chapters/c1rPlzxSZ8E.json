@@ -1,0 +1,30 @@
+{
+ "video_id": "c1rPlzxSZ8E",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introducing Meta's Muse AI"
+  },
+  {
+   "start_seconds": 68,
+   "title": "Evolution of AI assistants"
+  },
+  {
+   "start_seconds": 108,
+   "title": "Platform and development"
+  },
+  {
+   "start_seconds": 133,
+   "title": "Security and privacy concerns"
+  },
+  {
+   "start_seconds": 200,
+   "title": "New hardware announcements"
+  },
+  {
+   "start_seconds": 257,
+   "title": "Sponsor: Hyper Agent"
+  }
+ ]
+}

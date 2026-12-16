@@ -1,0 +1,54 @@
+{
+ "video_id": "PpwLu8RfPvM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 112,
+   "title": "Rex on Windows"
+  },
+  {
+   "start_seconds": 265,
+   "title": "Sentry"
+  },
+  {
+   "start_seconds": 356,
+   "title": "App load times"
+  },
+  {
+   "start_seconds": 428,
+   "title": "What is Rex"
+  },
+  {
+   "start_seconds": 553,
+   "title": "libghostty on E Ink"
+  },
+  {
+   "start_seconds": 627,
+   "title": "Windows vs Mac Performance"
+  },
+  {
+   "start_seconds": 1349,
+   "title": "Why build another product"
+  },
+  {
+   "start_seconds": 1650,
+   "title": "Who are Terminals for?"
+  },
+  {
+   "start_seconds": 1779,
+   "title": "Dont remake the DOM"
+  },
+  {
+   "start_seconds": 2024,
+   "title": "Making Linux Users Mad"
+  },
+  {
+   "start_seconds": 2212,
+   "title": "Outro"
+  }
+ ]
+}

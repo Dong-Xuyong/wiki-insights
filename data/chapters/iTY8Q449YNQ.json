@@ -1,0 +1,38 @@
+{
+ "video_id": "iTY8Q449YNQ",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Turning Claude into a money maker"
+  },
+  {
+   "start_seconds": 395,
+   "title": "A roast skill experiment"
+  },
+  {
+   "start_seconds": 561,
+   "title": "Landing pages and verification loops"
+  },
+  {
+   "start_seconds": 828,
+   "title": "Browser automation for forms"
+  },
+  {
+   "start_seconds": 954,
+   "title": "Stress testing the build"
+  },
+  {
+   "start_seconds": 1080,
+   "title": "Session handoffs and context"
+  },
+  {
+   "start_seconds": 1289,
+   "title": "Goals and sub-agents"
+  },
+  {
+   "start_seconds": 1539,
+   "title": "Market research and launch plan"
+  }
+ ]
+}

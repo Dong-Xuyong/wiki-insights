@@ -1,0 +1,74 @@
+{
+ "video_id": "bQp756z71R0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 246,
+   "title": "Live demo: From product error to pull request"
+  },
+  {
+   "start_seconds": 411,
+   "title": "Audience feature requests"
+  },
+  {
+   "start_seconds": 475,
+   "title": "Sources, triggers and the research pipeline"
+  },
+  {
+   "start_seconds": 707,
+   "title": "Inside PostHog’s production inbox"
+  },
+  {
+   "start_seconds": 928,
+   "title": "From bug fixes to a feature factory"
+  },
+  {
+   "start_seconds": 1073,
+   "title": "Scouts and persistent memory"
+  },
+  {
+   "start_seconds": 1284,
+   "title": "Scouts in production"
+  },
+  {
+   "start_seconds": 1562,
+   "title": "Benchmarking agents with rubrics"
+  },
+  {
+   "start_seconds": 1703,
+   "title": "Ranking reports and reducing noise"
+  },
+  {
+   "start_seconds": 1959,
+   "title": "Replay Vision and user behavior"
+  },
+  {
+   "start_seconds": 2160,
+   "title": "Follow up checks after a merge"
+  },
+  {
+   "start_seconds": 2301,
+   "title": "Reviewing audience submitted features"
+  },
+  {
+   "start_seconds": 2455,
+   "title": "Engineering lessons: Benchmarks, context and memory"
+  },
+  {
+   "start_seconds": 2717,
+   "title": "Checking the live website changes"
+  },
+  {
+   "start_seconds": 2836,
+   "title": "Q&A: Code review benchmarks and reliability"
+  },
+  {
+   "start_seconds": 3153,
+   "title": "Q&A: Memory, session replay and integrations"
+  }
+ ]
+}

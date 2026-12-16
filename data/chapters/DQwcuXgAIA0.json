@@ -1,0 +1,54 @@
+{
+ "video_id": "DQwcuXgAIA0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "An email that was never sent"
+  },
+  {
+   "start_seconds": 102,
+   "title": "Agent Teams at ZoomInfo"
+  },
+  {
+   "start_seconds": 192,
+   "title": "One judge for every kind of job"
+  },
+  {
+   "start_seconds": 237,
+   "title": "The judge was right 65% of the time"
+  },
+  {
+   "start_seconds": 286,
+   "title": "The story vs the receipts"
+  },
+  {
+   "start_seconds": 331,
+   "title": "Small yes-or-no questions instead"
+  },
+  {
+   "start_seconds": 421,
+   "title": "Seven questions in one call"
+  },
+  {
+   "start_seconds": 466,
+   "title": "Thresholds and an LLM fallback"
+  },
+  {
+   "start_seconds": 511,
+   "title": "Shadow mode: 37,000 decisions"
+  },
+  {
+   "start_seconds": 556,
+   "title": "10x faster, 40x cheaper"
+  },
+  {
+   "start_seconds": 601,
+   "title": "Post-condition checks"
+  },
+  {
+   "start_seconds": 650,
+   "title": "What you can do today"
+  }
+ ]
+}

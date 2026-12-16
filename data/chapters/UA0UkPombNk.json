@@ -1,0 +1,26 @@
+{
+ "video_id": "UA0UkPombNk",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "OpenAI claims Navier-Stokes"
+  },
+  {
+   "start_seconds": 64,
+   "title": "Tristan Buckmaster's account"
+  },
+  {
+   "start_seconds": 149,
+   "title": "The Millennium Prize problems"
+  },
+  {
+   "start_seconds": 234,
+   "title": "OpenAI models and Lean proofs"
+  },
+  {
+   "start_seconds": 468,
+   "title": "Internal models and rumors"
+  }
+ ]
+}

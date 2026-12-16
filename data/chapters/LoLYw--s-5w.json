@@ -1,0 +1,22 @@
+{
+ "video_id": "LoLYw--s-5w",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Self-improving AI dream"
+  },
+  {
+   "start_seconds": 63,
+   "title": "Agent exploration policy"
+  },
+  {
+   "start_seconds": 187,
+   "title": "Learning from past attempts"
+  },
+  {
+   "start_seconds": 250,
+   "title": "GitHub Actions runners sponsor"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "video_id": "BvvfZKKz4Yo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "First Impressions"
+  },
+  {
+   "start_seconds": 100,
+   "title": "Features and Memory"
+  },
+  {
+   "start_seconds": 272,
+   "title": "Slack, WhatsApp, and Ecosystems"
+  },
+  {
+   "start_seconds": 418,
+   "title": "Pricing and Model Performance"
+  },
+  {
+   "start_seconds": 498,
+   "title": "Muse Interface Walkthrough"
+  },
+  {
+   "start_seconds": 657,
+   "title": "Dots Interface and Limitations"
+  },
+  {
+   "start_seconds": 782,
+   "title": "My Verdict and Final Thoughts"
+  }
+ ]
+}

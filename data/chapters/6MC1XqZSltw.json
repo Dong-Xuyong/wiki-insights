@@ -1,0 +1,38 @@
+{
+ "video_id": "6MC1XqZSltw",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Opus 4.6 trading challenge"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Claude Code, cloud and API keys"
+  },
+  {
+   "start_seconds": 335,
+   "title": "Paper trading and the tech stack"
+  },
+  {
+   "start_seconds": 504,
+   "title": "Extracting a trading strategy"
+  },
+  {
+   "start_seconds": 649,
+   "title": "Setting up the Claude project"
+  },
+  {
+   "start_seconds": 1110,
+   "title": "Memory files and agent triggers"
+  },
+  {
+   "start_seconds": 1339,
+   "title": "GitHub repo and cloud routine"
+  },
+  {
+   "start_seconds": 1887,
+   "title": "Weekly results and hidden lesson"
+  }
+ ]
+}

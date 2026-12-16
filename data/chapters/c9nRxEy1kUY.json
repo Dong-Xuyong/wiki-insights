@@ -1,0 +1,46 @@
+{
+ "video_id": "c9nRxEy1kUY",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Manager agent and sub-agents"
+  },
+  {
+   "start_seconds": 254,
+   "title": "Subscriptions versus API costs"
+  },
+  {
+   "start_seconds": 443,
+   "title": "Cloud agents and merged PRs"
+  },
+  {
+   "start_seconds": 761,
+   "title": "VPS setup and voice dictation"
+  },
+  {
+   "start_seconds": 1565,
+   "title": "Reviews, text shortcuts and skills"
+  },
+  {
+   "start_seconds": 1901,
+   "title": "Global agent hooks"
+  },
+  {
+   "start_seconds": 2281,
+   "title": "Work trees and primary checkout"
+  },
+  {
+   "start_seconds": 2531,
+   "title": "Sub-agent reviews"
+  },
+  {
+   "start_seconds": 2917,
+   "title": "Adding tests safely"
+  },
+  {
+   "start_seconds": 3112,
+   "title": "Sharing agentic productivity"
+  }
+ ]
+}

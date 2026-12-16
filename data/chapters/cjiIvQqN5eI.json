@@ -1,0 +1,62 @@
+{
+ "video_id": "cjiIvQqN5eI",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 78,
+   "title": "Async work, goals and memory"
+  },
+  {
+   "start_seconds": 244,
+   "title": "Events and schedules"
+  },
+  {
+   "start_seconds": 378,
+   "title": "Human attention as a scarce resource"
+  },
+  {
+   "start_seconds": 484,
+   "title": "Memory from context, feedback and outcomes"
+  },
+  {
+   "start_seconds": 729,
+   "title": "Dreaming and personal preferences"
+  },
+  {
+   "start_seconds": 833,
+   "title": "Useful actions and useful silence"
+  },
+  {
+   "start_seconds": 903,
+   "title": "Interfaces built for review"
+  },
+  {
+   "start_seconds": 1018,
+   "title": "Goal constraints and gradual autonomy"
+  },
+  {
+   "start_seconds": 1109,
+   "title": "Orchestration and context for humans"
+  },
+  {
+   "start_seconds": 1199,
+   "title": "Q&A: memory, skills and tools"
+  },
+  {
+   "start_seconds": 1332,
+   "title": "Permissions and organizational memory"
+  },
+  {
+   "start_seconds": 1483,
+   "title": "Memory updates and maintenance"
+  },
+  {
+   "start_seconds": 1617,
+   "title": "Salience, expiry and memory representations"
+  }
+ ]
+}

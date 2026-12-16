@@ -1,0 +1,22 @@
+{
+ "video_id": "HSxytYCWVow",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The power of mathematics"
+  },
+  {
+   "start_seconds": 179,
+   "title": "The crisis of verification"
+  },
+  {
+   "start_seconds": 418,
+   "title": "A formal vision for math"
+  },
+  {
+   "start_seconds": 622,
+   "title": "The future of collaboration"
+  }
+ ]
+}

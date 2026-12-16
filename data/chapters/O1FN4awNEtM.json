@@ -1,0 +1,42 @@
+{
+ "video_id": "O1FN4awNEtM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "One designer for a 7,000 person conference"
+  },
+  {
+   "start_seconds": 127,
+   "title": "A thousand details, a thousand ways to fail"
+  },
+  {
+   "start_seconds": 202,
+   "title": "The design team: Devin, GPT, and Figma"
+  },
+  {
+   "start_seconds": 285,
+   "title": "Five ways to solve the scale problem"
+  },
+  {
+   "start_seconds": 414,
+   "title": "Reusable design and the schedule signage pipeline"
+  },
+  {
+   "start_seconds": 556,
+   "title": "The speaker announcement generator"
+  },
+  {
+   "start_seconds": 710,
+   "title": "Matching photos to the right speaker"
+  },
+  {
+   "start_seconds": 795,
+   "title": "Checking 140 sponsor logos for gaps"
+  },
+  {
+   "start_seconds": 861,
+   "title": "Removing friction and handling exceptions"
+  }
+ ]
+}

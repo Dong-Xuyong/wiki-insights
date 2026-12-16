@@ -1,0 +1,58 @@
+{
+ "video_id": "FQNftquDDaI",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Stream start and first look"
+  },
+  {
+   "start_seconds": 408,
+   "title": "OpenAI and third-party data"
+  },
+  {
+   "start_seconds": 1508,
+   "title": "Wiring up mouse and state"
+  },
+  {
+   "start_seconds": 1985,
+   "title": "Click and send interactions"
+  },
+  {
+   "start_seconds": 2829,
+   "title": "Game actions as strings"
+  },
+  {
+   "start_seconds": 3625,
+   "title": "Starting Balatro automation"
+  },
+  {
+   "start_seconds": 4497,
+   "title": "Selecting blinds"
+  },
+  {
+   "start_seconds": 5223,
+   "title": "Hard-coded actions and run info"
+  },
+  {
+   "start_seconds": 6038,
+   "title": "Netflix and streaming tangent"
+  },
+  {
+   "start_seconds": 6465,
+   "title": "Hand values and flushes"
+  },
+  {
+   "start_seconds": 7566,
+   "title": "Jokers and basic strategy"
+  },
+  {
+   "start_seconds": 8091,
+   "title": "Decision tree state machine"
+  },
+  {
+   "start_seconds": 8473,
+   "title": "Can it play Doom?"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "video_id": "hR1-I0YPy3U",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 22,
+   "title": "Home Base Tools (Claude Cowork, Claude, Perplexity)"
+  },
+  {
+   "start_seconds": 184,
+   "title": "Builder Dungeon (AI Coding Tools, Agentic Tools)"
+  },
+  {
+   "start_seconds": 448,
+   "title": "Octopus HQ (Management & Communication, Meta Business Staff)"
+  },
+  {
+   "start_seconds": 574,
+   "title": "Content Studio (Hermes Agent, Claude Cowork, AI Tina)"
+  }
+ ]
+}

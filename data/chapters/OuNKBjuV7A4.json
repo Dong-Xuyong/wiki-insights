@@ -1,0 +1,26 @@
+{
+ "video_id": "OuNKBjuV7A4",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "DHH's new stance"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Command line and software development"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Developer happiness and frameworks"
+  },
+  {
+   "start_seconds": 234,
+   "title": "Humans still writing code"
+  },
+  {
+   "start_seconds": 359,
+   "title": "Code Rabbit PR triage"
+  }
+ ]
+}

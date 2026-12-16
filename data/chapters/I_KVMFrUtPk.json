@@ -1,0 +1,22 @@
+{
+ "video_id": "I_KVMFrUtPk",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The prompt injection problem"
+  },
+  {
+   "start_seconds": 64,
+   "title": "Second agent reads untrusted text"
+  },
+  {
+   "start_seconds": 190,
+   "title": "How the guard sits between"
+  },
+  {
+   "start_seconds": 255,
+   "title": "Auto mode and open-source release"
+  }
+ ]
+}

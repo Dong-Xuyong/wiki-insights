@@ -1,0 +1,26 @@
+{
+ "video_id": "SMGg7iisHmc",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "NPM registry and biggest risks"
+  },
+  {
+   "start_seconds": 42,
+   "title": "PHP server exploit"
+  },
+  {
+   "start_seconds": 189,
+   "title": "Certificate authority flaw"
+  },
+  {
+   "start_seconds": 250,
+   "title": "Leaked API keys from agents"
+  },
+  {
+   "start_seconds": 312,
+   "title": "Frontier models finding vulnerabilities"
+  }
+ ]
+}

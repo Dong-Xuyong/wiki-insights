@@ -1,0 +1,54 @@
+{
+ "video_id": "V-isu4eTHgw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "What Legora does, and two kinds of legal search"
+  },
+  {
+   "start_seconds": 152,
+   "title": "One search cluster, then one per region"
+  },
+  {
+   "start_seconds": 240,
+   "title": "What enterprises mean by physical isolation"
+  },
+  {
+   "start_seconds": 288,
+   "title": "Moving search into the database they already ran"
+  },
+  {
+   "start_seconds": 338,
+   "title": "How hot and cold projects thrashed the cache"
+  },
+  {
+   "start_seconds": 400,
+   "title": "A namespace per project, and what it fixed"
+  },
+  {
+   "start_seconds": 476,
+   "title": "Writing straight to object storage"
+  },
+  {
+   "start_seconds": 598,
+   "title": "Why a namespace is the unit of encryption"
+  },
+  {
+   "start_seconds": 727,
+   "title": "Legal research, and ten billion vectors"
+  },
+  {
+   "start_seconds": 865,
+   "title": "Puffing data through the memory hierarchy"
+  },
+  {
+   "start_seconds": 930,
+   "title": "Why a tree beats a graph on object storage"
+  },
+  {
+   "start_seconds": 1065,
+   "title": "How full text search actually works"
+  }
+ ]
+}

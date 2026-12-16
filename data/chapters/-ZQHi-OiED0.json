@@ -1,0 +1,66 @@
+{
+ "video_id": "-ZQHi-OiED0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction: solve the problems you have"
+  },
+  {
+   "start_seconds": 69,
+   "title": "Cleanup prompts and diff statistics"
+  },
+  {
+   "start_seconds": 248,
+   "title": "Code review with proof of real problems"
+  },
+  {
+   "start_seconds": 516,
+   "title": "Cognitive ergonomics and planning"
+  },
+  {
+   "start_seconds": 718,
+   "title": "LPlan: decisions first, details on demand"
+  },
+  {
+   "start_seconds": 959,
+   "title": "Have the agent prepare your evaluation"
+  },
+  {
+   "start_seconds": 1274,
+   "title": "Optimize for the operator"
+  },
+  {
+   "start_seconds": 1331,
+   "title": "Improve the system after a bad result"
+  },
+  {
+   "start_seconds": 1421,
+   "title": "A design catalog for consistent UI"
+  },
+  {
+   "start_seconds": 1534,
+   "title": "Verification and remote iOS testing"
+  },
+  {
+   "start_seconds": 1852,
+   "title": "Land changes and clear mental bandwidth"
+  },
+  {
+   "start_seconds": 2105,
+   "title": "Parallel work and Agents in the Cloud"
+  },
+  {
+   "start_seconds": 2290,
+   "title": "Capture ideas without losing focus"
+  },
+  {
+   "start_seconds": 2582,
+   "title": "End user testing and narrated bug reports"
+  },
+  {
+   "start_seconds": 2823,
+   "title": "Questions: learning, skills and useful goals"
+  }
+ ]
+}

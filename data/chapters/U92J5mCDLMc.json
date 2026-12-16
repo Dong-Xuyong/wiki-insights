@@ -1,0 +1,54 @@
+{
+ "video_id": "U92J5mCDLMc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "40x merged PRs in a year"
+  },
+  {
+   "start_seconds": 102,
+   "title": "Self-driving by default"
+  },
+  {
+   "start_seconds": 151,
+   "title": "Small pods with vertical ownership"
+  },
+  {
+   "start_seconds": 196,
+   "title": "Working entirely from Slack"
+  },
+  {
+   "start_seconds": 286,
+   "title": "Every service runs locally for agents"
+  },
+  {
+   "start_seconds": 380,
+   "title": "iPads and cloud-only security"
+  },
+  {
+   "start_seconds": 425,
+   "title": "Agents that improve the factory"
+  },
+  {
+   "start_seconds": 470,
+   "title": "Give agents jobs, not tasks"
+  },
+  {
+   "start_seconds": 564,
+   "title": "Measure everything, let agents optimize"
+  },
+  {
+   "start_seconds": 609,
+   "title": "Tuning inference on new GPUs"
+  },
+  {
+   "start_seconds": 654,
+   "title": "An Android app in 44 days"
+  },
+  {
+   "start_seconds": 793,
+   "title": "Be ambitious"
+  }
+ ]
+}
