@@ -1,0 +1,26 @@
+{
+ "video_id": "Eg5bygoMDTQ",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Eve Online and programming"
+  },
+  {
+   "start_seconds": 149,
+   "title": "Build verification systems"
+  },
+  {
+   "start_seconds": 277,
+   "title": "Humans as meat proxies"
+  },
+  {
+   "start_seconds": 362,
+   "title": "AI changes the code base"
+  },
+  {
+   "start_seconds": 619,
+   "title": "Technical expertise still matters"
+  }
+ ]
+}

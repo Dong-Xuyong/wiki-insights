@@ -1,0 +1,38 @@
+{
+ "video_id": "7rzYDM6vMtI",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Peter's programming background"
+  },
+  {
+   "start_seconds": 110,
+   "title": "Building a WhatsApp agent"
+  },
+  {
+   "start_seconds": 312,
+   "title": "Users loved OpenClaw"
+  },
+  {
+   "start_seconds": 593,
+   "title": "Agents that check in proactively"
+  },
+  {
+   "start_seconds": 683,
+   "title": "Small businesses leveling up"
+  },
+  {
+   "start_seconds": 790,
+   "title": "Agents transform builders"
+  },
+  {
+   "start_seconds": 881,
+   "title": "Security and Pandora's box"
+  },
+  {
+   "start_seconds": 988,
+   "title": "Mac mini sales and recklessness"
+  }
+ ]
+}

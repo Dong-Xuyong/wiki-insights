@@ -1,0 +1,22 @@
+{
+ "video_id": "wajoP_5Cpw8",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Rebuilding apps out of spite"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Decompiling any executable"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Reverse engineering Adobe Premiere"
+  },
+  {
+   "start_seconds": 253,
+   "title": "MCP server tools and trust"
+  }
+ ]
+}

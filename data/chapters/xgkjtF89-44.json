@@ -1,0 +1,46 @@
+{
+ "video_id": "xgkjtF89-44",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Building a software factory"
+  },
+  {
+   "start_seconds": 271,
+   "title": "PostHog, Render and cron jobs"
+  },
+  {
+   "start_seconds": 709,
+   "title": "System architecture in context"
+  },
+  {
+   "start_seconds": 1167,
+   "title": "Tests and benchmarks"
+  },
+  {
+   "start_seconds": 1944,
+   "title": "Context windows and codebases"
+  },
+  {
+   "start_seconds": 2296,
+   "title": "The dumb zone and context engineering"
+  },
+  {
+   "start_seconds": 2716,
+   "title": "Finding the bottleneck station"
+  },
+  {
+   "start_seconds": 2968,
+   "title": "Competing against Anthropic"
+  },
+  {
+   "start_seconds": 3199,
+   "title": "San Francisco and founders"
+  },
+  {
+   "start_seconds": 3414,
+   "title": "Abundance and speed"
+  }
+ ]
+}

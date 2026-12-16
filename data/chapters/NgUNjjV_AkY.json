@@ -1,0 +1,26 @@
+{
+ "video_id": "NgUNjjV_AkY",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Bun moves from Zig to Rust"
+  },
+  {
+   "start_seconds": 168,
+   "title": "Memory bugs and crashes"
+  },
+  {
+   "start_seconds": 318,
+   "title": "An AI-driven rewrite"
+  },
+  {
+   "start_seconds": 485,
+   "title": "Reviewing the new code"
+  },
+  {
+   "start_seconds": 736,
+   "title": "What Bun 1.4 means"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "video_id": "OTa_vK9919g",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Project Glasswing for infrastructure"
+  },
+  {
+   "start_seconds": 63,
+   "title": "Dario's opposite opinions"
+  },
+  {
+   "start_seconds": 148,
+   "title": "Insecure direct object references"
+  },
+  {
+   "start_seconds": 253,
+   "title": "Agents, harnesses and model mixes"
+  },
+  {
+   "start_seconds": 400,
+   "title": "Open-source models and control"
+  }
+ ]
+}
