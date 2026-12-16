@@ -1,0 +1,58 @@
+{
+ "video_id": "-NFMsM2y0Vk",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "12 factor factories and the war on slop"
+  },
+  {
+   "start_seconds": 57,
+   "title": "Slop Code Bench: the best model scores 16"
+  },
+  {
+   "start_seconds": 102,
+   "title": "Software factories are just good engineering"
+  },
+  {
+   "start_seconds": 241,
+   "title": "Forward pressure and back pressure"
+  },
+  {
+   "start_seconds": 331,
+   "title": "12 practices for software factories"
+  },
+  {
+   "start_seconds": 376,
+   "title": "Know your enemy: models don't maintain code"
+  },
+  {
+   "start_seconds": 560,
+   "title": "Plan before you build"
+  },
+  {
+   "start_seconds": 650,
+   "title": "Align visually and let agents test"
+  },
+  {
+   "start_seconds": 695,
+   "title": "Fight slop with lint rules"
+  },
+  {
+   "start_seconds": 740,
+   "title": "Feature flags, evals and a unified forge"
+  },
+  {
+   "start_seconds": 785,
+   "title": "What you can't buy"
+  },
+  {
+   "start_seconds": 879,
+   "title": "The Anti-Slop Manifesto"
+  },
+  {
+   "start_seconds": 1104,
+   "title": "Why reviewing still matters"
+  }
+ ]
+}

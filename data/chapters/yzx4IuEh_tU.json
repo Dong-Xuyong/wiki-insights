@@ -1,0 +1,58 @@
+{
+ "video_id": "yzx4IuEh_tU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Defining agent skills"
+  },
+  {
+   "start_seconds": 38,
+   "title": "Types of skills"
+  },
+  {
+   "start_seconds": 78,
+   "title": "Evaluating skill performance"
+  },
+  {
+   "start_seconds": 171,
+   "title": "Optimization challenges"
+  },
+  {
+   "start_seconds": 239,
+   "title": "Splitting skills into atoms"
+  },
+  {
+   "start_seconds": 297,
+   "title": "Judging model responses"
+  },
+  {
+   "start_seconds": 356,
+   "title": "Four outcomes of skill testing"
+  },
+  {
+   "start_seconds": 445,
+   "title": "Fixing performance issues"
+  },
+  {
+   "start_seconds": 500,
+   "title": "Visualizing skill impact"
+  },
+  {
+   "start_seconds": 553,
+   "title": "Lenient vs. strict grading"
+  },
+  {
+   "start_seconds": 629,
+   "title": "Analyzing public skill repos"
+  },
+  {
+   "start_seconds": 712,
+   "title": "Optimizing for future usage"
+  },
+  {
+   "start_seconds": 781,
+   "title": "Frameworks for evaluation"
+  }
+ ]
+}

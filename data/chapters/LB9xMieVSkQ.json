@@ -1,0 +1,42 @@
+{
+ "video_id": "LB9xMieVSkQ",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Google's strange victory"
+  },
+  {
+   "start_seconds": 102,
+   "title": "Sponsor and intro"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Analyzing the account ban"
+  },
+  {
+   "start_seconds": 232,
+   "title": "Terms of service confusion"
+  },
+  {
+   "start_seconds": 298,
+   "title": "Data privacy concerns"
+  },
+  {
+   "start_seconds": 369,
+   "title": "Permitted usage guidelines"
+  },
+  {
+   "start_seconds": 434,
+   "title": "CLI and API contradictions"
+  },
+  {
+   "start_seconds": 530,
+   "title": "Critique of developer policies"
+  },
+  {
+   "start_seconds": 669,
+   "title": "The future of Google AI"
+  }
+ ]
+}

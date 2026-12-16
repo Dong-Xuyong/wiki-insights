@@ -1,0 +1,50 @@
+{
+ "video_id": "uZRMykRmJRg",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 56,
+   "title": "Lesson 1"
+  },
+  {
+   "start_seconds": 137,
+   "title": "Lesson 2"
+  },
+  {
+   "start_seconds": 292,
+   "title": "Lesson 3"
+  },
+  {
+   "start_seconds": 387,
+   "title": "Lesson 4"
+  },
+  {
+   "start_seconds": 478,
+   "title": "Lesson 5"
+  },
+  {
+   "start_seconds": 650,
+   "title": "Lesson 6"
+  },
+  {
+   "start_seconds": 823,
+   "title": "Lesson 7"
+  },
+  {
+   "start_seconds": 1013,
+   "title": "Lesson 8"
+  },
+  {
+   "start_seconds": 1121,
+   "title": "Lesson 9"
+  },
+  {
+   "start_seconds": 1250,
+   "title": "Lesson 10"
+  }
+ ]
+}

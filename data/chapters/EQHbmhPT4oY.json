@@ -1,0 +1,62 @@
+{
+ "video_id": "EQHbmhPT4oY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Turning private equity folders into AI context"
+  },
+  {
+   "start_seconds": 83,
+   "title": "Why institutional context matters"
+  },
+  {
+   "start_seconds": 252,
+   "title": "From RAG and MCP to a system of record"
+  },
+  {
+   "start_seconds": 473,
+   "title": "Designing the data and context layers"
+  },
+  {
+   "start_seconds": 699,
+   "title": "The eight stage pipeline"
+  },
+  {
+   "start_seconds": 747,
+   "title": "Cataloging and deduplication"
+  },
+  {
+   "start_seconds": 821,
+   "title": "Classifying files before extraction"
+  },
+  {
+   "start_seconds": 897,
+   "title": "Parsing PDFs, tables and spreadsheets"
+  },
+  {
+   "start_seconds": 964,
+   "title": "The extraction cascade and provenance"
+  },
+  {
+   "start_seconds": 1095,
+   "title": "Resolving entities across the archive"
+  },
+  {
+   "start_seconds": 1178,
+   "title": "Graphs, record matching and clustering"
+  },
+  {
+   "start_seconds": 1338,
+   "title": "Postgres and graphs do different jobs"
+  },
+  {
+   "start_seconds": 1406,
+   "title": "Scoped MCP tools and reviewed writes"
+  },
+  {
+   "start_seconds": 1514,
+   "title": "Keeping the system current"
+  }
+ ]
+}

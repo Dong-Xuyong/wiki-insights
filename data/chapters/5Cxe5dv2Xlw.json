@@ -1,0 +1,66 @@
+{
+ "video_id": "5Cxe5dv2Xlw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 39,
+   "title": "The race between the leading open-source models"
+  },
+  {
+   "start_seconds": 154,
+   "title": "MiniMax M3: coding, vision and one million tokens"
+  },
+  {
+   "start_seconds": 226,
+   "title": "Why agents need longer context windows"
+  },
+  {
+   "start_seconds": 382,
+   "title": "From GPT-2’s 1,024 tokens to million-token models"
+  },
+  {
+   "start_seconds": 450,
+   "title": "The intern who designed MiniMax’s sparse attention"
+  },
+  {
+   "start_seconds": 509,
+   "title": "How research projects work inside MiniMax"
+  },
+  {
+   "start_seconds": 601,
+   "title": "Training a multimodal model from the first step"
+  },
+  {
+   "start_seconds": 789,
+   "title": "Going beyond one trillion parameters"
+  },
+  {
+   "start_seconds": 805,
+   "title": "Building AI products for 300 million users"
+  },
+  {
+   "start_seconds": 920,
+   "title": "Why MiniMax plans to keep open-sourcing its models"
+  },
+  {
+   "start_seconds": 1049,
+   "title": "Agents that understand presentations and long videos"
+  },
+  {
+   "start_seconds": 1107,
+   "title": "Automating AI research with agent harnesses"
+  },
+  {
+   "start_seconds": 1167,
+   "title": "M3 is already helping build M3.1"
+  },
+  {
+   "start_seconds": 1195,
+   "title": "Why multi-agent systems come next"
+  }
+ ]
+}

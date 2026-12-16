@@ -1,0 +1,38 @@
+{
+ "video_id": "MDI81OaZAD4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Inspect, Ramp’s collaborative coding agent"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Shared tooling and information silos"
+  },
+  {
+   "start_seconds": 260,
+   "title": "Learning from open internal sessions"
+  },
+  {
+   "start_seconds": 322,
+   "title": "Building trust through visible verification"
+  },
+  {
+   "start_seconds": 425,
+   "title": "Debugging a telemetry bug together"
+  },
+  {
+   "start_seconds": 609,
+   "title": "Thinking bigger together"
+  },
+  {
+   "start_seconds": 699,
+   "title": "Review Buddy and team innovation"
+  },
+  {
+   "start_seconds": 772,
+   "title": "What will your team build next?"
+  }
+ ]
+}

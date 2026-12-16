@@ -1,0 +1,38 @@
+{
+ "video_id": "pf5tXJZM1Rw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "AI in cybersecurity"
+  },
+  {
+   "start_seconds": 56,
+   "title": "Understanding LPEs"
+  },
+  {
+   "start_seconds": 93,
+   "title": "The AI exploit pipeline"
+  },
+  {
+   "start_seconds": 141,
+   "title": "The cost of cyber attacks"
+  },
+  {
+   "start_seconds": 194,
+   "title": "Escalating threats"
+  },
+  {
+   "start_seconds": 242,
+   "title": "GPT-6 Cyber performance"
+  },
+  {
+   "start_seconds": 280,
+   "title": "The defender's dilemma"
+  },
+  {
+   "start_seconds": 336,
+   "title": "Modern code review with Greptile"
+  }
+ ]
+}

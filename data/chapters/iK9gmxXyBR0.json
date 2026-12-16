@@ -1,0 +1,34 @@
+{
+ "video_id": "iK9gmxXyBR0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction to RSI"
+  },
+  {
+   "start_seconds": 298,
+   "title": "History of agent evolution"
+  },
+  {
+   "start_seconds": 479,
+   "title": "Evaluating coding agents"
+  },
+  {
+   "start_seconds": 718,
+   "title": "Hill climbing experiments"
+  },
+  {
+   "start_seconds": 888,
+   "title": "Scaling the improvement stack"
+  },
+  {
+   "start_seconds": 1134,
+   "title": "Connecting the loop"
+  },
+  {
+   "start_seconds": 1321,
+   "title": "Career strategy in AI"
+  }
+ ]
+}

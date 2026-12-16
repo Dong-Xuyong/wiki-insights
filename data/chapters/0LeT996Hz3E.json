@@ -1,0 +1,66 @@
+{
+ "video_id": "0LeT996Hz3E",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "From Google Docs to Warp"
+  },
+  {
+   "start_seconds": 57,
+   "title": "Most developers still prompt locally"
+  },
+  {
+   "start_seconds": 102,
+   "title": "Why local agents don't scale"
+  },
+  {
+   "start_seconds": 192,
+   "title": "What a software factory is not"
+  },
+  {
+   "start_seconds": 237,
+   "title": "Factories defined as code"
+  },
+  {
+   "start_seconds": 282,
+   "title": "A continuous closed loop"
+  },
+  {
+   "start_seconds": 327,
+   "title": "Measure everything"
+  },
+  {
+   "start_seconds": 417,
+   "title": "The new tools of factory engineering"
+  },
+  {
+   "start_seconds": 462,
+   "title": "The factory infrastructure stack"
+  },
+  {
+   "start_seconds": 642,
+   "title": "Demo: factories as code"
+  },
+  {
+   "start_seconds": 687,
+   "title": "A live view of every agent"
+  },
+  {
+   "start_seconds": 777,
+   "title": "Throughput, cost and online evals"
+  },
+  {
+   "start_seconds": 867,
+   "title": "Self-improvement as PRs"
+  },
+  {
+   "start_seconds": 957,
+   "title": "Benchmarks on your own data"
+  },
+  {
+   "start_seconds": 1047,
+   "title": "Engineer your agents"
+  }
+ ]
+}

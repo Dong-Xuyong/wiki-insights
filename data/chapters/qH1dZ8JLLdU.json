@@ -1,0 +1,46 @@
+{
+ "video_id": "qH1dZ8JLLdU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 80,
+   "title": "The importance of data"
+  },
+  {
+   "start_seconds": 167,
+   "title": "Understanding error analysis"
+  },
+  {
+   "start_seconds": 262,
+   "title": "The error analysis process"
+  },
+  {
+   "start_seconds": 372,
+   "title": "Case study introduction"
+  },
+  {
+   "start_seconds": 489,
+   "title": "Analyzing bad email outputs"
+  },
+  {
+   "start_seconds": 689,
+   "title": "Building a labeling interface"
+  },
+  {
+   "start_seconds": 1205,
+   "title": "Performing data annotation"
+  },
+  {
+   "start_seconds": 2115,
+   "title": "Turning notes into metrics"
+  },
+  {
+   "start_seconds": 2313,
+   "title": "Takeaways and future steps"
+  }
+ ]
+}

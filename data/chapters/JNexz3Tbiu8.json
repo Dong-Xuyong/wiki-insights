@@ -1,0 +1,54 @@
+{
+ "video_id": "JNexz3Tbiu8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Build the workshop before the factory"
+  },
+  {
+   "start_seconds": 103,
+   "title": "The harness didn't change, the models did"
+  },
+  {
+   "start_seconds": 197,
+   "title": "Agents now run 14 minutes per task"
+  },
+  {
+   "start_seconds": 287,
+   "title": "Human attention is the limit"
+  },
+  {
+   "start_seconds": 377,
+   "title": "141 projects started, 15 maintained"
+  },
+  {
+   "start_seconds": 467,
+   "title": "Knowing when to push back on the agent"
+  },
+  {
+   "start_seconds": 602,
+   "title": "Executive summaries instead of reading code"
+  },
+  {
+   "start_seconds": 692,
+   "title": "Uncontrolled growth and shared file formats"
+  },
+  {
+   "start_seconds": 782,
+   "title": "Building software that strives for excellence"
+  },
+  {
+   "start_seconds": 917,
+   "title": "Durable agents that suspend and resume"
+  },
+  {
+   "start_seconds": 1011,
+   "title": "Code mode and classifier models"
+  },
+  {
+   "start_seconds": 1146,
+   "title": "Build more ambitious software"
+  }
+ ]
+}

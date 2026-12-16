@@ -1,0 +1,54 @@
+{
+ "video_id": "tqUDjc1HzO4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 55,
+   "title": "Why vendors want to automate evals for you"
+  },
+  {
+   "start_seconds": 105,
+   "title": "Why no tool can fully automate evals"
+  },
+  {
+   "start_seconds": 164,
+   "title": "The analyze, measure, improve lifecycle"
+  },
+  {
+   "start_seconds": 360,
+   "title": "Mistake #1: Asking AI to just \"find the issues\" in your data"
+  },
+  {
+   "start_seconds": 491,
+   "title": "What good AI-assisted error analysis actually looks like"
+  },
+  {
+   "start_seconds": 672,
+   "title": "Live demo: building a review interface from scratch"
+  },
+  {
+   "start_seconds": 910,
+   "title": "Annotating traces and building a failure mode taxonomy"
+  },
+  {
+   "start_seconds": 1171,
+   "title": "Mistake #2: Only reviewing your data once"
+  },
+  {
+   "start_seconds": 1373,
+   "title": "Mistake #3: Treating all apps with the same accuracy bar"
+  },
+  {
+   "start_seconds": 1510,
+   "title": "Surprising finding: general-purpose agents vs. dedicated eval tools"
+  },
+  {
+   "start_seconds": 1548,
+   "title": "Summary: three rules for automating evals correctly"
+  }
+ ]
+}

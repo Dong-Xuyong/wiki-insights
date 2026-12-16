@@ -1,0 +1,30 @@
+{
+ "video_id": "fTHByDwTxGM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Gemini 4 Carbon and Hydrogen"
+  },
+  {
+   "start_seconds": 332,
+   "title": "From code completion to real engineering work"
+  },
+  {
+   "start_seconds": 443,
+   "title": "Harder tasks and richer learning signals"
+  },
+  {
+   "start_seconds": 600,
+   "title": "Grading agents without rewarding cheating"
+  },
+  {
+   "start_seconds": 790,
+   "title": "Training agents to report honestly"
+  },
+  {
+   "start_seconds": 930,
+   "title": "Shipping faster through engineering feedback"
+  }
+ ]
+}

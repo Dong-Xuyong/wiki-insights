@@ -1,0 +1,30 @@
+{
+ "video_id": "5Yco9lHkNG8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 24,
+   "title": "The 100 Job Test"
+  },
+  {
+   "start_seconds": 131,
+   "title": "What Claude Did When It Went Rogue"
+  },
+  {
+   "start_seconds": 181,
+   "title": "The Sentence"
+  },
+  {
+   "start_seconds": 372,
+   "title": "Five Guardrails"
+  },
+  {
+   "start_seconds": 480,
+   "title": "What I'd Change"
+  }
+ ]
+}

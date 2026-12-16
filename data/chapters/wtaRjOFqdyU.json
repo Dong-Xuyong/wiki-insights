@@ -1,0 +1,30 @@
+{
+ "video_id": "wtaRjOFqdyU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Build the AI brain"
+  },
+  {
+   "start_seconds": 137,
+   "title": "Capture raw materials"
+  },
+  {
+   "start_seconds": 268,
+   "title": "Teach AI to think like you"
+  },
+  {
+   "start_seconds": 541,
+   "title": "Train AI to sound like you"
+  },
+  {
+   "start_seconds": 755,
+   "title": "Maintain the human touch"
+  },
+  {
+   "start_seconds": 930,
+   "title": "Leverage AI for efficiency"
+  }
+ ]
+}

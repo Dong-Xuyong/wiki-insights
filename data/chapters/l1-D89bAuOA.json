@@ -1,0 +1,42 @@
+{
+ "video_id": "l1-D89bAuOA",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Two Google engineers who could not reproduce other people's numbers"
+  },
+  {
+   "start_seconds": 167,
+   "title": "What a production scale benchmark has to do"
+  },
+  {
+   "start_seconds": 274,
+   "title": "Four pitfalls: metrics, observability, reproducibility, data"
+  },
+  {
+   "start_seconds": 329,
+   "title": "Ask for 200 QPS, get 38"
+  },
+  {
+   "start_seconds": 395,
+   "title": "When the client inflates latency by 58 seconds"
+  },
+  {
+   "start_seconds": 436,
+   "title": "Temperature zero and a 20 percent mirage"
+  },
+  {
+   "start_seconds": 519,
+   "title": "Inference Perf: a multiprocess load generator"
+  },
+  {
+   "start_seconds": 711,
+   "title": "A workload catalog others can share"
+  },
+  {
+   "start_seconds": 842,
+   "title": "Principles for benchmark validity"
+  }
+ ]
+}

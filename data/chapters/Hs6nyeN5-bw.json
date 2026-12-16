@@ -1,0 +1,54 @@
+{
+ "video_id": "Hs6nyeN5-bw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Fighting slop as AI code grows"
+  },
+  {
+   "start_seconds": 87,
+   "title": "Three attempts to improve code review"
+  },
+  {
+   "start_seconds": 231,
+   "title": "Why teams review code"
+  },
+  {
+   "start_seconds": 403,
+   "title": "A six step framework for review"
+  },
+  {
+   "start_seconds": 488,
+   "title": "Argue before a pull request exists"
+  },
+  {
+   "start_seconds": 574,
+   "title": "Capture intent and acceptance criteria"
+  },
+  {
+   "start_seconds": 678,
+   "title": "Codify repeated comments into rules"
+  },
+  {
+   "start_seconds": 840,
+   "title": "Prove behavior with evidence"
+  },
+  {
+   "start_seconds": 907,
+   "title": "Debate decisions with humans"
+  },
+  {
+   "start_seconds": 1095,
+   "title": "Own the guardrails"
+  },
+  {
+   "start_seconds": 1188,
+   "title": "Results after a year"
+  },
+  {
+   "start_seconds": 1300,
+   "title": "Rolling out the first 90 days"
+  }
+ ]
+}

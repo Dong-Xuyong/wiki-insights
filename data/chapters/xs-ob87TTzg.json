@@ -1,0 +1,78 @@
+{
+ "video_id": "xs-ob87TTzg",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Getting into the workshop repo"
+  },
+  {
+   "start_seconds": 202,
+   "title": "What you should leave with"
+  },
+  {
+   "start_seconds": 242,
+   "title": "The frozen part of the reasoning"
+  },
+  {
+   "start_seconds": 369,
+   "title": "Five layers of the agent stack"
+  },
+  {
+   "start_seconds": 650,
+   "title": "Reasoning you rent, memory you control"
+  },
+  {
+   "start_seconds": 823,
+   "title": "The seven layers of a harness"
+  },
+  {
+   "start_seconds": 986,
+   "title": "Files versus databases"
+  },
+  {
+   "start_seconds": 1110,
+   "title": "The room answers: work trees"
+  },
+  {
+   "start_seconds": 1406,
+   "title": "The data sprawl a RAG pipeline creates"
+  },
+  {
+   "start_seconds": 1546,
+   "title": "What agent memory means"
+  },
+  {
+   "start_seconds": 1728,
+   "title": "Context rot and quadratic attention"
+  },
+  {
+   "start_seconds": 2063,
+   "title": "Umwelt, and an agent's perceptual lens"
+  },
+  {
+   "start_seconds": 2244,
+   "title": "Context engineering and the toolbox pattern"
+  },
+  {
+   "start_seconds": 2371,
+   "title": "Skill promotion and workflow promotion"
+  },
+  {
+   "start_seconds": 2510,
+   "title": "Workshop setup and the app book"
+  },
+  {
+   "start_seconds": 2893,
+   "title": "Nineteen to dos, starting with a bare model call"
+  },
+  {
+   "start_seconds": 3118,
+   "title": "Question: what if you have thousands of tools?"
+  },
+  {
+   "start_seconds": 3401,
+   "title": "A hysteresis variable for patience"
+  }
+ ]
+}

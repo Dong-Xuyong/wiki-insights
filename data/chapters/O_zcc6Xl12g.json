@@ -1,0 +1,42 @@
+{
+ "video_id": "O_zcc6Xl12g",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Turning slop into gold"
+  },
+  {
+   "start_seconds": 123,
+   "title": "The trust pyramid and codebase quality"
+  },
+  {
+   "start_seconds": 300,
+   "title": "Dune and enforceable architecture"
+  },
+  {
+   "start_seconds": 416,
+   "title": "Replacing comments with lint rules"
+  },
+  {
+   "start_seconds": 580,
+   "title": "Runtime verification and feature maps"
+  },
+  {
+   "start_seconds": 650,
+   "title": "Formal verification and UI testing"
+  },
+  {
+   "start_seconds": 711,
+   "title": "Spending tokens on verification"
+  },
+  {
+   "start_seconds": 812,
+   "title": "11,000 PRs and a 0.5% revert rate"
+  },
+  {
+   "start_seconds": 911,
+   "title": "Foundations before software factories"
+  }
+ ]
+}

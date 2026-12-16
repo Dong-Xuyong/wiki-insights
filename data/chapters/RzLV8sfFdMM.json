@@ -1,0 +1,50 @@
+{
+ "video_id": "RzLV8sfFdMM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 346,
+   "title": "Sponsorship"
+  },
+  {
+   "start_seconds": 461,
+   "title": "Stop Vibe Coding, Start Directing"
+  },
+  {
+   "start_seconds": 797,
+   "title": "Make the Agent Prove Its Work"
+  },
+  {
+   "start_seconds": 1186,
+   "title": "Why You Plan More Than You Build"
+  },
+  {
+   "start_seconds": 1621,
+   "title": "The Dumb Zone"
+  },
+  {
+   "start_seconds": 2018,
+   "title": "Harness Engineering and the Ralph Loop"
+  },
+  {
+   "start_seconds": 2663,
+   "title": "The Security Problem Nobody Plans For"
+  },
+  {
+   "start_seconds": 3082,
+   "title": "Every Bug Is a Permanent Upgrade"
+  },
+  {
+   "start_seconds": 3594,
+   "title": "Top 3 Claude Code Features"
+  },
+  {
+   "start_seconds": 4076,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "video_id": "wrfbI5eyLAI",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Fermat's Last Theorem"
+  },
+  {
+   "start_seconds": 57,
+   "title": "Formalizing the proof in Lean"
+  },
+  {
+   "start_seconds": 147,
+   "title": "1,000 agents, no domain harness"
+  },
+  {
+   "start_seconds": 237,
+   "title": "The lead agent builds its own tables"
+  },
+  {
+   "start_seconds": 327,
+   "title": "Agents reassign themselves over 30 hours"
+  },
+  {
+   "start_seconds": 421,
+   "title": "Memory: understood backwards, lived forwards"
+  },
+  {
+   "start_seconds": 511,
+   "title": "Daily memory vs long-term knowledge"
+  },
+  {
+   "start_seconds": 556,
+   "title": "Stronger models use memory better"
+  },
+  {
+   "start_seconds": 646,
+   "title": "Pokemon memory: Sonnet 3.7 vs Fable 5"
+  },
+  {
+   "start_seconds": 736,
+   "title": "Dreaming over transcripts and notes"
+  },
+  {
+   "start_seconds": 826,
+   "title": "Dreaming fixes a poisoned memory"
+  },
+  {
+   "start_seconds": 916,
+   "title": "Building a company wiki"
+  },
+  {
+   "start_seconds": 1055,
+   "title": "Dreaming fills the gaps"
+  }
+ ]
+}

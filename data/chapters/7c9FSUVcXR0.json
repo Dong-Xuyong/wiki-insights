@@ -1,0 +1,46 @@
+{
+ "video_id": "7c9FSUVcXR0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Inference is the fastest growing workload Meta has seen"
+  },
+  {
+   "start_seconds": 54,
+   "title": "2008 again: value moves to the orchestration layer"
+  },
+  {
+   "start_seconds": 193,
+   "title": "Microservices versus inference, dimension by dimension"
+  },
+  {
+   "start_seconds": 369,
+   "title": "Old layers, new coupling"
+  },
+  {
+   "start_seconds": 456,
+   "title": "A request is a distributed transaction"
+  },
+  {
+   "start_seconds": 511,
+   "title": "Seven axes a scheduler has to see"
+  },
+  {
+   "start_seconds": 619,
+   "title": "Avoid, share, move, or delay the work"
+  },
+  {
+   "start_seconds": 756,
+   "title": "Cascading failure, with a KV cache twist"
+  },
+  {
+   "start_seconds": 979,
+   "title": "The latency, cost, throughput triangle"
+  },
+  {
+   "start_seconds": 1020,
+   "title": "Inference needs its own control plane"
+  }
+ ]
+}

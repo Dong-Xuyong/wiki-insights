@@ -1,0 +1,126 @@
+{
+ "video_id": "mpALXah_PBg",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Course Outline"
+  },
+  {
+   "start_seconds": 74,
+   "title": "Why Learn This"
+  },
+  {
+   "start_seconds": 1568,
+   "title": "Getting Set Up"
+  },
+  {
+   "start_seconds": 2485,
+   "title": "Operations"
+  },
+  {
+   "start_seconds": 3053,
+   "title": "Tokens and Context Windows"
+  },
+  {
+   "start_seconds": 3310,
+   "title": "Claude.md"
+  },
+  {
+   "start_seconds": 3537,
+   "title": "Building Your First Workflow"
+  },
+  {
+   "start_seconds": 5105,
+   "title": "Building Second Workflow"
+  },
+  {
+   "start_seconds": 6643,
+   "title": "Deploying Automations"
+  },
+  {
+   "start_seconds": 11146,
+   "title": "Project Architecture & Commands"
+  },
+  {
+   "start_seconds": 11859,
+   "title": "RAG"
+  },
+  {
+   "start_seconds": 12779,
+   "title": "Turning n8n Workflow into App"
+  },
+  {
+   "start_seconds": 15162,
+   "title": "Website Building Hacks"
+  },
+  {
+   "start_seconds": 16807,
+   "title": "3D Animated Websites"
+  },
+  {
+   "start_seconds": 18002,
+   "title": "APIs and MCPs"
+  },
+  {
+   "start_seconds": 19696,
+   "title": "Google CLI"
+  },
+  {
+   "start_seconds": 20382,
+   "title": "Building Your Own Executive Assistant"
+  },
+  {
+   "start_seconds": 22083,
+   "title": "Skills"
+  },
+  {
+   "start_seconds": 24690,
+   "title": "Sub-agents"
+  },
+  {
+   "start_seconds": 25880,
+   "title": "Agent Teams"
+  },
+  {
+   "start_seconds": 26850,
+   "title": "Browser Automation"
+  },
+  {
+   "start_seconds": 27750,
+   "title": "Permissions & Context Management"
+  },
+  {
+   "start_seconds": 28209,
+   "title": "GitHub & Worktrees"
+  },
+  {
+   "start_seconds": 28605,
+   "title": "Fun Hacks"
+  },
+  {
+   "start_seconds": 30306,
+   "title": "The Selling AI Mindset"
+  },
+  {
+   "start_seconds": 31181,
+   "title": "Finding Clients"
+  },
+  {
+   "start_seconds": 32041,
+   "title": "First Client in 7 Days"
+  },
+  {
+   "start_seconds": 33296,
+   "title": "Pricing AI Workflows"
+  },
+  {
+   "start_seconds": 34536,
+   "title": "Delivering AI Projects"
+  },
+  {
+   "start_seconds": 35935,
+   "title": "Thank You! Join AIS FREE"
+  }
+ ]
+}

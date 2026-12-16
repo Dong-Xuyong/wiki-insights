@@ -1,0 +1,46 @@
+{
+ "video_id": "ymgH8jS6Wb8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "12 Jev Use Cases"
+  },
+  {
+   "start_seconds": 41,
+   "title": "What Jev Is"
+  },
+  {
+   "start_seconds": 160,
+   "title": "Speed, Cost & Limits"
+  },
+  {
+   "start_seconds": 328,
+   "title": "Email Classification Benchmark"
+  },
+  {
+   "start_seconds": 513,
+   "title": "Comments, Communities & Automations"
+  },
+  {
+   "start_seconds": 600,
+   "title": "X Feed Chrome Extension"
+  },
+  {
+   "start_seconds": 657,
+   "title": "Meetings & Video Clips"
+  },
+  {
+   "start_seconds": 770,
+   "title": "Evals & More Use Cases"
+  },
+  {
+   "start_seconds": 853,
+   "title": "Real-Time Trading & Handoffs"
+  },
+  {
+   "start_seconds": 945,
+   "title": "Final Thoughts"
+  }
+ ]
+}

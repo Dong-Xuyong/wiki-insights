@@ -1,0 +1,58 @@
+{
+ "video_id": "GKSQYbELDzw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "What runs where: local AI in production"
+  },
+  {
+   "start_seconds": 215,
+   "title": "Benchmarks, agent workloads and specialized models"
+  },
+  {
+   "start_seconds": 660,
+   "title": "An agent-made trailer and the Portal harness"
+  },
+  {
+   "start_seconds": 957,
+   "title": "Quantization and model quality"
+  },
+  {
+   "start_seconds": 1136,
+   "title": "Prefill, decode and choosing hardware"
+  },
+  {
+   "start_seconds": 1395,
+   "title": "Batching and inference engines per chip"
+  },
+  {
+   "start_seconds": 1677,
+   "title": "Pipeline optimization and speculative decoding"
+  },
+  {
+   "start_seconds": 1976,
+   "title": "Why local agents need search and a complete harness"
+  },
+  {
+   "start_seconds": 2173,
+   "title": "Choosing specialized models from real task traces"
+  },
+  {
+   "start_seconds": 2366,
+   "title": "Renting GPUs, costs and operational tradeoffs"
+  },
+  {
+   "start_seconds": 2660,
+   "title": "Planning for more capable models on existing hardware"
+  },
+  {
+   "start_seconds": 2887,
+   "title": "Why continual learning needs local AI"
+  },
+  {
+   "start_seconds": 3141,
+   "title": "Engrams, decision models and weight edits"
+  }
+ ]
+}

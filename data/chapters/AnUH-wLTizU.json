@@ -1,0 +1,42 @@
+{
+ "video_id": "AnUH-wLTizU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 95,
+   "title": "How models learn agentic work"
+  },
+  {
+   "start_seconds": 172,
+   "title": "Rebuilding the harness around Bash"
+  },
+  {
+   "start_seconds": 342,
+   "title": "Shorter system prompts"
+  },
+  {
+   "start_seconds": 378,
+   "title": "Comparing harness accuracy and cost"
+  },
+  {
+   "start_seconds": 551,
+   "title": "Demos: structured tools versus Bash"
+  },
+  {
+   "start_seconds": 671,
+   "title": "Why stronger models chain more commands"
+  },
+  {
+   "start_seconds": 790,
+   "title": "Measuring token efficiency"
+  },
+  {
+   "start_seconds": 838,
+   "title": "Code Mode, MCP and what comes next"
+  }
+ ]
+}

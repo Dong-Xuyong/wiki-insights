@@ -1,0 +1,66 @@
+{
+ "video_id": "8rBiTpcoTrM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Can AI Rebuild the Apps You Pay For?"
+  },
+  {
+   "start_seconds": 52,
+   "title": "How Reverse Engineering Works"
+  },
+  {
+   "start_seconds": 87,
+   "title": "The Three Apps I’m Testing"
+  },
+  {
+   "start_seconds": 108,
+   "title": "The Viral Repo vs the Useful Part"
+  },
+  {
+   "start_seconds": 140,
+   "title": "Building a Booking App"
+  },
+  {
+   "start_seconds": 204,
+   "title": "Testing the Booking Flow"
+  },
+  {
+   "start_seconds": 320,
+   "title": "Adding Missing Features"
+  },
+  {
+   "start_seconds": 430,
+   "title": "Building a Form App"
+  },
+  {
+   "start_seconds": 516,
+   "title": "Testing Forms and Results"
+  },
+  {
+   "start_seconds": 635,
+   "title": "What One Prompt Still Misses"
+  },
+  {
+   "start_seconds": 748,
+   "title": "Building a Trello-Style Board"
+  },
+  {
+   "start_seconds": 838,
+   "title": "Testing Team Invites"
+  },
+  {
+   "start_seconds": 880,
+   "title": "What You Shouldn’t Copy"
+  },
+  {
+   "start_seconds": 910,
+   "title": "When to Build vs Buy"
+  },
+  {
+   "start_seconds": 990,
+   "title": "Make the App Your Own"
+  }
+ ]
+}

@@ -1,0 +1,70 @@
+{
+ "video_id": "TqWEJhxcWzk",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction and the review bottleneck"
+  },
+  {
+   "start_seconds": 244,
+   "title": "What Omnigent adds above coding agents"
+  },
+  {
+   "start_seconds": 499,
+   "title": "The workshop workflow"
+  },
+  {
+   "start_seconds": 654,
+   "title": "Forking the example repository"
+  },
+  {
+   "start_seconds": 786,
+   "title": "Neon AI Gateway and repository secrets"
+  },
+  {
+   "start_seconds": 1560,
+   "title": "Enabling GitHub Actions"
+  },
+  {
+   "start_seconds": 1652,
+   "title": "Opening the first pull request"
+  },
+  {
+   "start_seconds": 1942,
+   "title": "Reading the review findings"
+  },
+  {
+   "start_seconds": 2115,
+   "title": "Changing the review focus"
+  },
+  {
+   "start_seconds": 2290,
+   "title": "Switching models and rerunning review"
+  },
+  {
+   "start_seconds": 2427,
+   "title": "The Omnigent interface and collaboration"
+  },
+  {
+   "start_seconds": 2930,
+   "title": "Triggering a repair from a PR comment"
+  },
+  {
+   "start_seconds": 3044,
+   "title": "Sandboxing and tool policies"
+  },
+  {
+   "start_seconds": 3219,
+   "title": "Inspecting the fix and regression test"
+  },
+  {
+   "start_seconds": 3278,
+   "title": "Demonstrating policy enforcement"
+  },
+  {
+   "start_seconds": 3433,
+   "title": "Takeaways and issue automation"
+  }
+ ]
+}

@@ -1,0 +1,26 @@
+{
+ "video_id": "BfBGhSqvcu4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 124,
+   "title": "Lesson 1 - Lessons from rural classrooms"
+  },
+  {
+   "start_seconds": 462,
+   "title": "Lesson 2 - The Paradox of AI: Why humans matter more as AI replace skills"
+  },
+  {
+   "start_seconds": 671,
+   "title": "Lesson 3 - The New Rules for Running a Society"
+  },
+  {
+   "start_seconds": 1050,
+   "title": "Next Episode - How to be a AI-Native Engineer"
+  }
+ ]
+}

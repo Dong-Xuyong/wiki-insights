@@ -1,0 +1,54 @@
+{
+ "video_id": "BLXKd0IUqM8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 116,
+   "title": "Migrating a codebase to Effect"
+  },
+  {
+   "start_seconds": 209,
+   "title": "How swallowed errors survive a migration"
+  },
+  {
+   "start_seconds": 306,
+   "title": "Static analysis rules and ignore lists"
+  },
+  {
+   "start_seconds": 396,
+   "title": "Temporary and permanent skills"
+  },
+  {
+   "start_seconds": 515,
+   "title": "Preserving business logic while migrating"
+  },
+  {
+   "start_seconds": 613,
+   "title": "Migration failures in production"
+  },
+  {
+   "start_seconds": 713,
+   "title": "Benchmarking rules and skills together"
+  },
+  {
+   "start_seconds": 929,
+   "title": "Shortcuts and public interface changes"
+  },
+  {
+   "start_seconds": 1097,
+   "title": "How tools change agent behavior"
+  },
+  {
+   "start_seconds": 1247,
+   "title": "What linters change"
+  },
+  {
+   "start_seconds": 1335,
+   "title": "A practical migration checklist"
+  }
+ ]
+}

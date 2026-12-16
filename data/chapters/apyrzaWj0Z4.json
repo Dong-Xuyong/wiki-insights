@@ -1,0 +1,82 @@
+{
+ "video_id": "apyrzaWj0Z4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 12,
+   "title": "Who will superintelligence belong to?"
+  },
+  {
+   "start_seconds": 72,
+   "title": "Geniuses with no long-term memory"
+  },
+  {
+   "start_seconds": 112,
+   "title": "Frontier-class models on your own hardware"
+  },
+  {
+   "start_seconds": 167,
+   "title": "The rented AI stack"
+  },
+  {
+   "start_seconds": 201,
+   "title": "What renting really costs"
+  },
+  {
+   "start_seconds": 276,
+   "title": "Autonomy vs continuity"
+  },
+  {
+   "start_seconds": 321,
+   "title": "What memory actually is"
+  },
+  {
+   "start_seconds": 361,
+   "title": "The infrastructure was ready years ago"
+  },
+  {
+   "start_seconds": 386,
+   "title": "Where your memory lives today"
+  },
+  {
+   "start_seconds": 401,
+   "title": "Model = CPU, context = RAM, memory = disk"
+  },
+  {
+   "start_seconds": 450,
+   "title": "Embedded vector search with Qdrant Edge"
+  },
+  {
+   "start_seconds": 490,
+   "title": "Live demo: a drone that remembers"
+  },
+  {
+   "start_seconds": 580,
+   "title": "Semantic search over memories in under 1 ms"
+  },
+  {
+   "start_seconds": 625,
+   "title": "Hive mind: syncing memory to the cloud"
+  },
+  {
+   "start_seconds": 650,
+   "title": "From drones to agents and code assistants"
+  },
+  {
+   "start_seconds": 704,
+   "title": "Memory for your whole day"
+  },
+  {
+   "start_seconds": 784,
+   "title": "Shared memory, with consent"
+  },
+  {
+   "start_seconds": 849,
+   "title": "Who should own your AI?"
+  }
+ ]
+}

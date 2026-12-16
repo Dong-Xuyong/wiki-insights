@@ -1,0 +1,70 @@
+{
+ "video_id": "jff02Et8VvA",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why software factories become multiplayer"
+  },
+  {
+   "start_seconds": 157,
+   "title": "Agent conflicts, CI costs and maintenance"
+  },
+  {
+   "start_seconds": 329,
+   "title": "Splitting work and ownership"
+  },
+  {
+   "start_seconds": 451,
+   "title": "Isolating more than code"
+  },
+  {
+   "start_seconds": 517,
+   "title": "Negotiating scope and resolving conflicts"
+  },
+  {
+   "start_seconds": 614,
+   "title": "Testing the combined intent of changes"
+  },
+  {
+   "start_seconds": 701,
+   "title": "Merge trains and speculative queues"
+  },
+  {
+   "start_seconds": 800,
+   "title": "Humans and agents on one shared board"
+  },
+  {
+   "start_seconds": 945,
+   "title": "Fast feedback and human handoffs"
+  },
+  {
+   "start_seconds": 1055,
+   "title": "Shared decisions and smaller reviews"
+  },
+  {
+   "start_seconds": 1145,
+   "title": "Risk, canaries and recovery"
+  },
+  {
+   "start_seconds": 1307,
+   "title": "Keeping the team informed"
+  },
+  {
+   "start_seconds": 1394,
+   "title": "Becoming a factory engineer"
+  },
+  {
+   "start_seconds": 1494,
+   "title": "Q&A: deciding what to build"
+  },
+  {
+   "start_seconds": 1632,
+   "title": "Q&A: budgets and factory maintenance"
+  },
+  {
+   "start_seconds": 1714,
+   "title": "Q&A: platforms and familiar concurrency lessons"
+  }
+ ]
+}

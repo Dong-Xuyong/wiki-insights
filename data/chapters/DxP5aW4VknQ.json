@@ -1,0 +1,74 @@
+{
+ "video_id": "DxP5aW4VknQ",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Sub-agents as distributed systems"
+  },
+  {
+   "start_seconds": 110,
+   "title": "Common distributed failures"
+  },
+  {
+   "start_seconds": 188,
+   "title": "Failure models"
+  },
+  {
+   "start_seconds": 235,
+   "title": "Partial failure challenges"
+  },
+  {
+   "start_seconds": 293,
+   "title": "Failure detection"
+  },
+  {
+   "start_seconds": 375,
+   "title": "Failure as a value"
+  },
+  {
+   "start_seconds": 447,
+   "title": "Isolation and dirty reads"
+  },
+  {
+   "start_seconds": 512,
+   "title": "Quorum and agreement"
+  },
+  {
+   "start_seconds": 619,
+   "title": "Safe handoffs model"
+  },
+  {
+   "start_seconds": 695,
+   "title": "Sourced reads and causality"
+  },
+  {
+   "start_seconds": 788,
+   "title": "Delivery and retry semantics"
+  },
+  {
+   "start_seconds": 844,
+   "title": "Managing side effects"
+  },
+  {
+   "start_seconds": 933,
+   "title": "Leases and fencing tokens"
+  },
+  {
+   "start_seconds": 1002,
+   "title": "Back-pressure and fan-out"
+  },
+  {
+   "start_seconds": 1119,
+   "title": "Explicit outcomes"
+  },
+  {
+   "start_seconds": 1201,
+   "title": "Limits of the SAFE model"
+  },
+  {
+   "start_seconds": 1314,
+   "title": "Conclusion and takeaways"
+  }
+ ]
+}

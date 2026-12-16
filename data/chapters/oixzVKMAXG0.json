@@ -1,0 +1,38 @@
+{
+ "video_id": "oixzVKMAXG0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Replacing Railway's internal marketing tools"
+  },
+  {
+   "start_seconds": 152,
+   "title": "Structure and abstractions for consistent features"
+  },
+  {
+   "start_seconds": 243,
+   "title": "Product polish agents need to be asked for"
+  },
+  {
+   "start_seconds": 297,
+   "title": "Autosave and collaboration"
+  },
+  {
+   "start_seconds": 376,
+   "title": "Optimistic updates, undo and archiving"
+  },
+  {
+   "start_seconds": 525,
+   "title": "URL state and navigation"
+  },
+  {
+   "start_seconds": 578,
+   "title": "Reference pages and agent skills"
+  },
+  {
+   "start_seconds": 707,
+   "title": "Verify the running feature from start to finish"
+  }
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "video_id": "Zo4hSRXD1Ww",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 148,
+   "title": "How autonomous is your codebase?"
+  },
+  {
+   "start_seconds": 483,
+   "title": "Earning trust through three pillars"
+  },
+  {
+   "start_seconds": 668,
+   "title": "Token budgets and local inference"
+  },
+  {
+   "start_seconds": 848,
+   "title": "Auditing and mapping your codebase"
+  },
+  {
+   "start_seconds": 1315,
+   "title": "Recording architectural decisions"
+  },
+  {
+   "start_seconds": 1809,
+   "title": "Keeping AGENTS.md small"
+  },
+  {
+   "start_seconds": 1974,
+   "title": "Durable human work as agents improve"
+  },
+  {
+   "start_seconds": 2301,
+   "title": "A pull request template for agents"
+  },
+  {
+   "start_seconds": 2442,
+   "title": "Reversible decisions and merge policies"
+  },
+  {
+   "start_seconds": 2547,
+   "title": "Cleanup and progressive disclosure"
+  },
+  {
+   "start_seconds": 2718,
+   "title": "Verification and test cleanup"
+  },
+  {
+   "start_seconds": 2825,
+   "title": "System diagrams and existing primitives"
+  },
+  {
+   "start_seconds": 3020,
+   "title": "A deterministic Ship PR loop"
+  },
+  {
+   "start_seconds": 3186,
+   "title": "Risk based merges and production checks"
+  },
+  {
+   "start_seconds": 3269,
+   "title": "Friction logs that improve the workflow"
+  },
+  {
+   "start_seconds": 3470,
+   "title": "Feature flags and tested recovery"
+  },
+  {
+   "start_seconds": 3595,
+   "title": "Closing the feedback loop"
+  }
+ ]
+}

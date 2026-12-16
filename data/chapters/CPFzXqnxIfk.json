@@ -1,0 +1,62 @@
+{
+ "video_id": "CPFzXqnxIfk",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 152,
+   "title": "Enterprise context beneath the AI tools"
+  },
+  {
+   "start_seconds": 308,
+   "title": "When two connectors give different answers"
+  },
+  {
+   "start_seconds": 418,
+   "title": "Three kinds of data collisions"
+  },
+  {
+   "start_seconds": 563,
+   "title": "Role based access as a starting point"
+  },
+  {
+   "start_seconds": 610,
+   "title": "Evaluation suites and CI checks"
+  },
+  {
+   "start_seconds": 781,
+   "title": "Three judges: owners, evidence and intuition"
+  },
+  {
+   "start_seconds": 1000,
+   "title": "Read, reversible and irreversible actions"
+  },
+  {
+   "start_seconds": 1078,
+   "title": "Measuring routing quality"
+  },
+  {
+   "start_seconds": 1127,
+   "title": "Open ownership and connector questions"
+  },
+  {
+   "start_seconds": 1215,
+   "title": "Three steps to take next week"
+  },
+  {
+   "start_seconds": 1335,
+   "title": "Q&A: analytics versus transactional data"
+  },
+  {
+   "start_seconds": 1450,
+   "title": "Q&A: reusing APIs through MCP"
+  },
+  {
+   "start_seconds": 1540,
+   "title": "Q&A: where to enforce access controls"
+  }
+ ]
+}

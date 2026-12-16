@@ -1,0 +1,94 @@
+{
+ "video_id": "EWvNQjAaOHw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro into the growing LLM ecosystem"
+  },
+  {
+   "start_seconds": 174,
+   "title": "ChatGPT interaction under the hood"
+  },
+  {
+   "start_seconds": 792,
+   "title": "Basic LLM interactions examples"
+  },
+  {
+   "start_seconds": 1083,
+   "title": "Be aware of the model you're using, pricing tiers"
+  },
+  {
+   "start_seconds": 1374,
+   "title": "Thinking models and when to use them"
+  },
+  {
+   "start_seconds": 1860,
+   "title": "Tool use: internet search"
+  },
+  {
+   "start_seconds": 2524,
+   "title": "Tool use: deep research"
+  },
+  {
+   "start_seconds": 3057,
+   "title": "File uploads, adding documents to context"
+  },
+  {
+   "start_seconds": 3540,
+   "title": "Tool use: python interpreter, messiness of the ecosystem"
+  },
+  {
+   "start_seconds": 3875,
+   "title": "ChatGPT Advanced Data Analysis, figures, plots"
+  },
+  {
+   "start_seconds": 4140,
+   "title": "Claude Artifacts, apps, diagrams"
+  },
+  {
+   "start_seconds": 4442,
+   "title": "Cursor: Composer, writing code"
+  },
+  {
+   "start_seconds": 4948,
+   "title": "Audio (Speech) Input/Output"
+  },
+  {
+   "start_seconds": 5257,
+   "title": "Advanced Voice Mode aka true audio inside the model"
+  },
+  {
+   "start_seconds": 5829,
+   "title": "NotebookLM, podcast generation"
+  },
+  {
+   "start_seconds": 6020,
+   "title": "Image input, OCR"
+  },
+  {
+   "start_seconds": 6422,
+   "title": "Image output, DALL-E, Ideogram, etc."
+  },
+  {
+   "start_seconds": 6554,
+   "title": "Video input, point and talk on app"
+  },
+  {
+   "start_seconds": 6743,
+   "title": "Video output, Sora, Veo 2, etc etc."
+  },
+  {
+   "start_seconds": 6809,
+   "title": "ChatGPT memory, custom instructions"
+  },
+  {
+   "start_seconds": 7118,
+   "title": "Custom GPTs"
+  },
+  {
+   "start_seconds": 7590,
+   "title": "Summary"
+  }
+ ]
+}

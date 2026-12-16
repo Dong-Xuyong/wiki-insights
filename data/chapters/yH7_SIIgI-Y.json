@@ -1,0 +1,74 @@
+{
+ "video_id": "yH7_SIIgI-Y",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction to RSI"
+  },
+  {
+   "start_seconds": 125,
+   "title": "Optimization components"
+  },
+  {
+   "start_seconds": 217,
+   "title": "Optimization ladders"
+  },
+  {
+   "start_seconds": 308,
+   "title": "The RSI process"
+  },
+  {
+   "start_seconds": 533,
+   "title": "User understanding agent"
+  },
+  {
+   "start_seconds": 735,
+   "title": "Evaluation engine"
+  },
+  {
+   "start_seconds": 844,
+   "title": "Agent reflection"
+  },
+  {
+   "start_seconds": 1117,
+   "title": "Edit proposal and validation"
+  },
+  {
+   "start_seconds": 1231,
+   "title": "Primary focus areas"
+  },
+  {
+   "start_seconds": 1383,
+   "title": "Outcomes and learnings"
+  },
+  {
+   "start_seconds": 1709,
+   "title": "Refining evaluation quality"
+  },
+  {
+   "start_seconds": 1791,
+   "title": "Reflection agent improvements"
+  },
+  {
+   "start_seconds": 1887,
+   "title": "System impact"
+  },
+  {
+   "start_seconds": 1909,
+   "title": "Measurement and metrics"
+  },
+  {
+   "start_seconds": 2055,
+   "title": "Enterprise scaling"
+  },
+  {
+   "start_seconds": 2137,
+   "title": "Conclusion and future vision"
+  },
+  {
+   "start_seconds": 2273,
+   "title": "Acknowledgements"
+  }
+ ]
+}

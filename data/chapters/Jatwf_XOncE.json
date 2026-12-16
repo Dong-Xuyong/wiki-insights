@@ -1,0 +1,30 @@
+{
+ "video_id": "Jatwf_XOncE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "AI proves Riemann hypothesis"
+  },
+  {
+   "start_seconds": 45,
+   "title": "The proof and the process"
+  },
+  {
+   "start_seconds": 143,
+   "title": "Scrutinizing the math"
+  },
+  {
+   "start_seconds": 210,
+   "title": "More AI proofs emerge"
+  },
+  {
+   "start_seconds": 251,
+   "title": "Impact on the real world"
+  },
+  {
+   "start_seconds": 277,
+   "title": "Code review with CodeRabbit"
+  }
+ ]
+}

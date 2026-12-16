@@ -1,0 +1,42 @@
+{
+ "video_id": "hQvwMj7IJe4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The LLM Wiki Demo"
+  },
+  {
+   "start_seconds": 73,
+   "title": "What Fable Does With the Data"
+  },
+  {
+   "start_seconds": 178,
+   "title": "Multiple Wikis in My AI OS"
+  },
+  {
+   "start_seconds": 309,
+   "title": "Where This Started + Obsidian Setup"
+  },
+  {
+   "start_seconds": 425,
+   "title": "The Setup Prompt"
+  },
+  {
+   "start_seconds": 479,
+   "title": "Flat vs Structured Wikis"
+  },
+  {
+   "start_seconds": 589,
+   "title": "Ingesting Two Sources"
+  },
+  {
+   "start_seconds": 758,
+   "title": "Why It Works: Routing"
+  },
+  {
+   "start_seconds": 858,
+   "title": "Final Thoughts"
+  }
+ ]
+}

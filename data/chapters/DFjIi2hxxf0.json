@@ -1,0 +1,26 @@
+{
+ "video_id": "DFjIi2hxxf0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Beatbox introduction"
+  },
+  {
+   "start_seconds": 133,
+   "title": "Musical performance"
+  },
+  {
+   "start_seconds": 222,
+   "title": "Global sound journey"
+  },
+  {
+   "start_seconds": 385,
+   "title": "Technology integration"
+  },
+  {
+   "start_seconds": 511,
+   "title": "Jazz club finale"
+  }
+ ]
+}

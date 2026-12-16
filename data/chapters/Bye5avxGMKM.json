@@ -1,0 +1,54 @@
+{
+ "video_id": "Bye5avxGMKM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Tier listing Programming Laws"
+  },
+  {
+   "start_seconds": 46,
+   "title": "Conway"
+  },
+  {
+   "start_seconds": 376,
+   "title": "Brooks"
+  },
+  {
+   "start_seconds": 834,
+   "title": "Mooers"
+  },
+  {
+   "start_seconds": 1115,
+   "title": "Eagleson"
+  },
+  {
+   "start_seconds": 1318,
+   "title": "Linus"
+  },
+  {
+   "start_seconds": 1746,
+   "title": "Wirth"
+  },
+  {
+   "start_seconds": 1845,
+   "title": "Cunningham"
+  },
+  {
+   "start_seconds": 2106,
+   "title": "Goodhart"
+  },
+  {
+   "start_seconds": 2819,
+   "title": "Hyrum"
+  },
+  {
+   "start_seconds": 2896,
+   "title": "Hofstadter"
+  },
+  {
+   "start_seconds": 3008,
+   "title": "Outro"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "wWisOHEcMPE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Expert attention and cheap execution"
+  },
+  {
+   "start_seconds": 108,
+   "title": "Fully automate the happy path"
+  },
+  {
+   "start_seconds": 258,
+   "title": "The biopharma indexing case study"
+  },
+  {
+   "start_seconds": 399,
+   "title": "Errors, ambiguity and exceptions"
+  },
+  {
+   "start_seconds": 532,
+   "title": "Routing uncertainty and the critical path"
+  },
+  {
+   "start_seconds": 598,
+   "title": "From 95% to 99.95% accuracy"
+  },
+  {
+   "start_seconds": 684,
+   "title": "Recovering expert judgment"
+  },
+  {
+   "start_seconds": 771,
+   "title": "Exceptions as market signals"
+  },
+  {
+   "start_seconds": 891,
+   "title": "Where full automation is worth the cost"
+  },
+  {
+   "start_seconds": 1037,
+   "title": "Evals and the value of human attention"
+  }
+ ]
+}
