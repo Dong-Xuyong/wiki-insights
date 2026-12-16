@@ -4,23 +4,23 @@
  "chapters": [
   {
    "start_seconds": 0,
-   "title": "Biggest Risk"
+   "title": "NPM registry and biggest risks"
   },
   {
    "start_seconds": 42,
-   "title": "PHP & Stringing Together"
+   "title": "PHP server exploit"
   },
   {
    "start_seconds": 189,
-   "title": "Certificate Authority & Number Between"
+   "title": "Certificate authority flaw"
   },
   {
    "start_seconds": 250,
-   "title": "API Keys"
+   "title": "Leaked API keys from agents"
   },
   {
    "start_seconds": 312,
-   "title": "Guardian & Agent"
+   "title": "Frontier models finding vulnerabilities"
   }
  ]
 }

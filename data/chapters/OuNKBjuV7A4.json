@@ -4,23 +4,23 @@
  "chapters": [
   {
    "start_seconds": 0,
-   "title": "Legendary Developer"
+   "title": "DHH's new stance"
   },
   {
    "start_seconds": 42,
-   "title": "Command Line"
+   "title": "Command line and software development"
   },
   {
    "start_seconds": 126,
-   "title": "Frameworks & Programming Language"
+   "title": "Developer happiness and frameworks"
   },
   {
    "start_seconds": 234,
-   "title": "Writing Code & Coding"
+   "title": "Humans still writing code"
   },
   {
    "start_seconds": 359,
-   "title": "PRs Discussion"
+   "title": "Code Rabbit PR triage"
   }
  ]
 }

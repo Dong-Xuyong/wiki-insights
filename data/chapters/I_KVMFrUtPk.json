@@ -4,19 +4,19 @@
  "chapters": [
   {
    "start_seconds": 0,
-   "title": "Answer & Open AI"
+   "title": "The prompt injection problem"
   },
   {
    "start_seconds": 64,
-   "title": "Second Agent & Read"
+   "title": "Second agent reads untrusted text"
   },
   {
    "start_seconds": 190,
-   "title": "Horse Tinder & File"
+   "title": "How the guard sits between"
   },
   {
    "start_seconds": 255,
-   "title": "Auto Mode & MIT Licensed"
+   "title": "Auto mode and open-source release"
   }
  ]
 }

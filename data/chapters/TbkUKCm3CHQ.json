@@ -4,19 +4,19 @@
  "chapters": [
   {
    "start_seconds": 0,
-   "title": "AI Changed & Large Language"
+   "title": "Removing language from the LLM"
   },
   {
    "start_seconds": 124,
-   "title": "Fast & Cheap"
+   "title": "Thinking fast and slow"
   },
   {
    "start_seconds": 187,
-   "title": "Confidence & Zero-shot Classifiers"
+   "title": "Confidence and zero-shot classifiers"
   },
   {
    "start_seconds": 251,
-   "title": "Mux & Run"
+   "title": "Reading option probabilities"
   }
  ]
 }

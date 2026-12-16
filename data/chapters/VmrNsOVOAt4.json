@@ -4,35 +4,35 @@
  "chapters": [
   {
    "start_seconds": 0,
-   "title": "Changes & Claude Code"
+   "title": "Anthropic's human attention post"
   },
   {
    "start_seconds": 236,
-   "title": "Corporate Sponsorships"
+   "title": "No sponsorships, community support"
   },
   {
    "start_seconds": 324,
-   "title": "Automated Checks & Human Approval"
+   "title": "Automated checks and human approval"
   },
   {
    "start_seconds": 510,
-   "title": "Log Discussion"
+   "title": "Database transactions as a principle"
   },
   {
    "start_seconds": 596,
-   "title": "Agents & AI Checking"
+   "title": "Auditing agents reliably"
   },
   {
    "start_seconds": 701,
-   "title": "Nobody Else & Moves"
+   "title": "The new bottleneck for teams"
   },
   {
    "start_seconds": 848,
-   "title": "Coordination Discussion"
+   "title": "Supervising a portfolio of agents"
   },
   {
    "start_seconds": 976,
-   "title": "Technical Substrate"
+   "title": "Automating the business stack"
   }
  ]
 }
