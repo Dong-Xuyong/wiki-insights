@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 618,
-  "insightsCount": 605,
-  "conceptCount": 3944,
+  "videoCount": 619,
+  "insightsCount": 606,
+  "conceptCount": 3952,
   "sections": [
     {
       "id": "architecture",
@@ -56,7 +56,7 @@
     "systems": 36,
     "build": 73,
     "human": 30,
-    "performance": 73,
+    "performance": 74,
     "mind": 50,
     "relationships": 76,
     "other": 98
@@ -47693,6 +47693,96 @@
       ],
       "conceptCount": 12,
       "added": "2026-12-16"
+    },
+    {
+      "slug": "10-minute-nsdr-restore-mental-physical-energy-huberman",
+      "title": "10 Minute Non-Sleep Deep Rest (NSDR) to Restore Mental & Physical Energy | Dr. Andrew Huberman",
+      "video_id": "KHIbgSN2qAU",
+      "platform": "youtube",
+      "url": "https://youtu.be/KHIbgSN2qAU",
+      "duration_min": 11,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-17",
+      "created": "2026-12-17",
+      "section": "performance",
+      "tags": [
+        "health",
+        "sleep",
+        "nsdr",
+        "meditation",
+        "huberman-lab"
+      ],
+      "keywords": [
+        "health",
+        "sleep",
+        "nsdr",
+        "meditation",
+        "huberman-lab",
+        "huberman lab",
+        "andrew huberman",
+        "Interoception–Exteroception Continuum",
+        "Meditation & Energy Expenditure",
+        "Meditation Breath Alertness Rule",
+        "NSDR Attentional Spotlight Body Scan",
+        "NSDR Learning Acceleration",
+        "Physiological Sigh (Stress Tool)",
+        "Sleep & Mitochondrial Restoration",
+        "Yoga Nidra vs Focus Meditation"
+      ],
+      "summary": "A guided 10-minute non-sleep deep rest (NSDR) session led by andrew huberman (Huberman Lab Clips). He presents NSDR as a tool to control the relaxation state of your nervous system, restore mental and physical vigor, and use any time of day or night. The listener sits or lies down, closes their eyes, and breathes normally unless told otherwise.\n\nThe session opens with several rounds of deep nasal inhale followed by a complete exhale through thinly pursed lips, which he says slows the heart rate and relaxes the nervous system. Then comes a body scan with an imagined \"spotlight\": the listener pictures themselves looking down at their own body and moving a beam of attention from the soles of the feet up through the legs to the waist, then to the abdomen, chest, neck, arms and back, finishing with the face and head. Long pursed-lip exhales are paired with imagining the body sinking about a centimeter into the surface beneath it. Near the end the spotlight is widened to the whole body and deliberately dimmed.\n\nTo come out, the listener makes small movements (toes, ankles, knees, head, hands and arms) to notice that you direct your perceptions and actions, then slowly opens the eyes. Huberman closes by saying NSDR protocols can restore vigor, partially offset the effects of not getting enough sleep, and help you get better at falling and staying asleep.",
+      "key_insights": [
+        "Setup: seated or lying down, eyes closed, normal breathing unless instructed otherwise.",
+        "Long exhale breathing: deep inhale through the nose, complete exhale through thinly pursed lips \"as if through a small straw\"; slows heart rate and relaxes the nervous system (Meditation Breath Alertness Rule).",
+        "Attentional spotlight body scan: move an imagined beam of attention from the feet upward, sensing what each body part is in contact with (Interoception–Exteroception Continuum).",
+        "Sinking imagery: on each long exhale, imagine the body sinking about a centimeter into the surface.",
+        "Dimming the spotlight: expand attention to the whole body, then make the imagined light less intense.",
+        "Re-entry through small movements: moving toes, ankles, head and hands shows that you control your perceptions and actions.",
+        "Uses: restore mental and physical vigor, partly offset too little sleep, and improve falling and staying asleep (Yoga Nidra vs Focus Meditation, NSDR Learning Acceleration)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "interoception-exteroception-continuum",
+          "title": "Interoception–Exteroception Continuum",
+          "e": "👁️"
+        },
+        {
+          "slug": "meditation-energy-expenditure",
+          "title": "Meditation & Energy Expenditure",
+          "e": "🧘"
+        },
+        {
+          "slug": "meditation-breath-alertness-rule",
+          "title": "Meditation Breath Alertness Rule",
+          "e": "🌬️"
+        },
+        {
+          "slug": "nsdr-attentional-spotlight-scan",
+          "title": "NSDR Attentional Spotlight Body Scan"
+        },
+        {
+          "slug": "nsdr-learning-acceleration",
+          "title": "NSDR Learning Acceleration",
+          "e": "😴"
+        },
+        {
+          "slug": "physiological-sigh-stress",
+          "title": "Physiological Sigh (Stress Tool)",
+          "e": "😮‍💨"
+        },
+        {
+          "slug": "sleep-mitochondrial-restoration",
+          "title": "Sleep & Mitochondrial Restoration",
+          "e": "🔋"
+        },
+        {
+          "slug": "yoga-nidra-vs-focus-meditation",
+          "title": "Yoga Nidra vs Focus Meditation",
+          "e": "🧘"
+        }
+      ],
+      "conceptCount": 8,
+      "added": "2026-12-17"
     }
   ]
 }
