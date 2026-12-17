@@ -1,0 +1,26 @@
+{
+ "video_id": "gDui2Yjezmo",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Nvidia pauses China chip shipments"
+  },
+  {
+   "start_seconds": 61,
+   "title": "Export ban and Huawei training"
+  },
+  {
+   "start_seconds": 122,
+   "title": "CUDA as Nvidia's real moat"
+  },
+  {
+   "start_seconds": 183,
+   "title": "Testing DeepSeek V4.1 Flash"
+  },
+  {
+   "start_seconds": 275,
+   "title": "Sponsor: Switch Rooms"
+  }
+ ]
+}

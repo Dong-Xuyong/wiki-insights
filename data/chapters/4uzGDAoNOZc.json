@@ -1,0 +1,46 @@
+{
+ "video_id": "4uzGDAoNOZc",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Meeting OpenClaw's creator"
+  },
+  {
+   "start_seconds": 91,
+   "title": "Why OpenClaw took off"
+  },
+  {
+   "start_seconds": 248,
+   "title": "Specialized agents over god intelligence"
+  },
+  {
+   "start_seconds": 311,
+   "title": "The WhatsApp aha moment"
+  },
+  {
+   "start_seconds": 652,
+   "title": "Why most apps will disappear"
+  },
+  {
+   "start_seconds": 745,
+   "title": "Swappable models and rising expectations"
+  },
+  {
+   "start_seconds": 837,
+   "title": "Owning your memories as markdown"
+  },
+  {
+   "start_seconds": 931,
+   "title": "Public Discord bot and soul.md"
+  },
+  {
+   "start_seconds": 1118,
+   "title": "Coding workflow: main always shippable"
+  },
+  {
+   "start_seconds": 1241,
+   "title": "CLIs beat MCPs for bots"
+  }
+ ]
+}

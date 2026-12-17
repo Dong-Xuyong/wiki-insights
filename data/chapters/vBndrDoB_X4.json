@@ -1,0 +1,46 @@
+{
+ "video_id": "vBndrDoB_X4",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Workflow overview"
+  },
+  {
+   "start_seconds": 33,
+   "title": "Subscriptions and tools"
+  },
+  {
+   "start_seconds": 96,
+   "title": "Agentic development environments"
+  },
+  {
+   "start_seconds": 192,
+   "title": "Launching parallel agents from scratch"
+  },
+  {
+   "start_seconds": 380,
+   "title": "Planning the BridgeBench API build"
+  },
+  {
+   "start_seconds": 674,
+   "title": "Isolated worktrees for agents"
+  },
+  {
+   "start_seconds": 776,
+   "title": "Planning AWS infrastructure"
+  },
+  {
+   "start_seconds": 1000,
+   "title": "Screenshots as agent context"
+  },
+  {
+   "start_seconds": 1124,
+   "title": "Comet handles the Discord setup"
+  },
+  {
+   "start_seconds": 1247,
+   "title": "Debugging and shipping sign-in"
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+ "video_id": "6cEQEba0i2A",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Saving tokens with cache reads"
+  },
+  {
+   "start_seconds": 31,
+   "title": "Cache pricing and TTL"
+  },
+  {
+   "start_seconds": 153,
+   "title": "What Claude Code caches"
+  },
+  {
+   "start_seconds": 276,
+   "title": "System, project and conversation layers"
+  },
+  {
+   "start_seconds": 367,
+   "title": "Three habits: session handoff"
+  },
+  {
+   "start_seconds": 490,
+   "title": "Model switches break the cache"
+  },
+  {
+   "start_seconds": 551,
+   "title": "Token dashboard setup"
+  }
+ ]
+}

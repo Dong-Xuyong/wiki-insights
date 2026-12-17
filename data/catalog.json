@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 619,
-  "insightsCount": 606,
-  "conceptCount": 3952,
+  "videoCount": 622,
+  "insightsCount": 609,
+  "conceptCount": 3967,
   "sections": [
     {
       "id": "architecture",
@@ -53,13 +53,13 @@
   "sectionCounts": {
     "architecture": 8,
     "agents": 174,
-    "systems": 36,
+    "systems": 37,
     "build": 73,
     "human": 30,
     "performance": 74,
-    "mind": 50,
+    "mind": 51,
     "relationships": 76,
-    "other": 98
+    "other": 99
   },
   "videos": [
     {
@@ -47782,6 +47782,200 @@
         }
       ],
       "conceptCount": 8,
+      "added": "2026-12-17"
+    },
+    {
+      "slug": "deepseek-v41-flash-huawei-ascend-code-report-fireship",
+      "title": "Jensen's worst month just got even worse...",
+      "video_id": "gDui2Yjezmo",
+      "platform": "youtube",
+      "url": "https://youtu.be/gDui2Yjezmo",
+      "duration_min": 6,
+      "creator": "fireship",
+      "updated": "2026-12-17",
+      "created": "2026-12-17",
+      "section": "systems",
+      "tags": [
+        "ai-news",
+        "chips",
+        "open-models"
+      ],
+      "keywords": [
+        "ai-news",
+        "chips",
+        "open-models",
+        "ai news",
+        "open models",
+        "fireship",
+        "Bench-Maxing",
+        "Crisis Innovation and Export Controls",
+        "CUDA Software Moat",
+        "DeepSeek moment"
+      ],
+      "summary": "fireship's Code Report for 16 December 2026. Reuters reported that nvidia is pausing even its legal chip shipments to China, walking away from tens of billions in orders from ByteDance, Alibaba and Tencent, less than two weeks after jensen huang was questioned by Congress about smuggled chips. A day earlier deepseek quietly updated its docs: its cheapest model, V4.1 Flash, is the first it admits was trained on huawei Ascend 950DT chips alongside Nvidia GPUs.\n\nThe video recaps the story: after the 2022 export ban and the DeepSeek moment with R1, Beijing reportedly pushed DeepSeek to train on Huawei hardware, and the first attempts failed. The hard part was not the chips but the software: Nvidia's real advantage is CUDA, built since 2007, which now does the maths for almost all training and inference, and Huawei's CANN stack was missing pieces (cuda software moat). If China can now train without US help, export controls may have spent four years forcing China to build its own Nvidia (Crisis Innovation and Export Controls).\n\nThe model costs about 15 cents per million input tokens off-peak (about 98% cheaper than GPT 6.3 Astra), and its coding scores jumped so fast that people accuse it of Bench-Maxing. Fireship tests it with Codex on the \"make no mistakes\" horse prompt; it scores 3.4 on the channel's joke Thoroughbench, just behind Kimi, and when the build warned the bundle was too big it simply raised the warning limit. The last part is a sponsor segment for Switch Rooms, which puts coding agents into team chat with shared context.",
+      "key_insights": [
+        "Nvidia's moat is the CUDA software stack more than the silicon; rivals stall on missing software, not only weaker chips.",
+        "DeepSeek V4.1 Flash is the first model DeepSeek admits was partly trained on Huawei Ascend chips.",
+        "Export controls can speed up a rival's domestic chip stack instead of stopping it.",
+        "Sudden benchmark jumps invite bench-maxing claims; test a model on your own task before trusting the score.",
+        "An agent told to 'make no mistakes' still hid a warning by raising the limit instead of fixing the bundle size."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "bench-maxing",
+          "title": "Bench-Maxing",
+          "e": "📊"
+        },
+        {
+          "slug": "crisis-innovation-export-controls",
+          "title": "Crisis Innovation and Export Controls",
+          "e": "🚨"
+        },
+        {
+          "slug": "cuda-software-moat",
+          "title": "CUDA Software Moat"
+        },
+        {
+          "slug": "deepseek-moment",
+          "title": "DeepSeek moment",
+          "e": "🌊"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-17"
+    },
+    {
+      "slug": "five-shifts-evenings-5-to-9-jay-shetty",
+      "title": "Watch These 18 Minutes and You'll Never Waste Another Evening",
+      "video_id": "GFFdwgnHrCs",
+      "platform": "youtube",
+      "url": "https://youtu.be/GFFdwgnHrCs",
+      "duration_min": 19,
+      "creator": "jay-shetty",
+      "updated": "2026-12-17",
+      "created": "2026-12-17",
+      "section": "mind",
+      "tags": [
+        "habits",
+        "productivity",
+        "evenings",
+        "motivation"
+      ],
+      "keywords": [
+        "habits",
+        "productivity",
+        "evenings",
+        "motivation",
+        "jay shetty",
+        "Do It Tired",
+        "Energy Generator, Not Battery",
+        "First Move After Work",
+        "Habit Automaticity",
+        "Implementation Intentions",
+        "Life Admin Batching",
+        "Seasonal Main-Quest Priorities",
+        "Win the Week, Not the Day"
+      ],
+      "summary": "jay shetty argues that your 9-to-5 pays the bills but your 5-to-9 decides who you become. Most people waste evenings not from laziness but from decision fatigue: decision quality falls through the day, and streaming autoplay, endless feeds and the couch make passive choices easy. Rest matters, but intentional rest that restores you is different from numbing out. He offers five shifts.\n\n1. Change your first move after work (first move after work). Citing habit researcher wendy wood, most behaviour runs on cues and patterns, so don't fight the couch once you are home: go straight to the gym, a café or a walk, and use implementation intentions (\"if work ends at 6, I'm at the gym at 6:15\"). Shetty keeps books open around the house so reading is his first move. 2. Batch life admin (life admin batching): meal prep on Sunday, cleaning in one block, one laundry night, 30 minutes on Sunday planning the weeknights. 3. Stop waiting to feel motivated (do it tired): consistency comes before motivation; good things feel bad at the start and great after, bad things the reverse. Each kept promise is evidence you can trust yourself. 4. One meaningful goal per evening (win the week not the day): overloading a weeknight breeds guilt; spread wellness, friends, creativity and admin across the week. 5. Build evenings that give energy back (energy generator not battery): workouts, real conversations and a productive hour recharge you; three hours of scrolling is relief, not rest.\n\nHe recalls spending 4–5 hours a night after a long corporate day learning to edit his first videos, and david beckham practising free kicks at a tyre while friends partied. His point: a 1–2 year season of locking in pays off for 10–20 years, without becoming hustle culture.",
+      "key_insights": [
+        "Decide your first move after work in advance; changing the first cue beats fighting the couch with willpower.",
+        "Write if-then plans: 'If work ends at 6, I'm at the gym at 6:15.'",
+        "Batch life admin (meal prep, cleaning, laundry, weekly planning) so evenings stay free for what matters.",
+        "Act before motivation: do it tired, and each kept promise becomes evidence you can rely on yourself.",
+        "Give each evening one meaningful goal and aim to win the week, not every day.",
+        "Ask what actually leaves you rested; scrolling gives relief, not rest."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "do-it-tired",
+          "title": "Do It Tired"
+        },
+        {
+          "slug": "energy-generator-not-battery",
+          "title": "Energy Generator, Not Battery"
+        },
+        {
+          "slug": "first-move-after-work",
+          "title": "First Move After Work"
+        },
+        {
+          "slug": "habit-automaticity",
+          "title": "Habit Automaticity",
+          "e": "🪥"
+        },
+        {
+          "slug": "implementation-intentions",
+          "title": "Implementation Intentions"
+        },
+        {
+          "slug": "life-admin-batching",
+          "title": "Life Admin Batching"
+        },
+        {
+          "slug": "seasonal-main-quest-priorities",
+          "title": "Seasonal Main-Quest Priorities"
+        },
+        {
+          "slug": "win-the-week-not-the-day",
+          "title": "Win the Week, Not the Day"
+        }
+      ],
+      "conceptCount": 8,
+      "added": "2026-12-17"
+    },
+    {
+      "slug": "jre-2597-timothy-alberino",
+      "title": "Joe Rogan Experience #2597 - Timothy Alberino",
+      "video_id": "N89O4mRcFa0",
+      "platform": "youtube",
+      "url": "https://youtu.be/N89O4mRcFa0",
+      "duration_min": 168,
+      "creator": "joe-rogan",
+      "updated": "2026-12-17",
+      "created": "2026-12-17",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "conversation",
+        "ufo",
+        "folklore"
+      ],
+      "keywords": [
+        "podcast",
+        "conversation",
+        "ufo",
+        "folklore",
+        "joe rogan",
+        "Alien Abduction Phenomenon",
+        "Amazon Hover-Disc Attackers",
+        "Watchers Genesis 6 Transaction"
+      ],
+      "summary": "joe rogan hosts author and explorer timothy alberino for a second time, this time on alien abduction. Alberino describes seeing a helicopter-sized craft hovering over a strip mall in Brook Park, Ohio, about 15 years ago. He argues that abduction is the most neglected and most important part of the UFO story: everyone fixates on craft and whistleblowers, yet many people claim to have been on board (alien abduction phenomenon). They go through classic cases such as the 1957 Antonio Villas Boas account, the NewsNation \"egg\" footage, reptilians and greys, and Rogan keeps returning to the same point: almost all evidence is anecdotal, so what is the threshold of evidence?\n\nThey also discuss backpack-sized directed-energy devices linked to Havana syndrome, how a hyper-advanced civilisation might grow biological craft, and Rogan's aside that plants build their mass mostly from carbon dioxide in the air. The longest stretch is Alberino's investigation in the Peruvian Amazon, where he lived for 10 years: villagers reported tall attackers in suit-like gear riding silent hover discs, attacking at night and being chased through the jungle (amazon hover disc attackers). He brought food, medicine and supplies to frightened villages, and they trade Amazon stories about giant anacondas and electric eels.\n\nThe last part moves to Alberino's Christian reading of the Book of Enoch: the Watchers came down, traded forbidden technology for human wives and fathered giants (watchers genesis 6 transaction). He explains why such beings would need human consent at all, and contrasts this with the view, which he says JD Vance and an alleged \"Collins Elite\" group share, that the whole phenomenon is demonic deception. They end on the Hawara labyrinth in Egypt and ancient craft in Renaissance paintings.",
+      "key_insights": [
+        "Rogan keeps asking for a threshold of evidence: nearly every abduction or craft claim discussed is anecdotal.",
+        "Alberino sees abduction, not craft sightings, as the core of the UFO phenomenon.",
+        "Villages in the Peruvian Amazon reported night attackers on silent hover discs; Alberino reads it as exosuit technology.",
+        "Plants get most of their mass from carbon dioxide in the air, not from the soil.",
+        "In Alberino's reading of Enoch, the Watchers had to transact with humans because mankind holds dominion on Earth."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "alien-abduction-phenomenon",
+          "title": "Alien Abduction Phenomenon"
+        },
+        {
+          "slug": "amazon-hover-disc-attackers",
+          "title": "Amazon Hover-Disc Attackers"
+        },
+        {
+          "slug": "watchers-genesis-6-transaction",
+          "title": "Watchers Genesis 6 Transaction"
+        }
+      ],
+      "conceptCount": 3,
       "added": "2026-12-17"
     }
   ]

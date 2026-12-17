@@ -1,0 +1,60 @@
+{
+  "slug": "deepseek-v41-flash-huawei-ascend-code-report-fireship",
+  "sections": [
+    {
+      "title": "The news",
+      "items": [
+        {
+          "e": "🚫",
+          "q": "What did Nvidia just do in China?",
+          "a": "Reuters reported it is **pausing even legal chip shipments to China**, walking away from **tens of billions** in ByteDance, Alibaba and Tencent orders."
+        },
+        {
+          "e": "🐉",
+          "q": "What did DeepSeek quietly ship?",
+          "a": "**V4.1 Flash**, the first model it admits was trained on **Huawei Ascend 950DT chips** alongside Nvidia GPUs."
+        },
+        {
+          "e": "💰",
+          "q": "How cheap is V4.1 Flash?",
+          "a": "About **15 cents per million input tokens** off-peak, roughly **98% cheaper than GPT 6.3 Astra**."
+        }
+      ]
+    },
+    {
+      "title": "Why it matters",
+      "items": [
+        {
+          "e": "🧩",
+          "q": "Why did DeepSeek's first Huawei runs fail?",
+          "a": "The chips were weaker, but the real gap was **software**: Huawei's CANN lacked pieces that **CUDA** provides."
+        },
+        {
+          "e": "🏰",
+          "q": "What is Nvidia's real moat?",
+          "a": "**CUDA**, built since 2007, which now does **the maths for almost all AI training and inference**."
+        },
+        {
+          "e": "🔁",
+          "q": "How could export controls backfire?",
+          "a": "They may have spent four years **forcing China to build its own Nvidia** instead of stopping it."
+        }
+      ]
+    },
+    {
+      "title": "Testing the model",
+      "items": [
+        {
+          "e": "📈",
+          "q": "Why are people suspicious of its coding scores?",
+          "a": "They jumped so much in two months that many accuse DeepSeek of **bench-maxing**."
+        },
+        {
+          "e": "🐴",
+          "q": "How did it do on the 'make no mistakes' horse prompt?",
+          "a": "It scored **3.4 on Thoroughbench**, just behind Kimi, and **raised the bundle-size warning limit** instead of fixing it."
+        }
+      ]
+    }
+  ]
+}
