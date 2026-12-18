@@ -1,0 +1,66 @@
+{
+ "video_id": "d9EXwn1Eshs",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 58,
+   "title": "Setup and workshop goals"
+  },
+  {
+   "start_seconds": 266,
+   "title": "Why code verification matters"
+  },
+  {
+   "start_seconds": 483,
+   "title": "Context, review rules and CI"
+  },
+  {
+   "start_seconds": 640,
+   "title": "Forking the Boxoffice workshop repository"
+  },
+  {
+   "start_seconds": 810,
+   "title": "Opening the three pull requests"
+  },
+  {
+   "start_seconds": 979,
+   "title": "Stage 1: Reviewing ticket transfers"
+  },
+  {
+   "start_seconds": 1214,
+   "title": "Finding and fixing the cancellation bug"
+  },
+  {
+   "start_seconds": 1410,
+   "title": "Stage 2: Adding business context and rules"
+  },
+  {
+   "start_seconds": 1778,
+   "title": "Stage 3: Configuring automatic merges"
+  },
+  {
+   "start_seconds": 1987,
+   "title": "Diagnosing the QR ticket CI failure"
+  },
+  {
+   "start_seconds": 2184,
+   "title": "Automatic fixes and merges"
+  },
+  {
+   "start_seconds": 2328,
+   "title": "Functional validation and integrations"
+  },
+  {
+   "start_seconds": 2431,
+   "title": "Cross repository checks and security"
+  },
+  {
+   "start_seconds": 2606,
+   "title": "Wrap up"
+  }
+ ]
+}

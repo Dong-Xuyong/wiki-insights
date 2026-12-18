@@ -1,0 +1,35 @@
+{
+  "slug": "anthropic-rules-building-24-7-ai-agents-nate-herk",
+  "sections": [
+    {
+      "title": "How 24/7 agents actually run",
+      "items": [
+        {
+          "e": "⏰",
+          "q": "What is an 'always-on' AI agent under the hood?",
+          "a": "Not an infinite chat tab—a **sleep-wake cycle of short fresh runs** triggered by events, **recurring schedules**, or **self-set follow-up timers**."
+        },
+        {
+          "e": "🗺️",
+          "q": "What is Anthropic's rule for agent memory across runs?",
+          "a": "Store only what **cannot be looked up again**; keep a **routing map of pointers** to live systems instead of bloated local copies."
+        }
+      ]
+    },
+    {
+      "title": "Guardrails, evals, and when not to use one",
+      "items": [
+        {
+          "e": "🔕",
+          "q": "How should you tune how often an agent messages you?",
+          "a": "Build **notification evals** and **start quiet**—let the agent earn your attention over time so alerts never become ignored noise."
+        },
+        {
+          "e": "⚙️",
+          "q": "When should you skip an always-on agent for a plain script?",
+          "a": "Whenever steps are predictable: **deterministic scripts are cheaper, faster, and safer**; reserve full agentic loops for open-ended reasoning."
+        }
+      ]
+    }
+  ]
+}

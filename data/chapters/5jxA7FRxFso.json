@@ -1,0 +1,66 @@
+{
+ "video_id": "5jxA7FRxFso",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction and Kiro Crew overview"
+  },
+  {
+   "start_seconds": 170,
+   "title": "Why agent work needs more than chat"
+  },
+  {
+   "start_seconds": 297,
+   "title": "What goes into a Crew app"
+  },
+  {
+   "start_seconds": 367,
+   "title": "A software factory for issue triage"
+  },
+  {
+   "start_seconds": 470,
+   "title": "Backlog Factory and workshop setup"
+  },
+  {
+   "start_seconds": 677,
+   "title": "Getting the workshop repository"
+  },
+  {
+   "start_seconds": 820,
+   "title": "Installing and enabling the workshop app"
+  },
+  {
+   "start_seconds": 1101,
+   "title": "Starting the guided labs"
+  },
+  {
+   "start_seconds": 1170,
+   "title": "Triaging issues on the board"
+  },
+  {
+   "start_seconds": 1257,
+   "title": "Adding a bug reproducer"
+  },
+  {
+   "start_seconds": 1436,
+   "title": "Adding the reviewer agent"
+  },
+  {
+   "start_seconds": 1606,
+   "title": "Reviewing diffs and parallel agent work"
+  },
+  {
+   "start_seconds": 1753,
+   "title": "Customizing and sharing the app"
+  },
+  {
+   "start_seconds": 1851,
+   "title": "Recap: From issue to reviewed fix"
+  },
+  {
+   "start_seconds": 2105,
+   "title": "Resources and event announcements"
+  }
+ ]
+}

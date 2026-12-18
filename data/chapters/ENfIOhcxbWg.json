@@ -1,0 +1,58 @@
+{
+ "video_id": "ENfIOhcxbWg",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction and workshop setup"
+  },
+  {
+   "start_seconds": 428,
+   "title": "Exa search for personal agents"
+  },
+  {
+   "start_seconds": 622,
+   "title": "Search, contents and agent APIs"
+  },
+  {
+   "start_seconds": 815,
+   "title": "Search highlights and context efficiency"
+  },
+  {
+   "start_seconds": 1046,
+   "title": "Personal agent architecture"
+  },
+  {
+   "start_seconds": 1103,
+   "title": "Exa MCP and OpenRouter setup"
+  },
+  {
+   "start_seconds": 1855,
+   "title": "Connecting the Exa API"
+  },
+  {
+   "start_seconds": 2069,
+   "title": "Kernel browser setup"
+  },
+  {
+   "start_seconds": 2311,
+   "title": "Mem0 memory integration"
+  },
+  {
+   "start_seconds": 2565,
+   "title": "Linq messaging and webhooks"
+  },
+  {
+   "start_seconds": 2730,
+   "title": "Messaging waitlists and alternatives"
+  },
+  {
+   "start_seconds": 3463,
+   "title": "Rich cards, reactions and voice notes"
+  },
+  {
+   "start_seconds": 3609,
+   "title": "Proactive alerts and next steps"
+  }
+ ]
+}

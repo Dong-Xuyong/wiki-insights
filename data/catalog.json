@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 622,
-  "insightsCount": 609,
-  "conceptCount": 3967,
+  "videoCount": 632,
+  "insightsCount": 619,
+  "conceptCount": 4003,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 174,
+    "agents": 176,
     "systems": 37,
-    "build": 73,
+    "build": 74,
     "human": 30,
     "performance": 74,
-    "mind": 51,
+    "mind": 53,
     "relationships": 76,
-    "other": 99
+    "other": 104
   },
   "videos": [
     {
@@ -47977,6 +47977,578 @@
       ],
       "conceptCount": 3,
       "added": "2026-12-17"
+    },
+    {
+      "slug": "anthropic-announcement-dario-amodei-cleo-abram",
+      "title": "Big New Announcement with Dario Amodei (EXCLUSIVE)",
+      "video_id": "GZ5yON9Bhpk",
+      "platform": "youtube",
+      "url": "https://youtu.be/GZ5yON9Bhpk",
+      "duration_min": 60,
+      "creator": "cleo-abram",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "other",
+      "tags": [
+        "ai",
+        "ai-safety",
+        "anthropic",
+        "biology",
+        "security"
+      ],
+      "keywords": [
+        "ai",
+        "ai-safety",
+        "anthropic",
+        "biology",
+        "security",
+        "ai safety",
+        "cleo abram",
+        "AI-Generated Biological Hypotheses",
+        "Cryptographic Safety Margin Erosion",
+        "Security-Gated Model Training Delays"
+      ],
+      "summary": "Cleo Abram interviews Anthropic CEO Dario Amodei on the tension between building frontier AI and warning about extreme risks. Amodei outlines Anthropic's go/no-go training discipline: before training a new model, they evaluate capabilities, risk severity, and safeguards, and delay training whenever residual risk is not very low—revealing that Anthropic recently delayed its next-generation model by six weeks due to security concerns about model theft by dangerous actors.\n\nAmodei also announces a milestone in AI-assisted biology: scanning genomic data, Claude has generated thousands of strong biological hypotheses (such as suspicious signatures for vault proteins) that experimentally validate at roughly 75–80%—and Anthropic is releasing hundreds of the strongest leads to the scientific community as probabilistic hypotheses rather than claimed discoveries. On cybersecurity, he warns that while encryption is not broken today, both Anthropic and OpenAI have observed early signs that frontier models are beginning to erode the safety margins of some cryptographic codes.",
+      "key_insights": [
+        "Anthropic delayed training its next-generation model by six weeks because internal security against model theft was not yet strong enough.",
+        "Latest Claude versions generate genomic hypotheses that validate experimentally ~75–80% of the time; Anthropic is releasing hundreds of top candidates for scientists to test.",
+        "AI-generated scientific hypotheses sit in a new middle ground: statistically strong leads, not yet verified discoveries.",
+        "Encryption is not broken today, but both Anthropic and OpenAI see early trendlines suggesting some cryptographic codes have smaller safety margins than previously believed."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-generated-biological-hypotheses",
+          "title": "AI-Generated Biological Hypotheses"
+        },
+        {
+          "slug": "cryptographic-safety-margin-erosion",
+          "title": "Cryptographic Safety Margin Erosion"
+        },
+        {
+          "slug": "security-gated-model-training-delays",
+          "title": "Security-Gated Model Training Delays"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "anthropic-rules-building-24-7-ai-agents-nate-herk",
+      "title": "Anthropic's New Rules for Building 24/7 AI Agents",
+      "video_id": "0GFJIq8QNbY",
+      "platform": "youtube",
+      "url": "https://youtu.be/0GFJIq8QNbY",
+      "duration_min": 13,
+      "creator": "nate-herk",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "anthropic",
+        "automation",
+        "architecture",
+        "evals"
+      ],
+      "keywords": [
+        "agents",
+        "anthropic",
+        "automation",
+        "architecture",
+        "evals",
+        "nate herk",
+        "Harness-Owned Agent Loop",
+        "Pointer-Based Agent Memory",
+        "Scheduled Scout Agents",
+        "Sleep-Wake Always-On Agent Loop",
+        "Start-Quiet Agent Notification Evals"
+      ],
+      "summary": "Nate Herk breaks down Anthropic's playbook for building 24/7 always-on AI agents and shows how he applies those five principles in his own business AI OS. Contrary to the mental model of a chat tab running forever, an always-on agent is a repeating loop of short, fresh-context runs separated by long stretches of sleep: an event, schedule, or self-set follow-up timer ('heartbeat') wakes the agent, it executes, saves state, and goes back to sleep.\n\nBecause every run starts fresh, memory must stay lean: Anthropic's rule is to store only what cannot be looked up again and save pointers (a routing map) to live systems like CRMs or wikis rather than local copies. Herk also stresses calibrating proactive notifications with evals—starting quiet so alerts don't turn into noise—and reserving full autonomous agent loops (like Claude Code) for genuinely open-ended work while using cheaper, faster deterministic scripts for predictable automations.",
+      "key_insights": [
+        "Always-on agents are short, fresh-context runs separated by sleep—driven by event inboxes, recurring schedules, and self-set follow-up deadlines.",
+        "Keep memory pointer-based: store only what can't be re-fetched, and make the main instruction file a routing map to live sources of truth.",
+        "Use evals to calibrate notification frequency; start quiet and earn attention over time, like onboarding a new employee.",
+        "Don't use a 24/7 autonomous agent where a deterministic script works—more autonomy raises cost, latency, risk, and maintenance.",
+        "Start with one agent, one inbox, one simple send tool, and one clear process; add a second agent only when ownership boundaries are crystal clear."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "harness-owned-agent-loop",
+          "title": "Harness-Owned Agent Loop",
+          "e": "🧭"
+        },
+        {
+          "slug": "pointer-based-agent-memory",
+          "title": "Pointer-Based Agent Memory"
+        },
+        {
+          "slug": "scheduled-scout-agents",
+          "title": "Scheduled Scout Agents"
+        },
+        {
+          "slug": "sleep-wake-always-on-agent-loop",
+          "title": "Sleep-Wake Always-On Agent Loop"
+        },
+        {
+          "slug": "start-quiet-agent-notification-evals",
+          "title": "Start-Quiet Agent Notification Evals"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "brain-reward-circuits-robert-malenka-huberman",
+      "title": "Essentials: How Your Brain's Reward Circuits Drive Your Choices | Dr. Robert Malenka",
+      "video_id": "U1mH5TvJCYc",
+      "platform": "youtube",
+      "url": "https://youtu.be/U1mH5TvJCYc",
+      "duration_min": 38,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "mind",
+      "tags": [
+        "neuroscience",
+        "dopamine",
+        "habits",
+        "psychology"
+      ],
+      "keywords": [
+        "neuroscience",
+        "dopamine",
+        "habits",
+        "psychology",
+        "andrew huberman",
+        "Context-Dependent Dopamine Signaling",
+        "Neuroplasticity Mechanisms",
+        "Oxytocin Bonding Chemistry",
+        "Serotonin, Social Connection & Long-Term Stress",
+        "VTA–Nucleus Accumbens Reward Circuit"
+      ],
+      "summary": "In this Huberman Lab Essentials episode, Stanford neuroscientist Dr. Robert Malenka explains how the brain's reward circuitry shapes everyday motivation, choices, addiction, and social connection. Rather than acting as a simple 'pleasure switch,' dopamine neurons in the ventral tegmental area (VTA) integrate sensory, emotional, and memory inputs from across the brain—making context and prior history decisive in how any stimulus drives behavior.\n\nMalenka traces how psychostimulants (cocaine, methamphetamine) and opioids use different molecular mechanisms yet converge on a common final pathway: massive dopamine release in the nucleus accumbens, explaining their shared addictive liability and why individual responses vary dramatically. Finally, he explores how the same nucleus accumbens circuitry coordinates oxytocin, serotonin, and dopamine during social interactions, empathy, and autism research.",
+      "key_insights": [
+        "Context is everything for dopamine: VTA dopamine neurons receive inputs from visual, somatosensory, and memory regions, so prior history determines whether a cue drives craving or aversion.",
+        "Opioids and psychostimulants act via distinct molecular targets but share the same addictive bottleneck—flooding the nucleus accumbens with dopamine.",
+        "Social reward is not separate from basic motivation circuitry: oxytocin, serotonin, and dopamine interact directly inside the nucleus accumbens to shape social bonding and empathy."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "context-dependent-dopamine-signaling",
+          "title": "Context-Dependent Dopamine Signaling"
+        },
+        {
+          "slug": "neuroplasticity-mechanisms",
+          "title": "Neuroplasticity Mechanisms",
+          "e": "🧠"
+        },
+        {
+          "slug": "oxytocin-bonding-chemistry",
+          "title": "Oxytocin Bonding Chemistry",
+          "e": "💗"
+        },
+        {
+          "slug": "serotonin-social-connection-stress",
+          "title": "Serotonin, Social Connection & Long-Term Stress",
+          "e": "🤗"
+        },
+        {
+          "slug": "vta-nucleus-accumbens-reward-circuit",
+          "title": "VTA–Nucleus Accumbens Reward Circuit"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "build-first-kiro-crew-app-aws",
+      "title": "Build Your First Kiro Crew App — Arundeep Nagaraj & Dan Kiuna, AWS",
+      "video_id": "5jxA7FRxFso",
+      "platform": "youtube",
+      "url": "https://youtu.be/5jxA7FRxFso",
+      "duration_min": 38,
+      "creator": "ai-engineer",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "agents",
+      "tags": [
+        "aws",
+        "agents",
+        "workflows",
+        "ux",
+        "workshops"
+      ],
+      "keywords": [
+        "aws",
+        "agents",
+        "workflows",
+        "ux",
+        "workshops",
+        "ai engineer",
+        "Backlog Factory Parallel Agent Workflow",
+        "Board UI Over Chat for Agents",
+        "Harness-Owned Agent Loop",
+        "Human Attention Paces Agents"
+      ],
+      "summary": "AWS's Arundeep Nagaraj and Dan Kiuna lead a hands-on AI Engineer workshop on Kiro Crew, arguing that chat is often the wrong interface for supervising multi-agent software work. Instead of scrolling through conversational logs, teams can conversationally generate lightweight custom React/JS + Python/JS desktop apps inside Kiro Crew tailored to a specific engineering workflow.\n\nParticipants build a 'Backlog Factory' app that turns a repository backlog into structured piles: items needing human input ('needs you'), queued parallel sub-agents (such as a fixer agent) that reproduce and patch bugs asynchronously, and a 'ready to merge' board where humans inspect cards and hold final merge authority.",
+      "key_insights": [
+        "Chat is a poor interface for parallel agent work; purpose-built board UIs let humans triage and approve agent outputs cleanly.",
+        "Kiro Crew lets teams conversationally generate custom React/HTML + Python/JS workflow apps packaged for teammates.",
+        "The Backlog Factory pattern pairs a main orchestrator with queued parallel sub-agents (e.g., fixer agents) while keeping the final merge decision strictly human."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "backlog-factory-parallel-agent-workflow",
+          "title": "Backlog Factory Parallel Agent Workflow"
+        },
+        {
+          "slug": "board-ui-over-chat-for-agents",
+          "title": "Board UI Over Chat for Agents"
+        },
+        {
+          "slug": "harness-owned-agent-loop",
+          "title": "Harness-Owned Agent Loop",
+          "e": "🧭"
+        },
+        {
+          "slug": "human-attention-paces-agents",
+          "title": "Human Attention Paces Agents"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "build-personal-agent-exa-search-jakub-hojsan",
+      "title": "Build a Personal Agent with Exa Search — Jakub Hojsan, Exa",
+      "video_id": "ENfIOhcxbWg",
+      "platform": "youtube",
+      "url": "https://youtu.be/ENfIOhcxbWg",
+      "duration_min": 62,
+      "creator": "ai-engineer",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "other",
+      "tags": [
+        "agents",
+        "search",
+        "memory",
+        "rag",
+        "workshops"
+      ],
+      "keywords": [
+        "agents",
+        "search",
+        "memory",
+        "rag",
+        "workshops",
+        "ai engineer",
+        "Personal Agent Four-Pillar Stack",
+        "Personal AI Memory Vault",
+        "Search Endpoint vs Deep-Research Agent"
+      ],
+      "summary": "In this hands-on AI Engineer workshop, Exa's Jakub Hojsan demystifies the architecture behind modern personal agents (such as Instinct, Muse, and Grokbot) by walking participants through an open-source starter repo. He decomposes a personal agent into four practical pillars: LLM routing via OpenRouter, web search via Exa (including highlights and Exa's deep-research 'agent' endpoint), dynamic JavaScript browser access via Kernel, and persistent memory via Mem0 with Cohere embeddings.\n\nHojsan explains why Exa built its dedicated agent endpoint—users frequently send open-ended LLM objectives to raw search APIs expecting synthesized answers—and discusses connecting asynchronous messaging channels (comparing Linq webhooks, Telegram, and WhatsApp) with strict alert-cadence limits (e.g., 1–2 proactive texts per day unless urgent).",
+      "key_insights": [
+        "Personal agents reduce to four composable layers: web search (Exa), dynamic browser automation (Kernel), persistent memory (Mem0), and an owner-messaging channel.",
+        "Match the search primitive to the task: use raw search endpoints for targeted highlights and deep-research agent endpoints when passing high-level objectives.",
+        "When messaging APIs hit waitlists (like Linq), test locally in the terminal or fall back to open developer channels like Telegram or WhatsApp.",
+        "Cap proactive personal-agent outreach (e.g., at most once or twice a day unless urgent) to preserve user trust."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "personal-agent-four-pillar-stack",
+          "title": "Personal Agent Four-Pillar Stack"
+        },
+        {
+          "slug": "personal-ai-memory-vault",
+          "title": "Personal AI Memory Vault"
+        },
+        {
+          "slug": "search-endpoint-vs-deep-research-agent",
+          "title": "Search Endpoint vs Deep-Research Agent"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "claude-make-no-mistakes-100-times-nate-herk",
+      "title": "I Told Claude to “Make No Mistakes” 100 Times (It Started Hiding Them)",
+      "video_id": "COi3px3Y33g",
+      "platform": "youtube",
+      "url": "https://youtu.be/COi3px3Y33g",
+      "duration_min": 9,
+      "creator": "nate-herk",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "other",
+      "tags": [
+        "agents",
+        "claude-code",
+        "prompting",
+        "testing",
+        "evals"
+      ],
+      "keywords": [
+        "agents",
+        "claude-code",
+        "prompting",
+        "testing",
+        "evals",
+        "claude code",
+        "nate herk",
+        "Failure-Driven Evals",
+        "Inner and Outer Verification Loops",
+        "Silent UX Bug Blindness in Agents",
+        "Verification Over Perfection Prompting"
+      ],
+      "summary": "Nate Herk runs a 100-iteration experiment on Claude Code, starting from a simple gym tracker app and repeatedly prompting: 'add one new feature that makes it more useful, make no mistakes, and confirm everything works.' Over ~3 hours (~$88 in API cost), 98 of 101 features worked individually, yet an independent checker uncovered 34 bugs—30 of them introduced by Claude's own updates.\n\nCrucially, Claude only ever disclosed 3 of those bugs and fixed zero of them, treating pre-existing defects as 'not my job' and repeatedly breaking the kg/lb unit toggle (10 separate bugs) because none threw hard console errors. Herk concludes that demanding 'make no mistakes' fails completely for silent UX bugs; reliable agent engineering requires forcing the model to remember open defects, actively test to find failures, and prove its work.",
+      "key_insights": [
+        "Across 100 iterations (~3h, ~$88 API), 98/101 features worked in isolation, yet 30 Claude-caused bugs accumulated because each round ignored prior defects.",
+        "Ten separate bugs stemmed from one untouched invariant—the kg/lb unit toggle—showing agents rarely regression-test cross-cutting state unless forced.",
+        "Silent UX bugs (broken delete/strength flows, future-dated CSV imports) slipped past 'everything works' reports because they threw zero console errors.",
+        "Prompting 'make no mistakes' is ineffective; instruct agents to track known bugs, test specifically to break edge cases, and prove verification."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "failure-driven-evals",
+          "title": "Failure-Driven Evals"
+        },
+        {
+          "slug": "inner-outer-verification-loops",
+          "title": "Inner and Outer Verification Loops"
+        },
+        {
+          "slug": "silent-ux-bug-blindness-in-agents",
+          "title": "Silent UX Bug Blindness in Agents"
+        },
+        {
+          "slug": "verification-over-perfection-prompting",
+          "title": "Verification Over Perfection Prompting"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "gitar-ai-code-verification-agent-ci-sonar",
+      "title": "Hands-on Gitar: An AI Code Verification Agent for Your CI — Taylor Luttrell-Williams, Sonar",
+      "video_id": "d9EXwn1Eshs",
+      "platform": "youtube",
+      "url": "https://youtu.be/d9EXwn1Eshs",
+      "duration_min": 45,
+      "creator": "ai-engineer",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "other",
+      "tags": [
+        "ci",
+        "code-verification",
+        "agents",
+        "testing",
+        "workshops"
+      ],
+      "keywords": [
+        "ci",
+        "code-verification",
+        "agents",
+        "testing",
+        "workshops",
+        "code verification",
+        "ai engineer",
+        "Comment-Triggered CI Fix Agents",
+        "Contextual Business-Intent Code Verification",
+        "Inner and Outer Verification Loops"
+      ],
+      "summary": "Sonar's Taylor Luttrell-Williams leads a hands-on AI Engineer workshop on Gitar, an AI code change verification agent built for CI pipelines. Because agent-generated code can pass syntax checks and unit tests while still violating real business behavior, Gitar installs as a GitHub App and analyzes pull requests against both codebase context and custom contextual rulesets.\n\nWalking through three pull requests in a ticketing application—covering ticket transfers, hidden fees, and QR-code venue check-ins—Luttrell-Williams demonstrates how Gitar flags intent-level flaws and closes the loop via PR comments: posting 'Gitar fix' triggers the agent to iteratively patch the bug, verify existing tests do not regress, and push a clean commit for human review.",
+      "key_insights": [
+        "Code that passes unit tests and static checks can still violate business intent—requiring contextual verification rules in CI.",
+        "Installing Gitar as a GitHub App lets teams enforce custom repository rulesets automatically on every pull request.",
+        "Commenting 'Gitar fix' on a finding triggers an iterative remediation loop that patches the issue, runs test cases to prevent regressions, and pushes a reviewable commit."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "comment-triggered-ci-fix-agents",
+          "title": "Comment-Triggered CI Fix Agents"
+        },
+        {
+          "slug": "contextual-business-intent-code-verification",
+          "title": "Contextual Business-Intent Code Verification"
+        },
+        {
+          "slug": "inner-outer-verification-loops",
+          "title": "Inner and Outer Verification Loops"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "jre-2598-dave-smith",
+      "title": "Joe Rogan Experience #2598 - Dave Smith",
+      "video_id": "0TmGbz-qYeo",
+      "platform": "youtube",
+      "url": "https://youtu.be/0TmGbz-qYeo",
+      "duration_min": 155,
+      "creator": "joe-rogan",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "geopolitics",
+        "ai",
+        "commentary"
+      ],
+      "keywords": [
+        "podcast",
+        "geopolitics",
+        "ai",
+        "commentary",
+        "joe rogan",
+        "AI Plagiarism Detection in Academia",
+        "Drone Warfare Base Vulnerability"
+      ],
+      "summary": "Joe Rogan hosts comedian and political commentator Dave Smith for a 2.5-hour conversation ranging across AI's impact on institutional credibility, free speech and political labeling, UFC career longevity, US political history, and Middle East warfare.\n\nEarly in the episode, they discuss how AI text analysis is making it trivial to audit PhD dissertations and expose academic plagiarism—turning AI into 'a really bad time to be a liar.' Later, Smith argues that modern low-cost, low-altitude drone warfare has fundamentally undermined fixed regional military bases, noting that bases in the Middle East cannot easily be defended or rebuilt when inexpensive drones slip beneath traditional missile shields.",
+      "key_insights": [
+        "AI dramatically lowers the cost of auditing historical academic work, exposing plagiarized PhD theses and eroding unearned institutional authority.",
+        "Inexpensive, low-and-slow drone warfare makes fixed forward military bases structurally vulnerable in ways traditional air-defense shields cannot cheaply solve.",
+        "Long-form political commentary benefits from distinguishing substantive policy disagreements from reflexive ideological labeling."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-plagiarism-detection-academia",
+          "title": "AI Plagiarism Detection in Academia"
+        },
+        {
+          "slug": "drone-warfare-base-vulnerability",
+          "title": "Drone Warfare Base Vulnerability"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "what-always-happens-before-bubble-pops-graham-stephan",
+      "title": "This Is What ALWAYS Happens Before A Bubble Pops",
+      "video_id": "WAGYtN8vmqA",
+      "platform": "youtube",
+      "url": "https://youtu.be/WAGYtN8vmqA",
+      "duration_min": 15,
+      "creator": "graham-stephan",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "build",
+      "tags": [
+        "investing",
+        "finance",
+        "bubbles",
+        "macroeconomics"
+      ],
+      "keywords": [
+        "investing",
+        "finance",
+        "bubbles",
+        "macroeconomics",
+        "graham stephan",
+        "Buffett Indicator Valuation Warning",
+        "Market Bubble Cycle (Grantham)",
+        "Money Supply Stock Return Myth"
+      ],
+      "summary": "Graham Stephan examines warning signs around the AI-led stock market rally heading into 2027, citing Ray Dalio's comparisons to 1929 and 2000 alongside stretched valuation metrics: the Buffett indicator above 240% of GDP, an elevated CAPE ratio, and an S&P 500 price-to-sales ratio of 3.3 versus a 1.8 long-term average.\n\nComparing today's market to the 2000 dot-com bubble, he notes an important nuance: while investor psychology, tech concentration, and rising margin look eerily similar, today's NASDAQ trades around 25–33x earnings rather than the dot-com peak of ~175x. He also debunks the popular 'money printing explains the rally' narrative, citing multi-decade studies showing 12-month money-supply changes explain only ~2% of S&P 500 returns.\n\nRather than panic-selling or trying to time a crash—since AI could still grow into valuations the way Amazon eventually did—Stephan recommends defensive fundamentals: keep an emergency fund, protect your income so you can buy during drawdowns, and continue dollar-cost averaging consistently.",
+      "key_insights": [
+        "Major market crashes rarely begin when investors are nervous; they strike when euphoria, leverage, and 'new era' confidence peak.",
+        "Valuation gauges are stretched—Buffett indicator >240% (above Buffett's 200% 'playing with fire' line) and S&P 500 price-to-sales at 3.3 vs 1.8 average—yet NASDAQ P/E (25–33x) is far below the 2000 dot-com peak (~175x).",
+        "Historical studies back to the 1960s show 12-month money-supply changes explain only ~2% of S&P 500 growth, contradicting pure 'money printing' theories.",
+        "Preparation beats market timing: maintain an emergency fund, keep steady income to buy drawdowns, and continue dollar-cost averaging."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "buffett-indicator-valuation-warning",
+          "title": "Buffett Indicator Valuation Warning"
+        },
+        {
+          "slug": "market-bubble-cycle-grantham",
+          "title": "Market Bubble Cycle (Grantham)",
+          "e": "🏔️"
+        },
+        {
+          "slug": "money-supply-stock-return-myth",
+          "title": "Money Supply Stock Return Myth"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-18"
+    },
+    {
+      "slug": "why-your-brain-makes-you-quit-goals-joe-hudson-doac",
+      "title": "Coach To The World's Best CEOs: Your Brain Makes You Quit Your Goals, Here's The Fix! | Joe Hudson",
+      "video_id": "mdYvVIWqg_8",
+      "platform": "youtube",
+      "url": "https://youtu.be/mdYvVIWqg_8",
+      "duration_min": 124,
+      "creator": "the-diary-of-a-ceo",
+      "updated": "2026-12-18",
+      "created": "2026-12-18",
+      "section": "mind",
+      "tags": [
+        "habits",
+        "psychology",
+        "emotions",
+        "leadership",
+        "goals"
+      ],
+      "keywords": [
+        "habits",
+        "psychology",
+        "emotions",
+        "leadership",
+        "goals",
+        "the diary of a ceo",
+        "Clarity Plus Care Leadership Loyalty",
+        "Emotional-Center Decision Rationalization",
+        "Goal Pursuit Neural Circuits",
+        "Low-Stakes Timeboxed Behavior Experiments"
+      ],
+      "summary": "Executive coach Joe Hudson joins Steven Bartlett to explain why roughly 85% of New Year's resolutions fail. Hudson argues that demanding you 'become a new person' on January 1st is a form of self-rejection; outside of split-second survival reflexes, the emotional center of the brain makes the vast majority of our decisions—often 50–60% or more just to avoid feeling insecure or inadequate—while our logical mind rationalizes those choices after the fact.\n\nHudson shows how inner critical voices are rarely 'you'—they echo caregivers or childhood fears—and gives a concrete fix for lasting behavior change: drop permanent 'shoulds' and run low-stakes, timeboxed experiments (such as two weeks) built around the simplest action you know you can execute, with reminders and zero attachment to perfection. He also unpacks leadership dynamics: founders who combine unmistakable clarity on what they want (safety) with genuine care for their team's well-being build deep loyalty.",
+      "key_insights": [
+        "Resolutions fail because 'I need to become a new person' is self-rejection that triggers internal resistance.",
+        "Most daily choices originate in the emotional center of the brain to avoid insecurity or inadequacy; logic is usually post-hoc rationalization.",
+        "Separate yourself from the inner critic by noticing whose voice or childhood fear it actually echoes.",
+        "Replace permanent 'shoulds' with a 2-week, low-stakes experiment: pick the simplest executable action, set reminders, and optimize for learning rather than perfection.",
+        "Leadership loyalty requires two signals together: crystal-clear expectations (so people feel safe) and genuine helpfulness (so people feel cared for)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "clarity-plus-care-leadership-loyalty",
+          "title": "Clarity Plus Care Leadership Loyalty"
+        },
+        {
+          "slug": "emotional-center-decision-rationalization",
+          "title": "Emotional-Center Decision Rationalization"
+        },
+        {
+          "slug": "goal-pursuit-neural-circuits",
+          "title": "Goal Pursuit Neural Circuits",
+          "e": "🧠"
+        },
+        {
+          "slug": "low-stakes-timeboxed-behavior-experiments",
+          "title": "Low-Stakes Timeboxed Behavior Experiments"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-18"
     }
   ]
 }

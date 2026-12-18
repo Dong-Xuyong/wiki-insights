@@ -1,0 +1,20 @@
+{
+  "slug": "build-first-kiro-crew-app-aws",
+  "sections": [
+    {
+      "title": "Moving beyond chat for multi-agent work",
+      "items": [
+        {
+          "e": "📋",
+          "q": "Why build a Kiro Crew app instead of managing coding agents in chat?",
+          "a": "**Chat breaks down for parallel work**; a conversationally generated **React/JS board UI** turns a backlog into clean triage and approval piles."
+        },
+        {
+          "e": "🏭",
+          "q": "How does the Backlog Factory workflow keep quality high?",
+          "a": "A main agent routes selections to **parallel fixer sub-agents**, then lands finished cards in a **human-gated ready-to-merge pile**."
+        }
+      ]
+    }
+  ]
+}

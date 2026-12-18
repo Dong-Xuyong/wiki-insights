@@ -1,0 +1,42 @@
+{
+ "video_id": "0GFJIq8QNbY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "What Always-On Agents Are"
+  },
+  {
+   "start_seconds": 68,
+   "title": "Event Inbox"
+  },
+  {
+   "start_seconds": 147,
+   "title": "Timers"
+  },
+  {
+   "start_seconds": 288,
+   "title": "Memory"
+  },
+  {
+   "start_seconds": 398,
+   "title": "Outbox"
+  },
+  {
+   "start_seconds": 464,
+   "title": "Permissions"
+  },
+  {
+   "start_seconds": 529,
+   "title": "Agent vs Automation"
+  },
+  {
+   "start_seconds": 623,
+   "title": "Running Multiple Agents"
+  },
+  {
+   "start_seconds": 713,
+   "title": "Where to Start"
+  }
+ ]
+}

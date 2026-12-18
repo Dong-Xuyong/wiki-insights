@@ -1,0 +1,38 @@
+{
+ "video_id": "COi3px3Y33g",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Make no mistakes"
+  },
+  {
+   "start_seconds": 17,
+   "title": "The exact prompt"
+  },
+  {
+   "start_seconds": 84,
+   "title": "Who fixes bugs?"
+  },
+  {
+   "start_seconds": 181,
+   "title": "78 rounds clean?"
+  },
+  {
+   "start_seconds": 257,
+   "title": "Round 79"
+  },
+  {
+   "start_seconds": 316,
+   "title": "All clean?"
+  },
+  {
+   "start_seconds": 386,
+   "title": "Claude's confession"
+  },
+  {
+   "start_seconds": 433,
+   "title": "Spotting the lie"
+  }
+ ]
+}

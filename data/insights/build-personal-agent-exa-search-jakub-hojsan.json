@@ -1,0 +1,30 @@
+{
+  "slug": "build-personal-agent-exa-search-jakub-hojsan",
+  "sections": [
+    {
+      "title": "The four-pillar personal agent stack",
+      "items": [
+        {
+          "e": "🧱",
+          "q": "What four capabilities power a modern personal AI agent?",
+          "a": "**Web search (Exa)**, **dynamic browser use (Kernel)**, **persistent memory (Mem0)**, and an **async messaging channel** routed through an LLM layer like OpenRouter."
+        },
+        {
+          "e": "🔎",
+          "q": "When should an agent call Exa's 'agent' endpoint instead of raw search?",
+          "a": "Use raw search for targeted queries and the **deep-research agent endpoint** whenever passing an **open-ended objective** that needs multiple searches."
+        }
+      ]
+    },
+    {
+      "title": "Messaging and alert discipline",
+      "items": [
+        {
+          "e": "💬",
+          "q": "How should a personal agent pace proactive messages to its owner?",
+          "a": "Test locally or use open APIs like **Telegram**, and cap proactive outreach at **1–2 messages per day** unless something is genuinely urgent."
+        }
+      ]
+    }
+  ]
+}

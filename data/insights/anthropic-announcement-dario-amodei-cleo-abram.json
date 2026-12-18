@@ -1,0 +1,35 @@
+{
+  "slug": "anthropic-announcement-dario-amodei-cleo-abram",
+  "sections": [
+    {
+      "title": "Safety gates and biological breakthroughs",
+      "items": [
+        {
+          "e": "🔒",
+          "q": "How does Anthropic put its safety warnings into practice before training?",
+          "a": "They gate training on low residual risk and recently **delayed their next-gen model by six weeks** over **model-theft security concerns**."
+        },
+        {
+          "e": "🧬",
+          "q": "What major scientific release did Dario Amodei announce?",
+          "a": "Releasing **hundreds of Claude's strongest genomic hypotheses**—which validate experimentally at **75–80%**—for scientists to test rather than claiming finished discoveries."
+        }
+      ]
+    },
+    {
+      "title": "Cybersecurity and leadership posture",
+      "items": [
+        {
+          "e": "🔐",
+          "q": "What did Amodei say about AI and modern encryption?",
+          "a": "The sky isn't falling today, but both **Anthropic and OpenAI** see early signs that **cryptographic safety margins** are smaller than once thought."
+        },
+        {
+          "e": "🧭",
+          "q": "How does Amodei hope Anthropic will be judged in hindsight?",
+          "a": "Not for perfection, but for making **mostly wise decisions** under hard dilemmas with **care for humanity and individuals**."
+        }
+      ]
+    }
+  ]
+}

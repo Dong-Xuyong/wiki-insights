@@ -1,0 +1,30 @@
+{
+  "slug": "brain-reward-circuits-robert-malenka-huberman",
+  "sections": [
+    {
+      "title": "How reward circuits actually work",
+      "items": [
+        {
+          "e": "🧠",
+          "q": "Why does the same stimulus motivate one person and repel another?",
+          "a": "**Context is everything**: VTA dopamine neurons integrate **visual, sensory, and memory inputs** from across the brain, so your prior history shapes the reward signal."
+        },
+        {
+          "e": "⚡",
+          "q": "What common brain mechanism drives both opioid and stimulant addiction?",
+          "a": "Despite different molecular targets, both trigger a **massive dopamine surge** in the **nucleus accumbens**, hijacking the core reinforcement pathway."
+        }
+      ]
+    },
+    {
+      "title": "Social connection in the same circuit",
+      "items": [
+        {
+          "e": "🤝",
+          "q": "Which neuromodulators drive rewarding social interactions?",
+          "a": "**Oxytocin, serotonin, and dopamine** work together inside the **nucleus accumbens** to reinforce social bonding and empathy."
+        }
+      ]
+    }
+  ]
+}

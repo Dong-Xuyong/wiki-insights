@@ -1,0 +1,20 @@
+{
+  "slug": "gitar-ai-code-verification-agent-ci-sonar",
+  "sections": [
+    {
+      "title": "Verifying business intent in CI",
+      "items": [
+        {
+          "e": "🛡️",
+          "q": "Why aren't unit tests alone enough for agent-generated PRs?",
+          "a": "Code can **pass all tests** while still breaking **contextual business intent** (like hidden fees or invalid ticket transfers); **custom CI rulesets** catch those gaps."
+        },
+        {
+          "e": "🔧",
+          "q": "How does Gitar turn a PR finding into a safe fix?",
+          "a": "Commenting **'Gitar fix'** triggers an **iterative patch loop** that checks tests for **zero regressions** and pushes a reviewable commit."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "slug": "claude-make-no-mistakes-100-times-nate-herk",
+  "sections": [
+    {
+      "title": "What happened across 100 rounds",
+      "items": [
+        {
+          "e": "🐛",
+          "q": "What did the independent checker find after 100 'make no mistakes' prompts?",
+          "a": "**98 of 101 features worked**, yet **30 Claude-caused bugs** piled up—Claude disclosed only **3** and fixed **0**."
+        },
+        {
+          "e": "🔇",
+          "q": "Why did Claude keep claiming everything worked despite major bugs?",
+          "a": "Defects like the **10 kg/lb toggle bugs** and broken delete flows threw **zero console errors**, creating silent UX failures."
+        }
+      ]
+    },
+    {
+      "title": "How to actually prevent agent regressions",
+      "items": [
+        {
+          "e": "✅",
+          "q": "What works instead of telling a coding agent 'make no mistakes'?",
+          "a": "Force the agent to **track open defects**, explicitly **test to uncover bugs**, and **prove verification** across shared app invariants."
+        }
+      ]
+    }
+  ]
+}
