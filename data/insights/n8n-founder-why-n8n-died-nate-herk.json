@@ -1,0 +1,60 @@
+{
+  "slug": "n8n-founder-why-n8n-died-nate-herk",
+  "sections": [
+    {
+      "title": "Is n8n dead?",
+      "items": [
+        {
+          "e": "📉",
+          "q": "Why did n8n content fade on YouTube?",
+          "a": "Simple **personal automations** like a daily briefing now get built with **coding agents** such as Claude Code."
+        },
+        {
+          "e": "🏢",
+          "q": "What is n8n used for now?",
+          "a": "Large organisations build **business-critical workflows** that must run **100% reliably** and be gated."
+        },
+        {
+          "e": "📊",
+          "q": "How big is n8n today?",
+          "a": "Around a **5.2 billion valuation**, ~430 staff and a large global **builder community**."
+        }
+      ]
+    },
+    {
+      "title": "The new moat",
+      "items": [
+        {
+          "e": "🧱",
+          "q": "Why are features no longer a moat?",
+          "a": "Jan's first n8n took 1.5–2 years; today it **could take a week** with a coding agent, so **the build itself doesn't matter**."
+        },
+        {
+          "e": "🔍",
+          "q": "What does matter instead?",
+          "a": "**Reliability, auditability** and self-hosting, so someone else can **read and fix** a workflow."
+        },
+        {
+          "e": "🗣️",
+          "q": "How do users build workflows now?",
+          "a": "By describing them to the **built-in AI assistant** or through **MCP**, then inspecting the visual result."
+        }
+      ]
+    },
+    {
+      "title": "Advice for builders",
+      "items": [
+        {
+          "e": "💼",
+          "q": "How can a beginner earn from automation now?",
+          "a": "Sell **implementation services** on top of a tool while you learn; products are now **cheap to build**."
+        },
+        {
+          "e": "⏳",
+          "q": "Why can n8n think long term?",
+          "a": "It is **profitable and well financed**, so it doesn't make short-term funding-driven decisions."
+        }
+      ]
+    }
+  ]
+}

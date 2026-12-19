@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 632,
-  "insightsCount": 619,
-  "conceptCount": 4003,
+  "videoCount": 635,
+  "insightsCount": 622,
+  "conceptCount": 4007,
   "sections": [
     {
       "id": "architecture",
@@ -59,7 +59,7 @@
     "performance": 74,
     "mind": 53,
     "relationships": 76,
-    "other": 104
+    "other": 107
   },
   "videos": [
     {
@@ -48549,6 +48549,143 @@
       ],
       "conceptCount": 4,
       "added": "2026-12-18"
+    },
+    {
+      "slug": "jre-2599-lucy-biggers",
+      "title": "Joe Rogan Experience #2599 - Lucy Biggers",
+      "video_id": "BEKh_IK_lMA",
+      "platform": "youtube",
+      "url": "https://youtu.be/BEKh_IK_lMA",
+      "duration_min": 163,
+      "creator": "joe-rogan",
+      "updated": "2026-12-19",
+      "created": "2026-12-19",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "climate",
+        "belief-change",
+        "energy"
+      ],
+      "keywords": [
+        "podcast",
+        "climate",
+        "belief-change",
+        "energy",
+        "belief change",
+        "joe rogan",
+        "Environmental Kuznets Curve"
+      ],
+      "summary": "joe rogan talks with Lucy Biggers (lucy biggers), a former climate activist and journalist who left the movement and now criticises it. She describes how, inside the group, she absorbed its tenets (fossil fuels must stay in the ground, capitalism and the global north as oppressors) and later felt her logical thinking had been switched off; Rogan jokes that people only get to flip their ideology once.\n\nA central argument is that societies pollute heavily while industrialising and only clean up once a wealthy middle class cares, so degrowth would undercut the very wealth that funds environmental care (environmental kuznets curve). They speculate that AI will speed up new energy sources beyond today's fusion attempts, and drift into long conversational tangents including conspiracy theories about missing scientists, media, and personal stories.\n\nIt is a long, loose conversation with a few useful ideas about how people change beliefs and about development and the environment, but little actionable for Dong's goals.",
+      "key_insights": [
+        "Groups can make members adopt a whole bundle of tenets without testing each one.",
+        "Belief change is easier to see after leaving; notice when logic is 'turned off' by belonging.",
+        "Wealth tends to come before environmental care: poor societies focus on survival.",
+        "Degrowth risks removing the middle-class wealth that drives clean-ups.",
+        "Expect AI to speed up energy research, but treat specific predictions as speculation."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "environmental-kuznets-curve",
+          "title": "Environmental Kuznets Curve"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-19"
+    },
+    {
+      "slug": "n8n-founder-why-n8n-died-nate-herk",
+      "title": "n8n Founder Explains: Why n8n \\\"Died\\",
+      "video_id": "DjeNKby4peY",
+      "platform": "youtube",
+      "url": "https://youtu.be/DjeNKby4peY",
+      "duration_min": 27,
+      "creator": "nate-herk",
+      "updated": "2026-12-19",
+      "created": "2026-12-19",
+      "section": "other",
+      "tags": [
+        "n8n",
+        "automation",
+        "agents",
+        "open-source"
+      ],
+      "keywords": [
+        "n8n",
+        "automation",
+        "agents",
+        "open-source",
+        "open source",
+        "nate herk",
+        "Deterministic Invocation Broker",
+        "Reliability-Gated Workflows vs Agents"
+      ],
+      "summary": "nate herk interviews Jan Oberhauser (jan oberhauser), founder and CEO of n8n, about why n8n content faded on YouTube after Claude Code, Codex and other coding agents arrived. Jan's answer: n8n is not dead (about a 5.2 billion valuation after an SAP-led round, ~430 staff, a huge builder community), but the use cases moved. Personal automations such as a daily briefing agent now get built with coding agents; n8n is increasingly used inside large organisations for business-critical workflows that must run reliably, be auditable and be gated so they cannot do certain things.\n\nThe pair discuss the moat when features are trivial to clone: Jan says the first n8n took him 1.5 to 2 years and could now take a week with a coding agent, so the building itself no longer matters. What matters is reliability, understanding what happens, self-hosting and letting someone else step in and fix a workflow. Users increasingly build n8n workflows by describing them to the built-in AI assistant or through MCP, marrying the ease of Claude Code with n8n's auditability (reliability gated workflows vs agents).\n\nFor people starting out, Jan argues it is now far cheaper to build products (even open source), while services that implement automation for businesses remain a valid way to earn money now; n8n is profitable and well financed, so it can think long term.",
+      "key_insights": [
+        "Personal one-off automations moved to coding agents; workflow tools win where runs must be reliable, auditable and gated.",
+        "Features are cheap to clone with coding agents, so the moat is trust, reliability and ecosystem, not the build.",
+        "Describe-to-build (AI assistant or MCP) lowers the entry barrier while keeping a visual, inspectable workflow.",
+        "A workflow someone else can read and fix is worth more to an organisation than a clever black-box agent.",
+        "Selling implementation services on top of a tool is still a fast way to earn while building."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "deterministic-invocation-broker",
+          "title": "Deterministic Invocation Broker"
+        },
+        {
+          "slug": "reliability-gated-workflows-vs-agents",
+          "title": "Reliability-Gated Workflows vs Agents"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-19"
+    },
+    {
+      "slug": "year-2038-problem-fireship",
+      "title": "Computers have 11 years left to learn how to count...",
+      "video_id": "I0wufgGa6VI",
+      "platform": "youtube",
+      "url": "https://youtu.be/I0wufgGa6VI",
+      "duration_min": 7,
+      "creator": "fireship",
+      "updated": "2026-12-19",
+      "created": "2026-12-19",
+      "section": "other",
+      "tags": [
+        "unix",
+        "time",
+        "security",
+        "legacy-systems"
+      ],
+      "keywords": [
+        "unix",
+        "time",
+        "security",
+        "legacy-systems",
+        "legacy systems",
+        "fireship",
+        "Year 2038 Time Overflow"
+      ],
+      "summary": "fireship's Code Report explains the year 2038 problem: Unix counts time as seconds since 1 January 1970 in a signed 32-bit integer, which overflows on 19 January 2038 at 03:14:08 UTC and wraps to 13 December 1901. The design came from Ken Thompson and Dennis Ritchie at Bell Labs, who first counted 60ths of a second from 1971 and switched to whole seconds in 1973 to save space on a PDP-11.\n\nThe video shows the bug already bites before 2038: an AOL web server's \"keep connections open forever\" setting (now + one billion seconds) crashed servers on 12 May 2006; NASA's Deep Impact probe died in a reboot loop in August 2013 after a time counter overflowed; and the FAA ordered Boeing 787s to be power-cycled because a counter overflowed after 248 days. Researchers in the \"apocalypse project\" spoof GPS or network time to push devices to 2038 and found, for example, a gas station fuel tank monitor that went offline and locked out its owner.\n\nThe fix is 64-bit time, but on 32-bit systems the size is baked into every compiled program: Linux needed years of kernel work and Debian rebuilt over 6,000 packages. Devices that never get updates remain at risk (year 2038 time overflow). Sponsor segment (FreeBuff) at the end.",
+      "key_insights": [
+        "Signed 32-bit Unix time overflows on 19 Jan 2038 and wraps to 1901.",
+        "Any 'now + big constant' timeout can hit the overflow years early, as AOL's server did in 2006.",
+        "Fixed-width counters fail in long-lived systems (Deep Impact, Boeing 787's 248-day counter).",
+        "Devices trust network or GPS time, so attackers can trigger the overflow today.",
+        "Moving to 64-bit time means rebuilding everything compiled with 32-bit time_t; unpatched devices stay at risk."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "year-2038-time-overflow",
+          "title": "Year 2038 Time Overflow"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-19"
     }
   ]
 }

@@ -1,0 +1,26 @@
+{
+ "video_id": "JQ9DVTD6fGw",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "HashiCorp breach overview"
+  },
+  {
+   "start_seconds": 63,
+   "title": "How the secrets were stolen"
+  },
+  {
+   "start_seconds": 123,
+   "title": "Attack spread to other repos"
+  },
+  {
+   "start_seconds": 186,
+   "title": "HashiCorp response and shutdown"
+  },
+  {
+   "start_seconds": 247,
+   "title": "Sponsor segment"
+  }
+ ]
+}

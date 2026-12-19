@@ -1,0 +1,55 @@
+{
+  "slug": "year-2038-problem-fireship",
+  "sections": [
+    {
+      "title": "The bug",
+      "items": [
+        {
+          "e": "⏰",
+          "q": "What is the year 2038 problem?",
+          "a": "Signed **32-bit Unix time** overflows on **19 Jan 2038 03:14:08 UTC** and wraps to 13 Dec 1901."
+        },
+        {
+          "e": "🧮",
+          "q": "Why did Unix count seconds from 1970?",
+          "a": "Bell Labs switched from 60ths to **whole seconds in 1973** to fit a 32-bit counter on a tiny PDP-11."
+        }
+      ]
+    },
+    {
+      "title": "Failures already seen",
+      "items": [
+        {
+          "e": "💥",
+          "q": "How did AOL's server hit it in 2006?",
+          "a": "'Forever' was coded as **now + one billion seconds**, which overflowed on **12 May 2006**."
+        },
+        {
+          "e": "🛰️",
+          "q": "What happened to Deep Impact and the Boeing 787?",
+          "a": "Deep Impact hit a **reboot loop** in 2013; 787s must be power-cycled because a counter **overflows after 248 days**."
+        },
+        {
+          "e": "🕵️",
+          "q": "How can attackers trigger it today?",
+          "a": "Devices **trust network or GPS time**, so spoofing 2038 can knock them offline."
+        }
+      ]
+    },
+    {
+      "title": "The fix",
+      "items": [
+        {
+          "e": "🔧",
+          "q": "Why is moving to 64-bit time hard?",
+          "a": "The size is **baked into every compiled program**; Debian rebuilt **over 6,000 packages**."
+        },
+        {
+          "e": "📦",
+          "q": "Which devices stay at risk?",
+          "a": "Those that **never get updates**, which must be patched or replaced within about **11 years**."
+        }
+      ]
+    }
+  ]
+}

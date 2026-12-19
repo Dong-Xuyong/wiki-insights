@@ -1,0 +1,40 @@
+{
+  "slug": "jre-2599-lucy-biggers",
+  "sections": [
+    {
+      "title": "Changing beliefs",
+      "items": [
+        {
+          "e": "🔄",
+          "q": "How does Lucy describe her time as a climate activist?",
+          "a": "She absorbed the **group's tenets** as a bundle and feels her **logical thinking was turned off**."
+        },
+        {
+          "e": "🧠",
+          "q": "What lesson applies beyond climate?",
+          "a": "Belonging can make you accept claims **without testing each one**; check ideas **one at a time**."
+        }
+      ]
+    },
+    {
+      "title": "Development and environment",
+      "items": [
+        {
+          "e": "🏭",
+          "q": "When do societies clean up pollution?",
+          "a": "Usually after a **wealthy middle class** emerges and starts to **care about clean-ups**."
+        },
+        {
+          "e": "📉",
+          "q": "Why does she oppose degrowth?",
+          "a": "Making people poorer removes the **wealth that funds** environmental care."
+        },
+        {
+          "e": "⚡",
+          "q": "What do they predict for energy?",
+          "a": "They speculate **AI will speed up** new energy sources, which is **speculation**, not evidence."
+        }
+      ]
+    }
+  ]
+}

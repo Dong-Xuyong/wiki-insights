@@ -1,0 +1,50 @@
+{
+ "video_id": "DjeNKby4peY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Cold Open"
+  },
+  {
+   "start_seconds": 56,
+   "title": "Meet Jan Oberhauser"
+  },
+  {
+   "start_seconds": 71,
+   "title": "Is n8n Dead?"
+  },
+  {
+   "start_seconds": 200,
+   "title": "Why YouTubers Moved On"
+  },
+  {
+   "start_seconds": 400,
+   "title": "Where Creators Fit In"
+  },
+  {
+   "start_seconds": 504,
+   "title": "Why Self-Hosting Matters"
+  },
+  {
+   "start_seconds": 718,
+   "title": "Who’s Building With n8n?"
+  },
+  {
+   "start_seconds": 844,
+   "title": "Can AI Copy n8n?"
+  },
+  {
+   "start_seconds": 1058,
+   "title": "How Jan Funded n8n"
+  },
+  {
+   "start_seconds": 1216,
+   "title": "What’s Next for n8n Labs?"
+  },
+  {
+   "start_seconds": 1400,
+   "title": "Jan’s Advice for AI Builders"
+  }
+ ]
+}
