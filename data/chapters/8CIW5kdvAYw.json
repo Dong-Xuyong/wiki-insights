@@ -1,0 +1,30 @@
+{
+ "video_id": "8CIW5kdvAYw",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "OpenAI Skydive demo and first impressions"
+  },
+  {
+   "start_seconds": 186,
+   "title": "Testing Skydive on stream with voice"
+  },
+  {
+   "start_seconds": 250,
+   "title": "ElevenLabs API key guardrail refusal"
+  },
+  {
+   "start_seconds": 374,
+   "title": "Tree drawing test and copy-paste cheat"
+  },
+  {
+   "start_seconds": 477,
+   "title": "Playing neal.fun Password Game and captchas"
+  },
+  {
+   "start_seconds": 803,
+   "title": "Multi-app wins, macOS limit, and verdict"
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+{
+ "video_id": "nQwJVHCtDDY",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why the harness matters over models"
+  },
+  {
+   "start_seconds": 250,
+   "title": "Your skills set the AI ceiling"
+  },
+  {
+   "start_seconds": 501,
+   "title": "Building an interactive AI tutor workflow"
+  },
+  {
+   "start_seconds": 1005,
+   "title": "Installing skills and replacing plan mode"
+  },
+  {
+   "start_seconds": 1509,
+   "title": "Daily development setup and bitter lesson"
+  },
+  {
+   "start_seconds": 2008,
+   "title": "Testing Fable and browser-driven agents"
+  },
+  {
+   "start_seconds": 2508,
+   "title": "Test suites and away-from-keyboard agents"
+  },
+  {
+   "start_seconds": 2882,
+   "title": "Prioritizing bugs and reviewing agent systems"
+  },
+  {
+   "start_seconds": 3256,
+   "title": "Product simplicity, UX, and developer experience"
+  },
+  {
+   "start_seconds": 3629,
+   "title": "Trimming bloated context and closing advice"
+  }
+ ]
+}

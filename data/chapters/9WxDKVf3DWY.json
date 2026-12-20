@@ -1,0 +1,38 @@
+{
+ "video_id": "9WxDKVf3DWY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why Use Claude Projects"
+  },
+  {
+   "start_seconds": 48,
+   "title": "How Projects Work"
+  },
+  {
+   "start_seconds": 88,
+   "title": "Local vs Cloud"
+  },
+  {
+   "start_seconds": 182,
+   "title": "Creating a Project"
+  },
+  {
+   "start_seconds": 305,
+   "title": "How I Actually Use Projects"
+  },
+  {
+   "start_seconds": 451,
+   "title": "The Drawbacks"
+  },
+  {
+   "start_seconds": 531,
+   "title": "Settings and Cloud Setup"
+  },
+  {
+   "start_seconds": 717,
+   "title": "Projects vs Duet"
+  }
+ ]
+}

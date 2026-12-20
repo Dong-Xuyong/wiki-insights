@@ -1,0 +1,50 @@
+{
+ "video_id": "-QFHIoCo-Ko",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 14,
+   "title": "The Thesis of AI Engineering"
+  },
+  {
+   "start_seconds": 260,
+   "title": "Phase 1: Research & Prototyping"
+  },
+  {
+   "start_seconds": 765,
+   "title": "Phase 2: The Grill Session"
+  },
+  {
+   "start_seconds": 1330,
+   "title": "Phase 3: Writing the PRD"
+  },
+  {
+   "start_seconds": 2150,
+   "title": "Phase 4: Slicing Work into Issues"
+  },
+  {
+   "start_seconds": 2895,
+   "title": "Phase 5: Implementation with AI Agents"
+  },
+  {
+   "start_seconds": 3930,
+   "title": "Phase 6: Human-in-the-Loop Review"
+  },
+  {
+   "start_seconds": 4725,
+   "title": "Phase 7: Deployment & Monitoring"
+  },
+  {
+   "start_seconds": 5290,
+   "title": "Designing Codebases for AI Effectiveness"
+  },
+  {
+   "start_seconds": 5646,
+   "title": "Final Takeaways & Summary"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 635,
-  "insightsCount": 622,
-  "conceptCount": 4007,
+  "videoCount": 637,
+  "insightsCount": 624,
+  "conceptCount": 4014,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 176,
+    "agents": 177,
     "systems": 37,
     "build": 74,
     "human": 30,
     "performance": 74,
     "mind": 53,
     "relationships": 76,
-    "other": 107
+    "other": 108
   },
   "videos": [
     {
@@ -48686,6 +48686,120 @@
       ],
       "conceptCount": 1,
       "added": "2026-12-19"
+    },
+    {
+      "slug": "claude-new-projects-cloud-orchestration-nate-herk",
+      "title": "I'm Begging You To Start Using Claude's New Projects",
+      "video_id": "9WxDKVf3DWY",
+      "platform": "youtube",
+      "url": "https://youtu.be/9WxDKVf3DWY",
+      "duration_min": 13,
+      "creator": "nate-herk",
+      "updated": "2026-12-20",
+      "created": "2026-12-20",
+      "section": "agents",
+      "tags": [
+        "claude-code",
+        "agents",
+        "orchestration",
+        "workflows"
+      ],
+      "keywords": [
+        "claude-code",
+        "agents",
+        "orchestration",
+        "workflows",
+        "claude code",
+        "nate herk",
+        "Cloud Routines",
+        "Cloud-First Agent Projects",
+        "Main-Chat Thread Orchestration",
+        "Projects vs Claude Code vs Duet"
+      ],
+      "summary": "nate herk walks through Anthropic's new Projects beta inside the Claude Desktop app, framing it around main chat thread orchestration: a single main chat owns an overarching initiative (with shared instructions, files, custom views, and scheduled tasks) and spawns isolated child threads for individual deliverables so work stops slipping through the cracks across messy multitasking tabs.\n\nWhile Projects supports hybrid execution—dispatching threads either to a cloud container or to a local folder when your machine is awake—Nate argues for cloud first agent projects. By backing each project with a GitHub repo and cloud environment variables/API keys, he can fire off complex research, scraping, and content-creation threads from his phone while away from his desk, then review and approve each drafted output in its own thread without muddying the main conversation.\n\nHe closes with a clear tool split (projects vs claude code vs duet): use cloud Projects for persistent, repo-backed multi-thread initiatives you want to steer from any device; use local claude code when actively driving at your desk (faster, direct local file access, lower cloud spin-up cost); and use Duet for quick administrative tasks and email.",
+      "key_insights": [
+        "Claude Projects acts as a visual subagent orchestrator: one main chat manages shared context and spawns resolvable child threads per task.",
+        "Local threads queued from the cloud orchestrator wait until the local machine wakes up; pure cloud threads run anywhere using synced GitHub repos and env vars.",
+        "Human-in-the-loop approval scales cleanly when each deliverable (e.g., four separate Instagram carousels triggered from four X links) lives in its own thread waiting for \"post it\".",
+        "Cloud Projects likely cost more per task than local Claude Code because each thread spins up a fresh cloud environment and pulls the repo.",
+        "Always verify skills and external connections (e.g., analytics connectors) in a fresh cloud environment before shutting down your local workstation."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "cloud-routines",
+          "title": "Cloud Routines",
+          "e": "☁️"
+        },
+        {
+          "slug": "cloud-first-agent-projects",
+          "title": "Cloud-First Agent Projects"
+        },
+        {
+          "slug": "main-chat-thread-orchestration",
+          "title": "Main-Chat Thread Orchestration"
+        },
+        {
+          "slug": "projects-vs-claude-code-vs-duet",
+          "title": "Projects vs Claude Code vs Duet"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-20"
+    },
+    {
+      "slug": "did-openai-solve-computer-use-skydive-primetime",
+      "title": "Did OpenAI solve computer use?",
+      "video_id": "8CIW5kdvAYw",
+      "platform": "youtube",
+      "url": "https://youtu.be/8CIW5kdvAYw",
+      "duration_min": 15,
+      "creator": "the-primetime",
+      "updated": "2026-12-20",
+      "created": "2026-12-20",
+      "section": "other",
+      "tags": [
+        "computer-use",
+        "openai",
+        "agents",
+        "guardrails"
+      ],
+      "keywords": [
+        "computer-use",
+        "openai",
+        "agents",
+        "guardrails",
+        "computer use",
+        "the primetime",
+        "Agent Overfencing",
+        "Asymmetric Agent Guardrails",
+        "GUI Computer Use vs Terminal Speed"
+      ],
+      "summary": "ThePrimeagen stress-tests OpenAI's new macOS computer-use product, Skydive, on stream for several hours after watching its slick promotional demo (which even featured an unregistered copy of Sublime Text). Rather than taking the launch video at face value, he pushes Skydive through voice-dictated coding in Vim, web games on neal.fun, drawing tasks, and multi-app software setup.\n\nThe biggest friction point is asymmetric agent guardrails: after writing a script in Vim that calls ElevenLabs with his own API key, Skydive flatly refused to execute it on the grounds that it would \"transmit an API key\"—minutes after happily opening X and posting a self-deprecating tweet at sam altman. On visual drawing tasks it also struggled (producing crude shapes and literally copy-pasting a reference tree while he stepped away).\n\nWhere Skydive genuinely impressed him was tedious multi-app GUI chores—such as downloading a video editor, fetching the license key from email, pasting it in, and activating the app from a single spoken sentence. His verdict highlights gui computer use vs terminal speed: computer use is great for clunky GUI errands, slower than the terminal for developer workflows, and currently limited to macOS with no Linux support.",
+      "key_insights": [
+        "OpenAI Skydive can execute real multi-app GUI workflows (download app, pull license key from email, activate) from a single voice prompt.",
+        "Guardrails are poorly calibrated: Skydive refused to run a user's own ElevenLabs API script while freely posting public tweets to X.",
+        "Visual/creative GUI manipulation (drawing in a web paint app) remains weak; the agent resorted to copy-pasting the reference image.",
+        "For power users who live in the terminal, speaking commands to drive a GUI is slower than typing; the win is offloading annoying UI-only errands.",
+        "Skydive is macOS-only at launch, leaving Linux developers out."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-overfencing",
+          "title": "Agent Overfencing"
+        },
+        {
+          "slug": "asymmetric-agent-guardrails",
+          "title": "Asymmetric Agent Guardrails"
+        },
+        {
+          "slug": "gui-computer-use-vs-terminal-speed",
+          "title": "GUI Computer Use vs Terminal Speed"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-20"
     }
   ]
 }

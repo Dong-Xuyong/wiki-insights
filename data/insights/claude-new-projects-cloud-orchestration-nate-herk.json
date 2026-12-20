@@ -1,0 +1,50 @@
+{
+  "slug": "claude-new-projects-cloud-orchestration-nate-herk",
+  "sections": [
+    {
+      "title": "Why cloud-first Projects",
+      "items": [
+        {
+          "e": "☁️",
+          "q": "Why does Nate Herk run Claude Projects strictly in the cloud?",
+          "a": "Syncing a **GitHub repo and cloud env vars** lets him trigger complex agent workflows **from his phone anywhere**, without needing his laptop awake."
+        },
+        {
+          "e": "💸",
+          "q": "What is the main tradeoff of cloud Projects vs local Claude Code?",
+          "a": "Each cloud thread **spins up a fresh container and pulls the repo**, which likely **costs more** than driving local Claude Code at your desk."
+        }
+      ]
+    },
+    {
+      "title": "Thread orchestration in practice",
+      "items": [
+        {
+          "e": "🧵",
+          "q": "How does a Project's main chat prevent multitasking chaos?",
+          "a": "One **main orchestrator chat** holds shared context and spawns **isolated, resolvable child threads** per deliverable—like visual subagents."
+        },
+        {
+          "e": "✅",
+          "q": "How does he handle human-in-the-loop approvals?",
+          "a": "Dropping **four X links** spawns **four separate draft threads**; he reviews each carousel individually and replies **'post it'** without muddying the main chat."
+        },
+        {
+          "e": "🔌",
+          "q": "What should you check before leaving your desk on a new cloud Project?",
+          "a": "Test that your **skills, API keys, and external connectors** actually work inside the **fresh cloud container** before relying on mobile access."
+        }
+      ]
+    },
+    {
+      "title": "Projects vs Claude Code vs Duet",
+      "items": [
+        {
+          "e": "🧭",
+          "q": "When should you pick Projects vs Claude Code vs Duet?",
+          "a": "Use **Projects** for persistent, repo-backed multi-thread goals across devices; **Claude Code** for fast local driving; and **Duet** for **quick admin and email**."
+        }
+      ]
+    }
+  ]
+}
