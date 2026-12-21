@@ -1,0 +1,58 @@
+{
+ "video_id": "Ghu6Od2nCuA",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 198,
+   "title": "Engineering behind Claude & Claude Code"
+  },
+  {
+   "start_seconds": 287,
+   "title": "Claude writes 100% of Claude Code"
+  },
+  {
+   "start_seconds": 1108,
+   "title": "Strategies of working with Claude"
+  },
+  {
+   "start_seconds": 1755,
+   "title": "10x to 100x programming productivity gains"
+  },
+  {
+   "start_seconds": 3292,
+   "title": "Multi-agent AI systems"
+  },
+  {
+   "start_seconds": 4051,
+   "title": "The Bitter Lesson"
+  },
+  {
+   "start_seconds": 4768,
+   "title": "Hiring engineers and advice for young people"
+  },
+  {
+   "start_seconds": 5126,
+   "title": "Claude vs competition"
+  },
+  {
+   "start_seconds": 6193,
+   "title": "AI swarms"
+  },
+  {
+   "start_seconds": 6771,
+   "title": "AI effect on jobs and meaning"
+  },
+  {
+   "start_seconds": 7388,
+   "title": "Harness engineering"
+  },
+  {
+   "start_seconds": 8587,
+   "title": "Nature of intelligence"
+  }
+ ]
+}

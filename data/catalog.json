@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 637,
-  "insightsCount": 624,
-  "conceptCount": 4014,
+  "videoCount": 639,
+  "insightsCount": 626,
+  "conceptCount": 4034,
   "sections": [
     {
       "id": "architecture",
@@ -52,11 +52,11 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 177,
+    "agents": 178,
     "systems": 37,
     "build": 74,
     "human": 30,
-    "performance": 74,
+    "performance": 75,
     "mind": 53,
     "relationships": 76,
     "other": 108
@@ -48800,6 +48800,203 @@
       ],
       "conceptCount": 3,
       "added": "2026-12-20"
+    },
+    {
+      "slug": "claude-code-ai-agents-future-of-programming-boris-cherny-katelyn-lesse-lex-fridman",
+      "title": "Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507",
+      "video_id": "Ghu6Od2nCuA",
+      "platform": "youtube",
+      "url": "https://youtu.be/Ghu6Od2nCuA",
+      "duration_min": 154,
+      "creator": "lex-fridman",
+      "updated": "2026-12-21",
+      "created": "2026-12-21",
+      "section": "agents",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "agents",
+        "harness-engineering",
+        "programming"
+      ],
+      "keywords": [
+        "anthropic",
+        "claude-code",
+        "agents",
+        "harness-engineering",
+        "programming",
+        "claude code",
+        "harness engineering",
+        "lex fridman",
+        "Agentic Engineering",
+        "AI programmer replacement debate",
+        "Bitter Lesson in Agent Harnesses",
+        "Choke-Point Invariant Architecture",
+        "Four-Layer Agent Defense in Depth",
+        "Harness-Owned Agent Loop",
+        "One-Tool Bash Agent",
+        "Return to Curiosity in the Agent Era",
+        "Sub-Agents and Agent Teams",
+        "Unattended Agent Guardrail Stack"
+      ],
+      "summary": "lex fridman interviews boris cherny (creator and lead of claude code) and katelyn lesse (head of Claude platform engineering at anthropic) on how agentic AI transformed software engineering after Claude Opus 4.5. Both describe a world where Claude writes 100% of Claude Code, Boris stopped reading routine code roughly six months earlier, and engineers increasingly spend their day multiplexing autonomous Claudes—even responding to teammates' agents that ping them for approvals or decisions.\n\nA central theme is bitter lesson agent harnesses: the Claude Code team keeps a framed copy of Rich Sutton's Bitter Lesson by their desks and repeatedly found that simple primitives outperform clever pre-AI abstractions. Early RAG vector databases for code search were deleted in favor of plain text files and grep, and static role-based subagents (frontend/backend/Git expert) gave way to letting Claude spawn whatever agents it needs on the fly.\n\nOn the platform side, katelyn lesse explains how anthropic secures autonomous agents with four layer agent defense in depth (aligned models, real-time safety classifiers, sandboxed infrastructure/network guardrails, and live/offline monitoring with kill switches) and why choke point invariant architecture—single well-guarded layers like the Messages API or DB write path—is now the true definition of beautiful code. For young engineers, they argue the agent era raises the return to curiosity agent era: curiosity and problem selection matter far more than hand-writing syntax.",
+      "key_insights": [
+        "Delete clever abstractions when simple primitives win: Claude Code originally used a RAG vector DB for code search and dropped it for plain text files + grep; the simple, general tool beat the old-world abstraction.",
+        "Don't hard-code agent org charts: Pre-defined frontend/backend/PM/Git-expert agents were bitter-lessoned away—let the model dynamically create the agents a task needs.",
+        "Stop reading routine code, guard the choke points: Feature code can run at high autonomy without line-by-line human reading, while core platform choke points (APIs, DB writes, invariant checks) remain high-craft engineering boundaries.",
+        "Four-layer agent security: Never rely on model alignment alone—stack (1) good models, (2) real-time safety classifiers, (3) infrastructure sandboxes and network guardrails, and (4) real-time + offline session monitoring with kill switches.",
+        "Human-in-the-loop shifts to async triage: As agents run longer, engineers increasingly field targeted questions and approvals—not just from their own agents, but from teammates' agents—even asynchronously via voice notes or mobile pings.",
+        "Curiosity compounds fastest now: Because AI collapses the ramp from zero to productive across domains, curiosity and cross-disciplinary exploration have higher payoff than ever."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agentic-engineering",
+          "title": "Agentic Engineering",
+          "e": "🛠️"
+        },
+        {
+          "slug": "ai-programmer-replacement-debate",
+          "title": "AI programmer replacement debate",
+          "e": "🤖"
+        },
+        {
+          "slug": "bitter-lesson-agent-harnesses",
+          "title": "Bitter Lesson in Agent Harnesses"
+        },
+        {
+          "slug": "choke-point-invariant-architecture",
+          "title": "Choke-Point Invariant Architecture"
+        },
+        {
+          "slug": "four-layer-agent-defense-in-depth",
+          "title": "Four-Layer Agent Defense in Depth"
+        },
+        {
+          "slug": "harness-owned-agent-loop",
+          "title": "Harness-Owned Agent Loop",
+          "e": "🧭"
+        },
+        {
+          "slug": "one-tool-bash-agent",
+          "title": "One-Tool Bash Agent"
+        },
+        {
+          "slug": "return-to-curiosity-agent-era",
+          "title": "Return to Curiosity in the Agent Era"
+        },
+        {
+          "slug": "sub-agents-and-teams",
+          "title": "Sub-Agents and Agent Teams",
+          "e": "👥"
+        },
+        {
+          "slug": "unattended-agent-guardrail-stack",
+          "title": "Unattended Agent Guardrail Stack"
+        }
+      ],
+      "conceptCount": 10,
+      "added": "2026-12-21"
+    },
+    {
+      "slug": "wearables-nutrition-cutting-creatine-eric-trexler-doctor-mike",
+      "title": "Is Your Wearable Actually Doing Anything? | Eric Trexler",
+      "video_id": "FGACqW2VvFA",
+      "platform": "youtube",
+      "url": "https://youtu.be/FGACqW2VvFA",
+      "duration_min": 153,
+      "creator": "doctor-mike",
+      "updated": "2026-12-21",
+      "created": "2026-12-21",
+      "section": "performance",
+      "tags": [
+        "health",
+        "nutrition",
+        "wearables",
+        "cutting",
+        "creatine",
+        "supplements"
+      ],
+      "keywords": [
+        "health",
+        "nutrition",
+        "wearables",
+        "cutting",
+        "creatine",
+        "supplements",
+        "doctor mike",
+        "Calorie Availability and Processing",
+        "Creatine Brain Benefits",
+        "Creatine Monohydrate",
+        "Creatine Myths Debunked",
+        "Dual Intervention Point Model",
+        "Food pattern vs single-variable nutrition",
+        "NOVA Food Classification",
+        "Relative Energy Deficiency in Sport (RED-S)",
+        "Ultra-Processed Food Addiction",
+        "Wearable Energy Expenditure Limits"
+      ],
+      "summary": "doctor mike interviews sports-nutrition researcher eric trexler (PhD) for an evidence-based deep dive into wearables, food tracking, metabolic adaptation, cutting, supplements, ultraprocessed foods, and GLP-1s. On wearables, Trexler draws a sharp line: consumer devices are genuinely useful for step counts and heart rate, but fail at estimating calories burned—Bland-Altman validation studies show wide individual error bands and a systematic bias toward overcounting, to the point that his own Duke research group had to shut down and retool a multi-sensor wearable project.\n\nOn dieting and fat loss, Trexler recommends time-boxed, guided food tracking to build nutrition literacy (identifying calorie-dense traps and equitable protein swaps), except for people at high risk of disordered eating. He debunks the \"metabolic brick wall\" myth—pointing out that in classic extreme-dieting studies researchers actually had to *raise* calories to make subjects plateau—and explains John Speakman's dual intervention point model alongside relative energy deficiency in sport (RED-S), where severe chronic deficits downregulate immunity, bone turnover, injury healing, and sex hormones.\n\nFinally, Trexler cuts through supplement and nutrition hype: creatine monohydrate is cheap, safe, and modestly helpful for lifters, yet its effect is small enough that 3-year users often cannot feel it—making current social-media claims of life-changing cognitive miracles premature (though high-dose brain/concussion research is worth watching). For weight loss, adequate dietary protein is the only supplement-adjacent recommendation he backs; GLP-1 medications represent a genuine clinical game changer compared to decades of failed weight-loss pills; and \"ultraprocessed food\" is a blunt label that conflates hyper-palatable junk with genuinely healthy processed options.",
+      "key_insights": [
+        "Use wearables for steps and HR, not calorie burn: Commercial trackers systematically overcount energy expenditure with huge individual Bland-Altman error—never eat back \"calories burned.\"",
+        "Short-term food tracking builds a lasting skill: Guided tracking for a fixed window teaches portion reality, calorie density, and protein swaps (avoid or handle cautiously when disordered-eating risk is high).",
+        "No-blame troubleshooting beats guilt: Snacking and \"sampling\" quietly add calories; empathetic, blame-free troubleshooting fixes adherence far better than lecturing.",
+        "Weight regulation is an envelope, not a rigid point: Under Speakman's dual intervention point model, biology defends lower and upper boundaries while habits and environment set your weight inside the range.",
+        "Severe cuts cause RED-S, not impossible plateaus: Chronic low energy availability turns down immune defense, bone density, injury healing, and testosterone/libido (relative energy deficiency in sport).",
+        "Keep creatine expectations realistic: Cheap and safe with solid strength backing, but subtle—most lifters can't feel it, and dramatic cognitive claims outrun current evidence.",
+        "Judge ultraprocessed foods by nutrition, not the label alone: Processing technology often makes food hyper-palatable and easy to overeat, but can also produce convenient, healthy, high-protein foods."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "calorie-availability-processing",
+          "title": "Calorie Availability and Processing"
+        },
+        {
+          "slug": "creatine-brain-benefits",
+          "title": "Creatine Brain Benefits",
+          "e": "🧠"
+        },
+        {
+          "slug": "creatine-monohydrate",
+          "title": "Creatine Monohydrate",
+          "e": "🥇"
+        },
+        {
+          "slug": "creatine-myths-debunked",
+          "title": "Creatine Myths Debunked",
+          "e": "🧪"
+        },
+        {
+          "slug": "dual-intervention-point-model",
+          "title": "Dual Intervention Point Model"
+        },
+        {
+          "slug": "food-pattern-vs-single-variable-nutrition",
+          "title": "Food pattern vs single-variable nutrition",
+          "e": "🥗"
+        },
+        {
+          "slug": "nova-food-classification",
+          "title": "NOVA Food Classification",
+          "e": "🥫"
+        },
+        {
+          "slug": "relative-energy-deficiency-in-sport",
+          "title": "Relative Energy Deficiency in Sport (RED-S)"
+        },
+        {
+          "slug": "ultra-processed-food-addiction",
+          "title": "Ultra-Processed Food Addiction",
+          "e": "🍪"
+        },
+        {
+          "slug": "wearable-energy-expenditure-limits",
+          "title": "Wearable Energy Expenditure Limits"
+        }
+      ],
+      "conceptCount": 10,
+      "added": "2026-12-21"
     }
   ]
 }

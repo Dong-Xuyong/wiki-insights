@@ -1,0 +1,60 @@
+{
+  "slug": "wearables-nutrition-cutting-creatine-eric-trexler-doctor-mike",
+  "sections": [
+    {
+      "title": "Wearables & Food Tracking Reality",
+      "items": [
+        {
+          "e": "⌚",
+          "q": "What are fitness wearables actually good at—and where do they fail?",
+          "a": "Consumer wearables are reliable for **step counts and heart rate**, but fail at **calories burned**. Bland-Altman studies show huge individual error bands and a systematic bias toward **overcounting energy expenditure**."
+        },
+        {
+          "e": "📊",
+          "q": "When should you track your food intake, and when should you skip it?",
+          "a": "Guided tracking for a **fixed learning window** builds lasting skill in spotting calorie density and **equitable protein swaps**—but should be approached cautiously or avoided for anyone at **high risk of disordered eating**."
+        },
+        {
+          "e": "🤝",
+          "q": "How should you troubleshoot stalled fat loss from unlogged snacking?",
+          "a": "Remove **blame from the conversation** entirely. Treat hidden 'sampling' calories as a **collaborative troubleshooting puzzle**—find the leak, learn from it, and pivot without guilt."
+        }
+      ]
+    },
+    {
+      "title": "Cutting, Set Points & RED-S",
+      "items": [
+        {
+          "e": "📉",
+          "q": "How does the dual intervention point model replace rigid 'set point' theory?",
+          "a": "John Speakman's model says biology defends an **envelope between a lower and upper threshold**, not one fixed weight. **Habits and food environment** determine where you settle inside that range."
+        },
+        {
+          "e": "🧱",
+          "q": "Do extreme dieters really hit an unbreakable 'metabolic brick wall'?",
+          "a": "No—in classic severe-dieting studies often cited as plateaus, researchers actually had to **increase calorie intake** at the end to **force weight to stabilize** because subjects kept losing weight."
+        },
+        {
+          "e": "⚠️",
+          "q": "What actually goes wrong during prolonged severe energy deficits (RED-S)?",
+          "a": "Relative Energy Deficiency in Sport turns down expensive **anabolic and maintenance systems**, causing **impaired immunity, lower bone density, slower injury healing**, and drops in testosterone, libido, or menstrual function."
+        }
+      ]
+    },
+    {
+      "title": "Supplements, Creatine & Ultraprocessed Foods",
+      "items": [
+        {
+          "e": "💊",
+          "q": "Why does Eric Trexler push back on viral 'life-changing' creatine claims?",
+          "a": "Creatine is **cheap, safe, and modestly effective** for lifters, yet subtle enough that **3-year users often can't feel it**. High-dose brain and concussion studies are worth watching, but **not ready for miracle claims**."
+        },
+        {
+          "e": "🍔",
+          "q": "What is wrong with treating every 'ultraprocessed food' as equally harmful?",
+          "a": "Current definitions lump **hyper-palatable, easy-to-overeat junk** together with **convenient, healthy processed foods** like protein-fortified staples. Judge a food by its **dose, nutrition, and overeating risk**, not the label alone."
+        }
+      ]
+    }
+  ]
+}

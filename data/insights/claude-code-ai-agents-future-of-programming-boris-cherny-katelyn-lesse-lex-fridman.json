@@ -1,0 +1,60 @@
+{
+  "slug": "claude-code-ai-agents-future-of-programming-boris-cherny-katelyn-lesse-lex-fridman",
+  "sections": [
+    {
+      "title": "The Bitter Lesson & Harness Engineering",
+      "items": [
+        {
+          "e": "🗑️",
+          "q": "Why did the Claude Code team delete their RAG vector database for code search?",
+          "a": "They found that **plain text files and grep** outperformed their custom vector-DB retrieval pipeline. Every time Boris Cherny built an **elegant old-world abstraction** on top of the model, the simple general tool beat it."
+        },
+        {
+          "e": "🧩",
+          "q": "Why did static role-based agent teams fail in Claude Code?",
+          "a": "Hard-coded personas like frontend, backend, PM, or Git-expert agents were **bitter-lessoned away**. Instead of fixed org charts, it works better to let **Claude dynamically spawn the agents** a task needs in the moment."
+        },
+        {
+          "e": "📉",
+          "q": "What does Boris Cherny think happens to agent harnesses over the next few years?",
+          "a": "Even Claude Code's current harness may get **bitter-lessoned into a minimal API loop** as models absorb more capability. General methods that **leverage compute over hand-crafted scaffolding** keep winning."
+        }
+      ]
+    },
+    {
+      "title": "Writing 100% of Code & Choke Points",
+      "items": [
+        {
+          "e": "🤖",
+          "q": "How did Boris Cherny's daily coding workflow change once Claude wrote 100% of Claude Code?",
+          "a": "He **stopped reading routine code** about six months earlier and shifted to **multiplexing autonomous agent terminals**, handling targeted questions and approvals—even from teammates' Claudes."
+        },
+        {
+          "e": "🚪",
+          "q": "What counts as 'beautiful code' when AI writes all the implementation?",
+          "a": "According to Katelyn Lesse, beautiful code is an **architectural choke point**—a single guarded boundary (like the Messages API or one DB-write layer) that **enforces every invariant** so surrounding agent code can't break correctness."
+        },
+        {
+          "e": "🎙️",
+          "q": "How does Lex keep agents productive when completely offline?",
+          "a": "He records **offline voice prompts** on a wearable recorder while riding his motorcycle, letting them **sync, transcribe, and queue for Claude** once connectivity returns—creating space to think before executing."
+        }
+      ]
+    },
+    {
+      "title": "Agent Security & Career Leverage",
+      "items": [
+        {
+          "e": "🛡️",
+          "q": "What are Anthropic's four layers of defense-in-depth for autonomous agents?",
+          "a": "Stack four independent layers: (1) **aligned model behavior**, (2) **real-time safety classifiers**, (3) **sandboxed infrastructure and network guardrails**, and (4) **live plus offline monitoring with kill switches**."
+        },
+        {
+          "e": "🧭",
+          "q": "What career trait matters most for engineers in the agentic AI era?",
+          "a": "The **return to curiosity** has surged: because AI collapses the ramp from **zero to productive across disciplines**, broad curiosity and problem selection beat narrow syntax mastery."
+        }
+      ]
+    }
+  ]
+}
