@@ -1,0 +1,45 @@
+{
+  "slug": "how-anthropic-actually-uses-opus-5-6-nate-herk",
+  "sections": [
+    {
+      "title": "Prompting Opus 5.6",
+      "items": [
+        {
+          "e": "🎯",
+          "q": "What is Anthropic's #1 prompting rule for Opus 5.6?",
+          "a": "Give it the **goal and objective proof condition**, not step-by-step instructions—e.g. find why a page is slow, fix it, and **show before/after times**."
+        },
+        {
+          "e": "🖼️",
+          "q": "How should you communicate visual or UI goals?",
+          "a": "**Show, don't describe**: pass screenshots, sketches, photos, or PDFs. Even literally saying **\"make visuals look better\"** improved outputs in Anthropic's tests."
+        },
+        {
+          "e": "🎬",
+          "q": "How is animation shifting with newer coding agents?",
+          "a": "Agents write **code-rendered animations** instead of calling video generators—cheaper, higher control, and **precisely editable** piece by piece."
+        }
+      ]
+    },
+    {
+      "title": "Verification & model routing",
+      "items": [
+        {
+          "e": "🕵️",
+          "q": "How should you verify high-stakes agent work without burning tokens?",
+          "a": "Spawn a **fresh subagent** as a picky reviewer, **cap it at ~2 rounds max**, and ask **\"where is it still weak?\"** and **\"what couldn't you check?\"**"
+        },
+        {
+          "e": "🖱️",
+          "q": "When should you reach for computer use?",
+          "a": "Only when an app or site **has no API**. Watch the first few runs on new sites, then **turn the walkthrough into a reusable skill**."
+        },
+        {
+          "e": "⚡",
+          "q": "Where is Opus 5.6 weaker than alternatives?",
+          "a": "It **feels slower** because it verifies more, and Nate prefers other models for **copywriting, taste, strategy, and quick tasks** (route simple work to Sonnet 5.6)."
+        }
+      ]
+    }
+  ]
+}

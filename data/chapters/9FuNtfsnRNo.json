@@ -1,0 +1,42 @@
+{
+  "video_id": "9FuNtfsnRNo",
+  "chapters_source": "generated",
+  "chapters": [
+    {
+      "start_seconds": 0,
+      "title": "Ultimate Personal Assistant Overview"
+    },
+    {
+      "start_seconds": 147,
+      "title": "Email Reply Demo Workflow"
+    },
+    {
+      "start_seconds": 309,
+      "title": "HTML Report Output Demo"
+    },
+    {
+      "start_seconds": 457,
+      "title": "Web Search Via Text Input"
+    },
+    {
+      "start_seconds": 609,
+      "title": "Passing Queries To Email Agent"
+    },
+    {
+      "start_seconds": 777,
+      "title": "Inspecting Execution Run Logs"
+    },
+    {
+      "start_seconds": 941,
+      "title": "Reusable AI Node Framework"
+    },
+    {
+      "start_seconds": 1106,
+      "title": "Fetching Recent Email Message IDs"
+    },
+    {
+      "start_seconds": 1264,
+      "title": "Telegram Trigger Live Update Demo"
+    }
+  ]
+}

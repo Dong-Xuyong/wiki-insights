@@ -1,0 +1,42 @@
+{
+  "video_id": "4dgCIiKzS8Q",
+  "chapters_source": "youtube",
+  "chapters": [
+    {
+      "start_seconds": 0,
+      "title": "My First Impressions of Opus 5.6"
+    },
+    {
+      "start_seconds": 99,
+      "title": "Opus 5.5 vs. 5.6 Visual Tests"
+    },
+    {
+      "start_seconds": 184,
+      "title": "Give Claude a Measurable Goal"
+    },
+    {
+      "start_seconds": 250,
+      "title": "Screenshots, Sketches, and PDFs"
+    },
+    {
+      "start_seconds": 334,
+      "title": "The Four-Word Visual Prompt"
+    },
+    {
+      "start_seconds": 407,
+      "title": "Animation and the Glaido Demo"
+    },
+    {
+      "start_seconds": 448,
+      "title": "When to Use Computer Control"
+    },
+    {
+      "start_seconds": 553,
+      "title": "What I'd Change in CLAUDE.md"
+    },
+    {
+      "start_seconds": 629,
+      "title": "Which Model I'd Use"
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+{
+ "video_id": "04MpTEsSTHE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introducing Rattle"
+  },
+  {
+   "start_seconds": 45,
+   "title": "The need for verification"
+  },
+  {
+   "start_seconds": 95,
+   "title": "Why Anthropic built Rattle"
+  },
+  {
+   "start_seconds": 133,
+   "title": "How Rattle works"
+  },
+  {
+   "start_seconds": 190,
+   "title": "AI-driven formal proofs"
+  },
+  {
+   "start_seconds": 227,
+   "title": "Risks and limitations"
+  },
+  {
+   "start_seconds": 267,
+   "title": "AI code review tools"
+  }
+ ]
+}
