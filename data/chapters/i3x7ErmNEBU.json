@@ -1,0 +1,30 @@
+{
+ "video_id": "i3x7ErmNEBU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "The Challenge"
+  },
+  {
+   "start_seconds": 151,
+   "title": "Inference Basics"
+  },
+  {
+   "start_seconds": 320,
+   "title": "Memory Bottlenecks"
+  },
+  {
+   "start_seconds": 484,
+   "title": "Custom Inference Engine"
+  },
+  {
+   "start_seconds": 640,
+   "title": "GPU Optimization"
+  },
+  {
+   "start_seconds": 805,
+   "title": "Results and Limitations"
+  }
+ ]
+}

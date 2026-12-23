@@ -1,0 +1,42 @@
+{
+ "video_id": "eRS3CmvrOvA",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Skill #1"
+  },
+  {
+   "start_seconds": 177,
+   "title": "Skill #2"
+  },
+  {
+   "start_seconds": 277,
+   "title": "Skill #3"
+  },
+  {
+   "start_seconds": 377,
+   "title": "Skill #4"
+  },
+  {
+   "start_seconds": 486,
+   "title": "Skill #5"
+  },
+  {
+   "start_seconds": 584,
+   "title": "Skill #6"
+  },
+  {
+   "start_seconds": 712,
+   "title": "Bonus"
+  },
+  {
+   "start_seconds": 745,
+   "title": "How to Sell These Skills"
+  }
+ ]
+}

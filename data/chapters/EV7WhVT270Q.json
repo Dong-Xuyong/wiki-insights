@@ -1,0 +1,110 @@
+{
+ "video_id": "EV7WhVT270Q",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 117,
+   "title": "China vs US: Who wins the AI race?"
+  },
+  {
+   "start_seconds": 638,
+   "title": "ChatGPT vs Claude vs Gemini vs Grok: Who is winning?"
+  },
+  {
+   "start_seconds": 1298,
+   "title": "Best AI for coding"
+  },
+  {
+   "start_seconds": 1709,
+   "title": "Open Source vs Closed Source LLMs"
+  },
+  {
+   "start_seconds": 2408,
+   "title": "Transformers: Evolution of LLMs since 2019"
+  },
+  {
+   "start_seconds": 2885,
+   "title": "AI Scaling Laws: Are they dead or still holding?"
+  },
+  {
+   "start_seconds": 3852,
+   "title": "How AI is trained: Pre-training, Mid-training, and Post-training"
+  },
+  {
+   "start_seconds": 5838,
+   "title": "Post-training explained: Exciting new research directions in LLMs"
+  },
+  {
+   "start_seconds": 7091,
+   "title": "Advice for beginners on how to get into AI development & research"
+  },
+  {
+   "start_seconds": 8463,
+   "title": "Work culture in AI (72+ hour weeks)"
+  },
+  {
+   "start_seconds": 8689,
+   "title": "Silicon Valley bubble"
+  },
+  {
+   "start_seconds": 8926,
+   "title": "Text diffusion models and other new research directions"
+  },
+  {
+   "start_seconds": 9268,
+   "title": "Tool use"
+  },
+  {
+   "start_seconds": 9524,
+   "title": "Continual learning"
+  },
+  {
+   "start_seconds": 9846,
+   "title": "Long context"
+  },
+  {
+   "start_seconds": 10221,
+   "title": "Robotics"
+  },
+  {
+   "start_seconds": 10771,
+   "title": "Timeline to AGI"
+  },
+  {
+   "start_seconds": 11207,
+   "title": "Will AI replace programmers?"
+  },
+  {
+   "start_seconds": 12318,
+   "title": "Is the dream of AGI dying?"
+  },
+  {
+   "start_seconds": 12727,
+   "title": "How AI will make money?"
+  },
+  {
+   "start_seconds": 12989,
+   "title": "Big acquisitions in 2026"
+  },
+  {
+   "start_seconds": 13261,
+   "title": "Future of OpenAI, Anthropic, Google DeepMind, xAI, Meta"
+  },
+  {
+   "start_seconds": 14015,
+   "title": "Manhattan Project for AI"
+  },
+  {
+   "start_seconds": 14410,
+   "title": "Future of NVIDIA, GPUs, and AI compute clusters"
+  },
+  {
+   "start_seconds": 14895,
+   "title": "Future of human civilization"
+  }
+ ]
+}

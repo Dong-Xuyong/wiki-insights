@@ -1,0 +1,50 @@
+{
+  "slug": "opus-sonnet-5-6-naughty-list-fireship",
+  "sections": [
+    {
+      "title": "Opus 5.6 & Sonnet 5.6 release",
+      "items": [
+        {
+          "e": "🚀",
+          "q": "How do Opus 5.6 and Sonnet 5.6 stand out?",
+          "a": "Opus 5.6 hits **57.6% on Frontier Code** (beating Gemini 4 Neon at 46% and Astra at 44%) and can run **24 hours per prompt**; Sonnet 5.6 costs **half as much** and beats Opus 5.5."
+        },
+        {
+          "e": "🖥️",
+          "q": "What agentic demos improved sharply over Opus 5.5?",
+          "a": "Building a **browser-tab Linux desktop** in 10 minutes (3/5 vs 0/5) and solving mouse-and-keyboard **jigsaw puzzles** in ~15 minutes (5/5 vs giving up)."
+        }
+      ]
+    },
+    {
+      "title": "The refusal list & backlash",
+      "items": [
+        {
+          "e": "🚫",
+          "q": "What did Opus 5.6 start blocking or downgrading by default?",
+          "a": "Malware analysis, reverse engineering, pen testing, bioweapon-adjacent bio, **cryptography/number theory** (routed to 5.5), and **LLM pre-training** topics."
+        },
+        {
+          "e": "⚖️",
+          "q": "Why did the restriction policy spark massive developer outrage?",
+          "a": "Anthropic disclosed its **internal models lack these limits**; critics called it power concentration, spawning **15k-star MIT + No Claude** and mass unsub rallies."
+        }
+      ]
+    },
+    {
+      "title": "Self-critiquing agent builds",
+      "items": [
+        {
+          "e": "🐴",
+          "q": "How did Opus 5.6 ace the 3JS horse build in 20 minutes?",
+          "a": "Using a **render-critique loop**: it sculpted via signed distance fields (134k vertices, 39 bones, 10k hairs) and took **screenshots mid-run** to catch and fix defects itself."
+        },
+        {
+          "e": "🔍",
+          "q": "What bugs did visual self-critique catch automatically?",
+          "a": "Rear-leg **shock absorbers**, a hamstring bulge, a see-through mouth, a bad grazing neck pose, and a **negative frame-delta bug** on mobile."
+        }
+      ]
+    }
+  ]
+}

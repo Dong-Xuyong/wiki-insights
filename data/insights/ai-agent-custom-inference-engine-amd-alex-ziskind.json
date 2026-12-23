@@ -1,0 +1,45 @@
+{
+  "slug": "ai-agent-custom-inference-engine-amd-alex-ziskind",
+  "sections": [
+    {
+      "title": "The memory bandwidth wall",
+      "items": [
+        {
+          "e": "🧱",
+          "q": "Why couldn't custom GPU code alone beat llama.cpp on decode speed?",
+          "a": "Each generated token reads the **entire weight file** from memory; Strix Halo hit **88% of 243 GB/s** bandwidth, capping every non-drafting engine equally."
+        },
+        {
+          "e": "📉",
+          "q": "How do custom engines break past the raw tok/s ceiling?",
+          "a": "Two levers: **fewer bits per weight** (~4-bit vs 6/8-bit mixes) and **speculative drafting** so one model read verifies multiple guessed tokens."
+        },
+        {
+          "e": "⚡",
+          "q": "What happened on the AMD R9700 with drafting turned off vs on?",
+          "a": "Drafting off: **33–37 tok/s** across every engine; drafting on: llama.cpp hit **86 tok/s** and the custom C++ engine climbed to **241 tok/s** (2.0–2.8x faster on 4/5 prompts)."
+        }
+      ]
+    },
+    {
+      "title": "Agentic kernel optimization",
+      "items": [
+        {
+          "e": "🧪",
+          "q": "How did testing avoid wasted work during optimization?",
+          "a": "A quick check rejected the agent's first idea (**repacking weights**) before building it, steering focus to the real **GPU kernel wait** bottleneck."
+        },
+        {
+          "e": "⏩",
+          "q": "What exact kernel fix unlocked 241 tok/s over 189 tok/s?",
+          "a": "**Prefetching 8 steps ahead** instead of waiting on demand cut the cost of verifying 15 draft guesses from **1.5 to 1.2 model reads** without changing math."
+        },
+        {
+          "e": "⚖️",
+          "q": "Where did the custom single-card engine still fall behind?",
+          "a": "Quality matched llama.cpp (~1% encyclopedia, ~3% code loss vs 8-bit), but it trailed the vLLM fork on **prompt prefill (2x slower)** and **concurrency (1 chat vs 8)**."
+        }
+      ]
+    }
+  ]
+}

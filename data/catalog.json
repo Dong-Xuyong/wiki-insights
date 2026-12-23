@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 644,
-  "insightsCount": 631,
-  "conceptCount": 4048,
+  "videoCount": 648,
+  "insightsCount": 635,
+  "conceptCount": 4063,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 180,
+    "agents": 181,
     "systems": 37,
     "build": 76,
     "human": 30,
     "performance": 75,
     "mind": 54,
-    "relationships": 76,
-    "other": 108
+    "relationships": 77,
+    "other": 110
   },
   "videos": [
     {
@@ -49269,6 +49269,245 @@
       ],
       "conceptCount": 3,
       "added": "2026-12-22"
+    },
+    {
+      "slug": "ai-agent-custom-inference-engine-amd-alex-ziskind",
+      "title": "I Asked AI to Make Itself Run Twice as Fast",
+      "video_id": "i3x7ErmNEBU",
+      "platform": "youtube",
+      "url": "https://youtu.be/i3x7ErmNEBU",
+      "duration_min": 16,
+      "creator": "alex-ziskind",
+      "updated": "2026-12-23",
+      "created": "2026-12-23",
+      "section": "other",
+      "tags": [
+        "local-ai",
+        "llm-inference",
+        "agents",
+        "amd",
+        "benchmarks"
+      ],
+      "keywords": [
+        "local-ai",
+        "llm-inference",
+        "agents",
+        "amd",
+        "benchmarks",
+        "local ai",
+        "llm inference",
+        "alex ziskind",
+        "Kernel Prefetch Verification Cost",
+        "Layer-Aware Dynamic Quantization",
+        "Speculative Decoding Memory Wall"
+      ],
+      "summary": "alex ziskind tasks an AI coding agent with one concrete engineering goal: beat llama.cpp by 2x on AMD hardware (Strix Halo and Radeon R9700, 32 GB VRAM) despite not being a GPU kernel developer himself. Starting from first principles, he distinguishes prompt reading (prefill) from token generation (decode), where every generated token reads nearly the entire quantized weight file through the GPU's memory pipe.\n\nOn Strix Halo (243 GB/s measured memory bandwidth), the agent wrote custom TinyGrad GPU code that beat llama.cpp on prompt reading by 1.3–1.5x, yet hit a hard decode ceiling (~214 GB/s read, 88% of physical bandwidth). Investigating Halogen (42.5 tok/s vs llama.cpp's 26.6 tok/s) revealed the two real levers: fewer bits per weight (~4-bit vs 6/8-bit mixes) and speculative decoding (drafting)—having a smaller model guess multiple tokens and letting the main model verify them in one pass.\n\nSwitching to the R9700 (640 GB/s bandwidth, 27B model quantized from 56 GB to ~14 GB 4-bit), plain llama.cpp jumped from 36 tok/s (drafting off) to 86 tok/s (drafting on). Alex then had his agent build a standalone C++ inference engine from raw Hugging Face weights (no TinyGrad, no llama.cpp): it hit 126 tok/s, jumped to 189 tok/s after swapping in Inco AI's open-source DFlash 2 block drafter (matching Luchibox's 184 and a vLLM fork's 176), and finally reached 241 tok/s (2.0–2.8x llama.cpp's best on 4/5 prompts) after a cheap pre-test rejected the agent's wrong first idea (repacking weights) and exposed a synchronous GPU kernel wait fixed by prefetching 8 steps ahead.",
+      "key_insights": [
+        "speculative decoding memory wall: With drafting off, *every* engine on R9700 writes 33–37 tok/s—memory bandwidth caps decode. The 2–2.8x speedups come from verifying multiple drafted tokens per weight read, not magical kernel math.",
+        "kernel prefetch verification cost: Changing the GPU kernel from waiting on demand to prefetching 8 steps ahead lowered the cost of verifying 15 draft guesses from 1.5 to 1.2 model reads, jumping code generation from 189 to 241 tok/s.",
+        "Test hypotheses cheaply before rebuilding: The agent wanted to design a new weight packing format; a quick test proved it wouldn't help, redirecting effort to the real kernel bottleneck.",
+        "Speed vs quality and limits: Against an 8-bit baseline, the custom 4-bit file lost ~1% prediction quality on encyclopedia text and ~3% on code (matching llama.cpp, better than the vLLM fork's 6–9%), but trails the vLLM fork on prefill speed (2x slower) and concurrency (1 chat vs 8)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "kernel-prefetch-verification-cost",
+          "title": "Kernel Prefetch Verification Cost"
+        },
+        {
+          "slug": "layer-aware-dynamic-quantization",
+          "title": "Layer-Aware Dynamic Quantization"
+        },
+        {
+          "slug": "speculative-decoding-memory-wall",
+          "title": "Speculative Decoding Memory Wall"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-23"
+    },
+    {
+      "slug": "jre-2600-matt-mccusker",
+      "title": "Joe Rogan Experience #2600 - Matt McCusker",
+      "video_id": "PRnW9EGr7Rk",
+      "platform": "youtube",
+      "url": "https://youtu.be/PRnW9EGr7Rk",
+      "duration_min": 167,
+      "creator": "joe-rogan",
+      "updated": "2026-12-23",
+      "created": "2026-12-23",
+      "section": "other",
+      "tags": [
+        "comedy",
+        "culture",
+        "always-ingest"
+      ],
+      "keywords": [
+        "comedy",
+        "culture",
+        "always-ingest",
+        "always ingest",
+        "joe rogan"
+      ],
+      "summary": "joe rogan sits down with comedian and *Matt and Shane's Secret Podcast* co-host matt mccusker for a loose, 167-minute comedy and culture hang. Topics jump rapidly from the horror movie *Weapons* and grim polar expedition survival stories to crocodile attacks on whitewater kayakers and outrage-driven \"economy of clicks\" media.\n\nThe middle stretches into Jim Morrison lore, reading through the federal executive order moving marijuana toward Schedule III medical rescheduling, aging athletes and freak sports injuries, and historical trivia (the \"big wig\" syphilis etymology and colonial ice houses before refrigeration). The episode wraps on combat sports and Mark Zuckerberg's MMA training. Ingested under the standing always-ingest rule for Joe Rogan; true goal score is 1 (entertainment/hangout, off Dong's goals).",
+      "key_insights": [
+        "Always-ingest episode (score 1): unscripted comedy and pop-culture conversation with no structured protocol for Dong's 8 goals.",
+        "Main threads: *Weapons*, survival history, click-economy media cynicism, Schedule III marijuana rescheduling news, sports injuries, historical trivia, and combat sports."
+      ],
+      "has_insights": true,
+      "concepts": [],
+      "conceptCount": 0,
+      "added": "2026-12-23"
+    },
+    {
+      "slug": "opus-sonnet-5-6-naughty-list-fireship",
+      "title": "Anthropic's best model now comes with a very long naughty list...",
+      "video_id": "aPqG5OIbiJo",
+      "platform": "youtube",
+      "url": "https://youtu.be/aPqG5OIbiJo",
+      "duration_min": 6,
+      "creator": "fireship",
+      "updated": "2026-12-23",
+      "created": "2026-12-23",
+      "section": "agents",
+      "tags": [
+        "anthropic",
+        "claude-code",
+        "agents",
+        "ai-safety",
+        "coding"
+      ],
+      "keywords": [
+        "anthropic",
+        "claude-code",
+        "agents",
+        "ai-safety",
+        "coding",
+        "claude code",
+        "ai safety",
+        "fireship",
+        "Agent Verification",
+        "Asymmetric Agent Guardrails",
+        "Asymmetric Model Capability Lock-in",
+        "Render-Critique Agent Loop"
+      ],
+      "summary": "fireship's Code Report covers anthropic's release of Opus 5.6 and Sonnet 5.6 (December 2026), right after Anthropic's $81B IPO and NASDAQ-100 inclusion. Opus 5.6 reportedly runs up to 24 hours from a single prompt, scores 57.6% on Frontier Code (ahead of Gemini 4 Neon at 46% and Astra at 44%), builds a browser-tab Linux desktop within 10 minutes on 3/5 runs, and finishes mouse-and-keyboard jigsaw puzzles 5/5 times. Sonnet 5.6 costs half as much as Opus, beats Opus 5.5 on coding, and becomes the free-tier default.\n\nThe video centers on the sharp developer backlash over Opus 5.6's expanded refusal list: default blocks on malware analysis, reverse engineering, and penetration testing (outside the approved Anthropic Cyber Program), biology work touching bioweapon risks, routing most cryptography/number theory/quantum questions back to 5.5, and blocking LLM pre-training topics (training data, tokenizers, architectures, optimizers, scaling). Because Anthropic's blog post notes its internal models lack these restrictions, critics—including Hugging Face's Clem Delangue, Tim Sweeney, and a Transformer co-author—argued the policy concentrates power rather than improving safety. Developers launched unsubscription rallies, pushed an MIT + No Claude license past 15,000 stars, and made a PR deleting Anthropic's new 13M-line language repo the most-reacted PR in GitHub history.\n\nTesting Opus 5.6 in claude code on his horse-benchmark prompt (Thoroughbench), Jeff highlights a practical agent pattern: render critique agent loop. Opus 5.6 built a 134,000-vertex, 39-bone, 10,000-hair 3JS horse in ~20 minutes (under half Fable 5.2's time), taking screenshots throughout to catch and fix rear-leg defects, a hamstring bulge, a see-through mouth, a bad grazing pose, and a mobile negative-delta bug before finishing.",
+      "key_insights": [
+        "Opus 5.6 sets new marks (57.6% Frontier Code; 8.7 Thoroughbench) while Sonnet 5.6 halves cost and beats Opus 5.5 on code.",
+        "asymmetric model capability lockin: Restricting external users on pre-training, cryptography, and cyber defense while running unrestricted models internally triggers severe developer backlash and open-source ecosystem pushback (MIT + No Claude).",
+        "render critique agent loop: Visually inspecting rendered screenshots mid-run let Opus 5.6 catch anatomical and animation bugs that green code generation alone misses.",
+        "Verification remains the bottleneck: even CI-green agent PRs benefit from independent runtime/browser sandbox checks before human review (CodeRabbit Verify sponsor example)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-verification",
+          "title": "Agent Verification",
+          "e": "✅"
+        },
+        {
+          "slug": "asymmetric-agent-guardrails",
+          "title": "Asymmetric Agent Guardrails"
+        },
+        {
+          "slug": "asymmetric-model-capability-lockin",
+          "title": "Asymmetric Model Capability Lock-in"
+        },
+        {
+          "slug": "render-critique-agent-loop",
+          "title": "Render-Critique Agent Loop"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-23"
+    },
+    {
+      "slug": "why-smart-people-ramble-vinh-giang-vanessa-van-edwards",
+      "title": "Why Smart People Ramble + Our Communication Hot Takes! ft. @askvinh!",
+      "video_id": "tXySk3eNFpg",
+      "platform": "youtube",
+      "url": "https://youtu.be/tXySk3eNFpg",
+      "duration_min": 33,
+      "creator": "vanessa-van-edwards",
+      "updated": "2026-12-23",
+      "created": "2026-12-23",
+      "section": "relationships",
+      "tags": [
+        "public-speaking",
+        "communication",
+        "vocal-delivery",
+        "body-language",
+        "conversation"
+      ],
+      "keywords": [
+        "public-speaking",
+        "communication",
+        "vocal-delivery",
+        "body-language",
+        "conversation",
+        "public speaking",
+        "vocal delivery",
+        "body language",
+        "vanessa van edwards",
+        "Facial Expressions Voice",
+        "Four Vocal Archetypes",
+        "Over-Articulation",
+        "Pause for Contribution",
+        "Peak-End Conversation Exit",
+        "Pen-in-Mouth Articulator Drill",
+        "Table Read Improv Rehearsal",
+        "Warmth-Competence Switching"
+      ],
+      "summary": "vanessa van edwards hosts vinh giang for a rapid-fire Q&A and hot-takes debate covering the communication problems they get asked most often. To end conversations gracefully without fizzling, Vanessa teaches a peak-end exit formula: reference something in the other person's future, then add a compliment or neutral action step. Vinh pairs that with reflecting back a detail they mentioned plus a time constraint.\n\nOn reading people and facial expression, Vanessa highlights the emotional feedback hypothesis and looking for missing Duchenne markers (crow's feet for genuine happiness, pulled-down brows for anger, widened eyes for fear), plus starting facial-expression practice with just the eyebrows. Vinh shares his multilingual background (Teochew Chinese, Vietnamese, English) to explain why mouth mechanics drive perceived competence, giving a concrete speech pathologist articulator drill: read aloud with exaggerated mouth movements for 5 minutes three times a day, then add a pen in the mouth like resistance weights.\n\nFor clarity and executive presence, Vinh introduces four vocal archetypes—Motivator, Educator, Coach, and Friend—each dialed from 1 to 10 so shifts stay invisible and natural rather than abrupt. To stop rambling (the \"curse of smart people\" who know too much to edit themselves), he revisits the 3-2-1 framework (choose *one* of: 3 steps, 2 types, or 1 thing—never all three) and leading with the headline so senior leaders pull for detail. The pair closes with a spirited debate on rehearsal: Vanessa advocates heavy rehearsal (2 hours per stage minute) to prevent blanking out, while Vinh warns bad rehearsal kills genuine emotion—reconciled by 10 high-effort table reads followed by improv rehearsal.",
+      "key_insights": [
+        "peak end conversation exit: People remember the peak moment and the end; exit with a future mention plus a compliment or neutral action step (or reflect back + time constraint).",
+        "pen in mouth articulator drill: Non-native mouth habits muddy English clarity (e.g., \"three\" as \"free\"); exaggerate mouth movements 5 min × 3/day and level up with a pen between the teeth.",
+        "four vocal archetypes: Professional communicators shift smoothly across Motivator (inspire), Educator (explain slower), Coach (direct/challenge), and Friend (conversational), each scaled 1–10.",
+        "Lead with the headline + 3-2-1: Smart people ramble because deep knowledge resists compression; answer \"how is it going?\" with one crisp metric and let listeners pull for process, or use 3 steps *or* 2 types *or* 1 thing.",
+        "Warmth via shared goals: You do not need to be friendly or instantly liked to collaborate effectively; align on a shared goal instead.",
+        "table read improv rehearsal: Reading notes flatly trains flat delivery; do 10 high-effort table reads for retention, then improv passes so genuine emotion survives on stage.",
+        "Start facial expression training with the eyebrows (up = interest/excitement, down = confusion/anger), one expression at a time."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "facial-expressions-voice",
+          "title": "Facial Expressions Voice",
+          "e": "😊"
+        },
+        {
+          "slug": "four-vocal-archetypes",
+          "title": "Four Vocal Archetypes"
+        },
+        {
+          "slug": "over-articulation",
+          "title": "Over-Articulation",
+          "e": "👄"
+        },
+        {
+          "slug": "pause-for-contribution",
+          "title": "Pause for Contribution"
+        },
+        {
+          "slug": "peak-end-conversation-exit",
+          "title": "Peak-End Conversation Exit"
+        },
+        {
+          "slug": "pen-in-mouth-articulator-drill",
+          "title": "Pen-in-Mouth Articulator Drill"
+        },
+        {
+          "slug": "table-read-improv-rehearsal",
+          "title": "Table Read Improv Rehearsal"
+        },
+        {
+          "slug": "warmth-competence-switching",
+          "title": "Warmth-Competence Switching",
+          "e": "🔄"
+        }
+      ],
+      "conceptCount": 8,
+      "added": "2026-12-23"
     }
   ]
 }

@@ -1,0 +1,34 @@
+{
+ "video_id": "aPqG5OIbiJo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introducing Opus 5.6"
+  },
+  {
+   "start_seconds": 42,
+   "title": "Performance and demos"
+  },
+  {
+   "start_seconds": 82,
+   "title": "New safety safeguards"
+  },
+  {
+   "start_seconds": 152,
+   "title": "Community backlash"
+  },
+  {
+   "start_seconds": 214,
+   "title": "Building the Terminal horse"
+  },
+  {
+   "start_seconds": 306,
+   "title": "Terminal debut"
+  },
+  {
+   "start_seconds": 325,
+   "title": "Automated testing with Verify"
+  }
+ ]
+}
