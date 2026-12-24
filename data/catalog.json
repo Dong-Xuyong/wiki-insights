@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 648,
-  "insightsCount": 635,
-  "conceptCount": 4063,
+  "videoCount": 651,
+  "insightsCount": 638,
+  "conceptCount": 4074,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 181,
+    "agents": 182,
     "systems": 37,
     "build": 76,
     "human": 30,
     "performance": 75,
     "mind": 54,
-    "relationships": 77,
-    "other": 110
+    "relationships": 78,
+    "other": 111
   },
   "videos": [
     {
@@ -49508,6 +49508,179 @@
       ],
       "conceptCount": 8,
       "added": "2026-12-23"
+    },
+    {
+      "slug": "jre-mma-show-191-protect-ya-neck",
+      "title": "JRE MMA Show #191 - Protect Ya Neck",
+      "video_id": "3L9i7vaTkdM",
+      "platform": "youtube",
+      "url": "https://youtu.be/3L9i7vaTkdM",
+      "duration_min": 190,
+      "creator": "joe-rogan",
+      "updated": "2026-12-24",
+      "created": "2026-12-24",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "mma",
+        "comedy"
+      ],
+      "keywords": [
+        "podcast",
+        "mma",
+        "comedy",
+        "joe rogan",
+        "Combat as Problem Solving"
+      ],
+      "summary": "joe rogan hosts a 190-minute MMA roundtable with john rallo (owner of Shogun Fights and head coach of Ground Control MMA), matt serra (UFC Hall of Famer and *UFC Unfiltered* co-host), and din thomas (retired fighter and MMA analyst). The conversation opens with Aljamain Sterling's groin injury during grappling competition and its impact on his UFC title window.\n\nAcross the episode the group moves loosely through UFC matchmaking, injury/pull-out fairness (comparing MRI proof vs promotional punishment), jiu-jitsu's evolution (including UFC BJJ), heavyweight stamina (Ciryl Gane's later rounds), steel cups and grappling leverage rules, and wide-ranging tangents including Florida Everglades gators, movies (*Edge of Tomorrow*), historical anecdotes, and road comedy stories.",
+      "key_insights": [
+        "Always-ingest Joe Rogan MMA episode; largely casual fight commentary and off-topic banter with no structured framework targeting Dong's 8 goals.",
+        "Guests argue fighters with documented medical/MRI injuries shouldn't be penalized in title-shot matchmaking.",
+        "Discussion of rule mechanics including steel cups in UFC/grappling (extra hip leverage on armbars) and evolving jiu-jitsu formats."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "combat-as-problem-solving",
+          "title": "Combat as Problem Solving"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "master-storytelling-full-guide-simon-squibb",
+      "title": "Master Storytelling And Your Entire Life Will Transform (Full Guide)",
+      "video_id": "3KMsbMLcqb0",
+      "platform": "youtube",
+      "url": "https://youtu.be/3KMsbMLcqb0",
+      "duration_min": 38,
+      "creator": "simon-squibb",
+      "updated": "2026-12-24",
+      "created": "2026-12-24",
+      "section": "relationships",
+      "tags": [
+        "storytelling",
+        "speaking",
+        "communication",
+        "entrepreneurship"
+      ],
+      "keywords": [
+        "storytelling",
+        "speaking",
+        "communication",
+        "entrepreneurship",
+        "simon squibb",
+        "Dialogue in Storytelling",
+        "Doom Loop to Dream Loop",
+        "Five Speaking Traps",
+        "Four Self-Sabotage Word Categories",
+        "Pain, Proof, Truth, Passion Framework"
+      ],
+      "summary": "simon squibb lays out a comprehensive guide to storytelling for pitching, leadership, and personal confidence. He opens with the neuroscience argument: effective storytelling triggers neural coupling (the listener's brain mirrors the storyteller's) and releases oxytocin, which builds trust. Rather than having a \"confidence problem\" or a \"boring life,\" most people have a story problem—starting with the self-limiting stories they repeat to themselves.\n\nInternally, Simon teaches converting a doom loop to dream loop by changing your language (\"I am shy\", \"I don't have time\", \"I'm not good with people\") and defaulting to saying yes to opportunities that create luck. Externally, he gives a classic narrative arc (start high → what took it away → bring listeners along the rebuild), shows how to leverage other people's authentic stories if you don't feel yours fits yet, and introduces his pain proof truth passion framework for pitching any business or idea.\n\nFor delivery and hooks, he breaks down why \"What's your dream?\" outperforms narrow questions like \"What would you do if you started a business?\" (500M+ views), gives a 60-second recording exercise (say it out loud → time under 60s → record and listen back → tell one person this week), and lists four self sabotage word categories to delete from your vocabulary: doubt, delay, shrinking, and hiding.",
+      "key_insights": [
+        "Saying \"no\" out of shyness shrinks your luck surface area; change identity language first (\"I am able to talk in all situations\") to shift from a doom loop to dream loop.",
+        "Replace \"I don't have time\" with \"there's an opportunity—I'll find the time to make it happen.\"",
+        "Classic story arc: start high (what was good) → the disruption (what took it away) → the journey (bring listeners along what you built or learned).",
+        "Use the pain proof truth passion framework to pitch any project or venture authentically, even small everyday problems.",
+        "Practice drill: say your story out loud, keep it under 60 seconds, record and listen back, then tell it to one real person this week.",
+        "Delete four self sabotage word categories: doubt (maybe, hopefully, might, kind of), delay (I'm thinking about it), shrinking (just a bit, I'm not an expert), and hiding (it's a secret)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "dialogue-in-storytelling",
+          "title": "Dialogue in Storytelling",
+          "e": "🎭"
+        },
+        {
+          "slug": "doom-loop-to-dream-loop",
+          "title": "Doom Loop to Dream Loop"
+        },
+        {
+          "slug": "five-speaking-traps",
+          "title": "Five Speaking Traps",
+          "e": "🪤"
+        },
+        {
+          "slug": "four-self-sabotage-word-categories",
+          "title": "Four Self-Sabotage Word Categories"
+        },
+        {
+          "slug": "pain-proof-truth-passion-framework",
+          "title": "Pain, Proof, Truth, Passion Framework"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-24"
+    },
+    {
+      "slug": "stop-building-claude-skills-run-skill-loops-nate-herk",
+      "title": "Stop Building Claude Skills. Run Skill Loops Instead.",
+      "video_id": "79WJ0YNDY6E",
+      "platform": "youtube",
+      "url": "https://youtu.be/79WJ0YNDY6E",
+      "duration_min": 12,
+      "creator": "nate-herk",
+      "updated": "2026-12-24",
+      "created": "2026-12-24",
+      "section": "agents",
+      "tags": [
+        "claude-code",
+        "agents",
+        "evals",
+        "skills",
+        "automation"
+      ],
+      "keywords": [
+        "claude-code",
+        "agents",
+        "evals",
+        "skills",
+        "automation",
+        "claude code",
+        "nate herk",
+        "Agent as Judge",
+        "Claude Code Skills",
+        "Human-Calibrated Skill Judge",
+        "Sandboxed Skill Copy Iteration",
+        "Skill Optimization Loop"
+      ],
+      "summary": "nate herk introduces the Skill Loop—an automated self-optimization workflow inspired by a conversation with Felix from Anthropic about being more ambitious with AI agents. Instead of manually tweaking a skill after every run, an agent runs the skill, logs wall-clock time, action count, and dollar cost, inspects every action in the trace to spot waste, creates an isolated test copy (never modifying the live production skill), re-runs the copy, and scores outputs with blind judges in a loop until the skill is faster and cheaper without losing quality.\n\nAcross six production skills (including his AIS carousel researcher, reel editing, and YouTube workflows), Nate reports total runtime dropping from 92 minutes to 49 minutes and cost falling from nearly $20 to $8.90 while quality scores stayed flat or rose (e.g., 14m→8m and $4→$2 with 7.4→8 quality; 33m→16m and 68→48 actions with 7.5→8.3; 35m→20m and $7→$2 with 7.5→8).\n\nNate ends with a critical caveat: for subjective skills (carousels, editing, resource guides), don't blindly trust an agent saying it improved itself. You need a human-calibrated LLM-as-a-judge fed with examples of what you actually consider good and bad (or deterministic eval suites for hard metrics like codebases and spreadsheets), then inspect outputs and decide whether to promote the optimized copy.",
+      "key_insights": [
+        "Run a skill optimization loop on existing and future skills: execute → record time, actions, cost → read every action for waste → optimize → blind-judge → repeat.",
+        "Always use sandboxed skill copy iteration: copy the skill into a test environment so experiments never break the live production skill.",
+        "Measured results on 6 skills: runtime halved (92m → 49m), cost more than halved (~$20 → $8.90), and quality scores ticked upward across every tested skill.",
+        "Subjective tasks require a human calibrated skill judge built from your own good/bad examples and criteria; objective tasks (code, spreadsheets) should use hard-metric eval suites.",
+        "Most time in video editing skills is rendering rather than code generation, so cutting wasted actions yielded large speedups (68 → 48 actions)."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-as-judge",
+          "title": "Agent as Judge",
+          "e": "🕵️"
+        },
+        {
+          "slug": "claude-code-skills",
+          "title": "Claude Code Skills",
+          "e": "📋"
+        },
+        {
+          "slug": "human-calibrated-skill-judge",
+          "title": "Human-Calibrated Skill Judge"
+        },
+        {
+          "slug": "sandboxed-skill-copy-iteration",
+          "title": "Sandboxed Skill Copy Iteration"
+        },
+        {
+          "slug": "skill-optimization-loop",
+          "title": "Skill Optimization Loop"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-24"
     }
   ]
 }

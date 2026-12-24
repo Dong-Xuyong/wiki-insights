@@ -1,0 +1,30 @@
+{
+ "video_id": "0_ggmG6f-sE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Kimi K2.6 Just Dropped (The Bench-Maxing Problem)"
+  },
+  {
+   "start_seconds": 97,
+   "title": "Testing the New Agent Swarm (Zombies FPS Game)"
+  },
+  {
+   "start_seconds": 301,
+   "title": "Pricing, Context Window & 1.1T Hugging Face Specs"
+  },
+  {
+   "start_seconds": 366,
+   "title": "UI Revamp Test: Kimi K2.6 vs Claude Opus 4.7"
+  },
+  {
+   "start_seconds": 595,
+   "title": "BridgeBench Results: #1 in Debugging, but Fails UI"
+  },
+  {
+   "start_seconds": 964,
+   "title": "Final Verdict: Can Open Source Compete with Frontier Models?"
+  }
+ ]
+}

@@ -1,0 +1,30 @@
+{
+ "video_id": "UL1LaGQWCzU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "GLM 5.2 Release and Fable 5 Ban Context"
+  },
+  {
+   "start_seconds": 176,
+   "title": "Rate Limits and Speed Testing"
+  },
+  {
+   "start_seconds": 276,
+   "title": "Horror House and Stealth Game Tests"
+  },
+  {
+   "start_seconds": 490,
+   "title": "Remotion Video and Minecraft Clone"
+  },
+  {
+   "start_seconds": 543,
+   "title": "BridgeBench Results and Leaderboard Rankings"
+  },
+  {
+   "start_seconds": 790,
+   "title": "Usage Limits Breakdown and Final Verdict"
+  }
+ ]
+}

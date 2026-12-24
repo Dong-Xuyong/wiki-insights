@@ -1,0 +1,38 @@
+{
+ "video_id": "EFwvRWvLEEE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: Testing xAI's New Agentic CLI Tool"
+  },
+  {
+   "start_seconds": 155,
+   "title": "Launching Grok Build Subagents in BridgeSpace"
+  },
+  {
+   "start_seconds": 365,
+   "title": "CRASH: Pushing Grok Build Too Far (200 Agents)"
+  },
+  {
+   "start_seconds": 718,
+   "title": "Grok Build CLI Features: Plans, Hooks, & UI"
+  },
+  {
+   "start_seconds": 942,
+   "title": "Can Grok Build Generate Images?"
+  },
+  {
+   "start_seconds": 1199,
+   "title": "Reviewing Grok's Code: Next.js Websites & UI"
+  },
+  {
+   "start_seconds": 1434,
+   "title": "The Usage Limit Rip-Off: 8% Used in One Hour?!"
+  },
+  {
+   "start_seconds": 1503,
+   "title": "Final Verdict: Does Grok Build Compete with Claude Code?"
+  }
+ ]
+}

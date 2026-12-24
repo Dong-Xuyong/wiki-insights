@@ -1,0 +1,58 @@
+{
+ "video_id": "iLCDSY2XX7E",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 150,
+   "title": "Vibe coding fundamentals"
+  },
+  {
+   "start_seconds": 260,
+   "title": "Example PRD"
+  },
+  {
+   "start_seconds": 428,
+   "title": "Frameworks"
+  },
+  {
+   "start_seconds": 574,
+   "title": "Using Github for version control"
+  },
+  {
+   "start_seconds": 770,
+   "title": "Debugging your vibe code"
+  },
+  {
+   "start_seconds": 951,
+   "title": "Quiz 1"
+  },
+  {
+   "start_seconds": 964,
+   "title": "Replit vibe coding demo"
+  },
+  {
+   "start_seconds": 1360,
+   "title": "Comparing vibe coding tools"
+  },
+  {
+   "start_seconds": 1415,
+   "title": "Windsurf vibe coding demo"
+  },
+  {
+   "start_seconds": 1642,
+   "title": "Quiz 2"
+  },
+  {
+   "start_seconds": 1645,
+   "title": "Tips & best practices"
+  },
+  {
+   "start_seconds": 1900,
+   "title": "Quiz 3"
+  }
+ ]
+}

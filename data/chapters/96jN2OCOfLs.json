@@ -1,0 +1,46 @@
+{
+ "video_id": "96jN2OCOfLs",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Introduction"
+  },
+  {
+   "start_seconds": 44,
+   "title": "Feeling Behind as a Coder"
+  },
+  {
+   "start_seconds": 148,
+   "title": "Software 3.0 Explained"
+  },
+  {
+   "start_seconds": 224,
+   "title": "Agents as the Installer"
+  },
+  {
+   "start_seconds": 289,
+   "title": "Menu Gen vs Raw Prompts"
+  },
+  {
+   "start_seconds": 457,
+   "title": "What’s Obvious by 2026"
+  },
+  {
+   "start_seconds": 581,
+   "title": "Verifiability and Jagged Skills"
+  },
+  {
+   "start_seconds": 819,
+   "title": "Founder Advice and Automation"
+  },
+  {
+   "start_seconds": 946,
+   "title": "From Vibe Coding to Agent Engineering"
+  },
+  {
+   "start_seconds": 1517,
+   "title": "Agents Everywhere and Learning"
+  }
+ ]
+}

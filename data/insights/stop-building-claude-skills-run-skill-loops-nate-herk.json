@@ -1,0 +1,40 @@
+{
+  "slug": "stop-building-claude-skills-run-skill-loops-nate-herk",
+  "sections": [
+    {
+      "title": "The Skill Loop workflow",
+      "items": [
+        {
+          "e": "🔁",
+          "q": "What does the Skill Loop do instead of manually editing prompts?",
+          "a": "An agent **runs the skill, logs time/actions/cost**, inspects every action to **cut waste**, edits a copy, re-runs, and **scores outputs with blind judges** in a loop."
+        },
+        {
+          "e": "🧪",
+          "q": "How do you keep optimization runs from breaking working skills?",
+          "a": "Never edit the live skill directly: **make a test copy** (sandboxed test env vs live prod) and **only promote it** once blind scores and cost prove a win."
+        },
+        {
+          "e": "📉",
+          "q": "What happened when Nate ran Skill Loop on six real skills?",
+          "a": "Total runtime halved (**92 min → 49 min**), cost dropped from **~$20 → $8.90**, and quality scores **held flat or rose** (e.g. 7.5 → 8.3)."
+        }
+      ]
+    },
+    {
+      "title": "Keeping self-optimization honest",
+      "items": [
+        {
+          "e": "⚖️",
+          "q": "What is the biggest trap when letting agents judge their own skill edits?",
+          "a": "Subjective outputs can drift while the agent **claims they got better**; build your own **human-calibrated LLM-as-a-judge** fed with real good/bad examples and why."
+        },
+        {
+          "e": "📏",
+          "q": "How should you grade objective skills like code or spreadsheets?",
+          "a": "Replace subjective judging with **hard-metric eval suites** that verify outcomes deterministically before you **approve the new skill version**."
+        }
+      ]
+    }
+  ]
+}
