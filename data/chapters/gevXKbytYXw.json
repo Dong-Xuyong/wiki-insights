@@ -1,0 +1,30 @@
+{
+ "video_id": "gevXKbytYXw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "What Are Loops in Vibe Coding"
+  },
+  {
+   "start_seconds": 60,
+   "title": "Sentry Error Loop Live Demo"
+  },
+  {
+   "start_seconds": 185,
+   "title": "CloudWatch Error Loop with AWS"
+  },
+  {
+   "start_seconds": 264,
+   "title": "PostHog Conversion Optimization Loop"
+  },
+  {
+   "start_seconds": 370,
+   "title": "Seven Loops Running Simultaneously"
+  },
+  {
+   "start_seconds": 487,
+   "title": "Looping vs Prompting and Final Verdict"
+  }
+ ]
+}

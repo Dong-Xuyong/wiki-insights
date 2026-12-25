@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 651,
-  "insightsCount": 638,
-  "conceptCount": 4074,
+  "videoCount": 656,
+  "insightsCount": 643,
+  "conceptCount": 4094,
   "sections": [
     {
       "id": "architecture",
@@ -57,8 +57,8 @@
     "build": 76,
     "human": 30,
     "performance": 75,
-    "mind": 54,
-    "relationships": 78,
+    "mind": 57,
+    "relationships": 80,
     "other": 111
   },
   "videos": [
@@ -49681,6 +49681,312 @@
       ],
       "conceptCount": 5,
       "added": "2026-12-24"
+    },
+    {
+      "slug": "jre-2601-brian-redban",
+      "title": "Joe Rogan Experience #2601 - Brian Redban",
+      "video_id": "gocI1srVc04",
+      "platform": "youtube",
+      "url": "https://youtu.be/gocI1srVc04",
+      "duration_min": 158,
+      "creator": "joe-rogan",
+      "updated": "2026-12-25",
+      "created": "2026-12-25",
+      "section": "relationships",
+      "tags": [
+        "podcast",
+        "comedy",
+        "entertainment"
+      ],
+      "keywords": [
+        "podcast",
+        "comedy",
+        "entertainment",
+        "joe rogan",
+        "Everyday Communication Cues"
+      ],
+      "summary": "joe rogan sits down for a casual Christmas-week episode (#2601) with longtime producer and *Kill Tony* co-host brian redban. They reminisce about 17 years of podcasting since late 2009, early Justin.tv green-room streams, and the Tom Green era in 2007 that sparked the format.\n\nAcross 158 minutes the conversation drifts freely through sci-fi speculation about AI, surveillance, and aliens (citing Marshall McLuhan's line about humans as \"the sex organs of the machine world\"), practical horror movie effects, podcast playback habits (1.5x speed vs real time), Anthony Bourdain and comedy-club stories, hotel Wi-Fi vape detectors, and jokes about Post Malone meeting Redban's partner.",
+      "key_insights": [
+        "Always-ingest Joe Rogan episode; purely casual hangout, comedy nostalgia, and entertainment banter with no structured protocol targeting Dong's 8 goals.",
+        "Historical podcasting note: Rogan and Redban trace JRE back to Christmas 2009 and earlier green-room livestreams via Justin.tv following Tom Green's 2007 setup."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "everyday-communication-cues",
+          "title": "Everyday Communication Cues",
+          "e": "📱"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "listen-better-close-friends-simon-sinek-jay-shetty",
+      "title": "Do You Listen Better to Strangers Than to the People You Love? | Simon Sinek",
+      "video_id": "tM2uUeGLxKY",
+      "platform": "youtube",
+      "url": "https://youtu.be/tM2uUeGLxKY",
+      "duration_min": 48,
+      "creator": "jay-shetty",
+      "updated": "2026-12-25",
+      "created": "2026-12-25",
+      "section": "relationships",
+      "tags": [
+        "podcast",
+        "communication",
+        "relationships",
+        "speaking",
+        "habits"
+      ],
+      "keywords": [
+        "podcast",
+        "communication",
+        "relationships",
+        "speaking",
+        "habits",
+        "jay shetty",
+        "Ask for Listening vs Fixing",
+        "Deep Listening",
+        "Friendship = Proximity + Frequency",
+        "Serotonin, Social Connection & Long-Term Stress",
+        "Stop-Initiating Friendship Test",
+        "Vicarious Pride Serotonin in Friendship"
+      ],
+      "summary": "jay shetty interviews leadership author simon sinek on friendship, listening, jealousy, and why we often treat close friends worse than strangers. Sinek opens with the asymmetry between calling friends when life collapses versus calling them to celebrate wins: sharing genuine pride with a friend triggers serotonin in both people (just like parents watching graduation), whereas insecurity or envy turns a win into awkward bragging.\n\nAfter taking a listening class, Sinek discovered he was an exceptional listener with strangers he would never see again and a terrible listener with close friends and partners—because he stopped applying his skills where they mattered most. He offers concrete fixes: explicitly say *\"I just need you to listen\"* to interrupt well-meaning fix-it mode, state how you feel and ask for what you need in the moment, run small \"stop initiating\" experiments on one-sided friendships without resentment, and give difficult friendships an honest breakup conversation instead of cruel ghosting.",
+      "key_insights": [
+        "Friendship is two or more people who agree to grow together; a bad friend tries to extract rather than grow.",
+        "Vicarious pride is biochemically prosocial: cheering a friend's success floods both people with serotonin, deepening the bond when you've earned it through investment.",
+        "Having listening skills does not mean applying them: check whether you listen far better to coworkers/strangers than to the people closest to you.",
+        "Interrupt fix-it mode gently and directly: name the good intention, then state *\"What I need right now is please just listen.\"*",
+        "Ghosting denies closure and breeds self-blame; giving a direct, messy conversation lets friendships end with dignity.",
+        "Test one-sidedness without drama: pause initiating to see whether the relationship naturally drifts or prompts the other person to step up."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ask-for-listening-vs-fixing",
+          "title": "Ask for Listening vs Fixing"
+        },
+        {
+          "slug": "deep-listening",
+          "title": "Deep Listening",
+          "e": "👂"
+        },
+        {
+          "slug": "friendship-proximity-frequency",
+          "title": "Friendship = Proximity + Frequency",
+          "e": "📍"
+        },
+        {
+          "slug": "serotonin-social-connection-stress",
+          "title": "Serotonin, Social Connection & Long-Term Stress",
+          "e": "🤗"
+        },
+        {
+          "slug": "stop-initiating-friendship-test",
+          "title": "Stop-Initiating Friendship Test"
+        },
+        {
+          "slug": "vicarious-pride-serotonin-friendship",
+          "title": "Vicarious Pride Serotonin in Friendship"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "opus-5-6-effort-levels-game-benchmark-nate-herk",
+      "title": "I Had Opus 5.6 Build Me the Same Game at Every Effort Level",
+      "video_id": "tQfzIHSw2ds",
+      "platform": "youtube",
+      "url": "https://youtu.be/tQfzIHSw2ds",
+      "duration_min": 18,
+      "creator": "nate-herk",
+      "updated": "2026-12-25",
+      "created": "2026-12-25",
+      "section": "mind",
+      "tags": [
+        "genai",
+        "agents",
+        "evals",
+        "claude-code",
+        "benchmarking"
+      ],
+      "keywords": [
+        "genai",
+        "agents",
+        "evals",
+        "claude-code",
+        "benchmarking",
+        "claude code",
+        "nate herk",
+        "Blind Visual Judge Eval Loop",
+        "Effort Phenomenon AI",
+        "Goal-Not-Steps Agent Prompting",
+        "Non-Monotonic Agent Effort Scaling",
+        "Silent UX Bug Blindness in Agents"
+      ],
+      "summary": "nate herk runs a controlled 72-hour benchmark giving Claude Opus 5.6 the exact same prompt in four separate local git worktrees at Low, Medium, High, and Extra High effort levels to build a realistic browser-based open-world skiing game (at least 8 runs, 3 lifts, terrain park, races, tricks, NPC skiers, weather/lighting modes, no loading screens). A game manager coordinated prompts, and each session autonomously ran browser play reviews and blind aesthetic judge comparisons against real ski footage.\n\nResults defied linear scaling: High (~$730 API-equivalent, $394 sub-agents, 16 play reviews, 32 blind test rounds) delivered the clear best look, layered mountain depth, village/gondola, and smooth feel. Low (~$377.12, $214 sub-agents, 16 play reviews, 23 blind rounds) ranked second, outperforming both Medium (~$495, $258 sub-agents, 25 play reviews, 16 blind rounds) and Extra High (~$834, fewer sub-agent dollars than High, only 14 play reviews, fewer blind rounds than Low, and glitchy braking/laggy controls). Even in final blind rounds comparing game frames to real footage, the AI judge still detected the game 100% of the time (24/24 Low, 60/60 Medium, 49/49 High).",
+      "key_insights": [
+        "Higher reasoning effort does not monotonically improve agentic outcomes: Extra High cost the most ($834) yet ran the fewest play reviews (14) and felt the most glitchy.",
+        "Ranking by hands-on quality was High → Low → Medium → Extra High, challenging the habit of defaulting every task to Medium.",
+        "All four runs delegated roughly half their budget to sub-agents to split work and fixes, showing autonomous parallel decomposition works across effort tiers.",
+        "Loop allocation matters as much as token budget: Medium prioritized technical play reviews (25 vs 16 blind rounds), while High invested heavily in visual critique (32 blind rounds) and nailed both aesthetics and feel.",
+        "Pair blind aesthetic judges with real-world reference footage—and still test hands-on feel, because automated checks catch fewer control glitches than human play."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "blind-visual-judge-eval-loop",
+          "title": "Blind Visual Judge Eval Loop"
+        },
+        {
+          "slug": "effort-phenomenon-ai",
+          "title": "Effort Phenomenon AI",
+          "e": "✍️"
+        },
+        {
+          "slug": "goal-not-steps-agent-prompting",
+          "title": "Goal-Not-Steps Agent Prompting"
+        },
+        {
+          "slug": "non-monotonic-agent-effort-scaling",
+          "title": "Non-Monotonic Agent Effort Scaling"
+        },
+        {
+          "slug": "silent-ux-bug-blindness-in-agents",
+          "title": "Silent UX Bug Blindness in Agents"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "passion-drive-persistence-tony-hawk-huberman-essentials",
+      "title": "Essentials: Harnessing Passion, Drive & Persistence for Lifelong Success | Tony Hawk",
+      "video_id": "MOSVyWCCFnQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/MOSVyWCCFnQ",
+      "duration_min": 37,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-25",
+      "created": "2026-12-25",
+      "section": "mind",
+      "tags": [
+        "podcast",
+        "health",
+        "habits",
+        "performance",
+        "sleep",
+        "recovery"
+      ],
+      "keywords": [
+        "podcast",
+        "health",
+        "habits",
+        "performance",
+        "sleep",
+        "recovery",
+        "andrew huberman",
+        "Dopamine From Effort",
+        "Non-Union Injury Recovery Persistence",
+        "REM Sleep Motor Paralysis Therapy",
+        "Stress-Recovery Capacity Balance"
+      ],
+      "summary": "In this 37-minute Huberman Lab Essentials episode, andrew huberman speaks with legendary skateboarder tony hawk (founder of The Skatepark Project) about intrinsic drive, inventing tricks, dream states, and recovering from a severe femur fracture. Hawk describes discovering skating as an individual outlet free of team politics and coaches—doing tricks purely because they felt unique and awesome rather than chasing fame or career goals.\n\nHuberman explains why \"can't move / ramps made of carpet\" dreams occur during REM sleep: high brain activity paired with muscle paralysis and suppressed adrenaline acts like an internal form of trauma therapy. Hawk then details breaking his femur on a 540 McTwist—a trick he had performed for 40 years—suffering a false start and non-union fracture (bone failing to reconnect for months while early skating pushed it further apart), undergoing a second specialist surgery with hardware replacement, and combining sleep, nutrition, deliberate cold/heat, and physical therapy to rebuild back to the ramp.",
+      "key_insights": [
+        "Intrinsic motivation sustains decades of mastery: Hawk started skating for joy and creative autonomy, not external outcomes.",
+        "REM sleep combines vivid motor imagery, muscle paralysis, and low adrenaline—helping explain \"can't skate/run\" dreams and why REM supports emotional processing after injury.",
+        "Liminal states between wakefulness and sleep are fertile ground for creative problem-solving and new ideas when you stay open to capturing them.",
+        "Serious comeback mistakes often come from returning too early: Hawk's non-union femur fracture worsened during his premature return until a specialist diagnosed it and rebuilt the fixation.",
+        "Modern athletic longevity relies on structured recovery (physical therapy, sleep, nutrition, deliberate cold/heat) rather than willpower alone."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "dopamine-from-effort",
+          "title": "Dopamine From Effort",
+          "e": "🏋️"
+        },
+        {
+          "slug": "non-union-injury-recovery-persistence",
+          "title": "Non-Union Injury Recovery Persistence"
+        },
+        {
+          "slug": "rem-sleep-motor-paralysis-therapy",
+          "title": "REM Sleep Motor Paralysis Therapy"
+        },
+        {
+          "slug": "stress-recovery-capacity-balance",
+          "title": "Stress-Recovery Capacity Balance",
+          "e": "⚖️"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-25"
+    },
+    {
+      "slug": "raising-resilient-kids-dr-becky-kennedy-doac",
+      "title": "Child Psychologist's Warning: We're Raising A Generation That's Too Soft! | Dr Becky Kennedy",
+      "video_id": "cZsGxbTu6cg",
+      "platform": "youtube",
+      "url": "https://youtu.be/cZsGxbTu6cg",
+      "duration_min": 125,
+      "creator": "steven-bartlett",
+      "updated": "2026-12-25",
+      "created": "2026-12-25",
+      "section": "mind",
+      "tags": [
+        "podcast",
+        "psychology",
+        "habits",
+        "communication",
+        "relationships"
+      ],
+      "keywords": [
+        "podcast",
+        "psychology",
+        "habits",
+        "communication",
+        "relationships",
+        "steven bartlett",
+        "Healthy Boundaries in Relationships",
+        "Intentional Co-Regulation",
+        "Parental Co-Regulation and Repair",
+        "Sturdy Boundary Plus Connection"
+      ],
+      "summary": "steven bartlett interviews clinical psychologist becky kennedy (founder of Good Inside) on why modern parenting swings between two harmful extremes: authoritarian control that dismisses feelings, and permissive overcorrection where a child's feelings dictate every decision. Optimizing solely for immediate happiness strips away tolerable frustration and wires kids to flee discomfort as adults.\n\nKennedy introduces sturdy leadership: validating emotions while holding firm boundaries, staying calmer than the dysregulated person so their nervous system absorbs regulation rather than escalating overwhelm, and practicing repair after ruptures. She explains how early experiences become adult \"factory settings\" (patterns, not destiny) that resurface under stress—and how recognizing your own triggers around sadness, anger, or helplessness builds resilience in relationships and leadership.",
+      "key_insights": [
+        "Always-ingest Diary of a CEO episode; parenting-centered but rich in transferable emotional-regulation, boundary, and repair psychology.",
+        "Both punitive authoritarianism and feelings-dictated permissiveness undermine resilience; sturdy leadership holds firm boundaries while staying emotionally connected.",
+        "Co-regulation is neural wiring: meeting someone's dysregulation with your own rage or panic pairs overwhelm with more overwhelm, whereas staying calm models regulation.",
+        "Protecting people from every frustration breeds adult anxiety; tolerating discomfort builds capacity.",
+        "Childhood patterns are factory settings, not destiny—repair and new relational experiences build new circuits at any age (\"today is always earlier than tomorrow\")."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "healthy-boundaries-relationships",
+          "title": "Healthy Boundaries in Relationships",
+          "e": "🚧"
+        },
+        {
+          "slug": "intentional-co-regulation",
+          "title": "Intentional Co-Regulation",
+          "e": "🤝"
+        },
+        {
+          "slug": "parental-co-regulation-repair",
+          "title": "Parental Co-Regulation and Repair"
+        },
+        {
+          "slug": "sturdy-boundary-plus-connection",
+          "title": "Sturdy Boundary Plus Connection"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-25"
     }
   ]
 }

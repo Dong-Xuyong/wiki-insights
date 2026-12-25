@@ -1,0 +1,30 @@
+{
+ "video_id": "gZgg7gD8J_w",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "MiniMax M3 Benchmarks and Pricing"
+  },
+  {
+   "start_seconds": 176,
+   "title": "FPS Game Test and OpenCode Free Tier"
+  },
+  {
+   "start_seconds": 364,
+   "title": "Real Production Bug Fix in BridgeVoice"
+  },
+  {
+   "start_seconds": 542,
+   "title": "Remotion Video Generation Failure"
+  },
+  {
+   "start_seconds": 736,
+   "title": "BridgeBench Results and Cost Benchmark"
+  },
+  {
+   "start_seconds": 1027,
+   "title": "Final Verdict"
+  }
+ ]
+}

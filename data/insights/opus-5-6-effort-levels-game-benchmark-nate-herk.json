@@ -1,0 +1,35 @@
+{
+  "slug": "opus-5-6-effort-levels-game-benchmark-nate-herk",
+  "sections": [
+    {
+      "title": "Effort-level benchmark results",
+      "items": [
+        {
+          "e": "📊",
+          "q": "How did Opus 5.6's four effort levels rank in the 72-hour skiing game test?",
+          "a": "**High won** ($730, 16 play reviews, 32 blind rounds), followed surprisingly by **Low** ($377.12, 16 play reviews, 23 blind rounds), then **Medium** ($495, 25 play reviews, 16 blind rounds), and **Extra High last** ($834, 14 play reviews)."
+        },
+        {
+          "e": "⚠️",
+          "q": "Why did Extra High disappoint despite costing the most?",
+          "a": "Higher effort does **not scale monotonically**: Extra High ran the **fewest play reviews (14)** and shipped **glitchy braking and laggy controls** while spending less on sub-agents than High."
+        }
+      ]
+    },
+    {
+      "title": "Evaluation & workflow design",
+      "items": [
+        {
+          "e": "👁️",
+          "q": "How did the agents grade visual quality autonomously?",
+          "a": "Via **blind judge rounds** comparing game frames against **real ski footage**. Even final builds were still caught 100% of the time (24/24 Low, 60/60 Medium, 49/49 High), proving the bar stayed strict."
+        },
+        {
+          "e": "🔀",
+          "q": "What practical takeaway changed Nate Herk's default workflow?",
+          "a": "Don't blindly default to **Medium**—actively test **Low** for faster, cheaper runs and save **High** for tasks needing heavier visual and aesthetic iteration loops."
+        }
+      ]
+    }
+  ]
+}

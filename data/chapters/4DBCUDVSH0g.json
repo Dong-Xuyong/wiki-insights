@@ -1,0 +1,42 @@
+{
+ "video_id": "4DBCUDVSH0g",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "OpenCode's Explosive Growth"
+  },
+  {
+   "start_seconds": 70,
+   "title": "Setup & Features Overview"
+  },
+  {
+   "start_seconds": 235,
+   "title": "Anthropic Blocks API Keys"
+  },
+  {
+   "start_seconds": 300,
+   "title": "GLM 4.7 & MiniMax vs GPT-5"
+  },
+  {
+   "start_seconds": 377,
+   "title": "Vibe Coding with BridgeMind MCP"
+  },
+  {
+   "start_seconds": 525,
+   "title": "Rate Limiting & Speed Tests"
+  },
+  {
+   "start_seconds": 770,
+   "title": "Comparing Model Options"
+  },
+  {
+   "start_seconds": 1020,
+   "title": "OpenCode vs Claude Code"
+  },
+  {
+   "start_seconds": 1520,
+   "title": "Final Verdict: Best Budget Tool?"
+  }
+ ]
+}
