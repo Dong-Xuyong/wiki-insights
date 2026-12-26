@@ -1,0 +1,54 @@
+{
+ "video_id": "Ve2bAarPA2I",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 40,
+   "title": "A golf analogy"
+  },
+  {
+   "start_seconds": 121,
+   "title": "Models keep getting better"
+  },
+  {
+   "start_seconds": 179,
+   "title": "A natural experiment: the Grok switch"
+  },
+  {
+   "start_seconds": 294,
+   "title": "What actually drives output"
+  },
+  {
+   "start_seconds": 434,
+   "title": "The tool"
+  },
+  {
+   "start_seconds": 487,
+   "title": "How well you use it: skills"
+  },
+  {
+   "start_seconds": 600,
+   "title": "How much you use it: tokens"
+  },
+  {
+   "start_seconds": 683,
+   "title": "Where you work"
+  },
+  {
+   "start_seconds": 742,
+   "title": "You, the individual"
+  },
+  {
+   "start_seconds": 822,
+   "title": "Is AI reshuffling the top engineers?"
+  },
+  {
+   "start_seconds": 890,
+   "title": "What leaders can control"
+  }
+ ]
+}

@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 656,
-  "insightsCount": 643,
-  "conceptCount": 4094,
+  "videoCount": 657,
+  "insightsCount": 644,
+  "conceptCount": 4100,
   "sections": [
     {
       "id": "architecture",
@@ -52,7 +52,7 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 182,
+    "agents": 183,
     "systems": 37,
     "build": 76,
     "human": 30,
@@ -49987,6 +49987,81 @@
       ],
       "conceptCount": 4,
       "added": "2026-12-25"
+    },
+    {
+      "slug": "xqc-is-better-at-prompting-than-you-primetime",
+      "title": "XQC is better at prompting than you",
+      "video_id": "z00kdqnPkmw",
+      "platform": "youtube",
+      "url": "https://youtu.be/z00kdqnPkmw",
+      "duration_min": 16,
+      "creator": "the-primetime",
+      "updated": "2026-12-26",
+      "created": "2026-12-26",
+      "section": "agents",
+      "tags": [
+        "genai",
+        "agents",
+        "prompting",
+        "vibe-coding",
+        "learning"
+      ],
+      "keywords": [
+        "genai",
+        "agents",
+        "prompting",
+        "vibe-coding",
+        "learning",
+        "vibe coding",
+        "the primetime",
+        "Attention to Detail (Vibe Coding)",
+        "Domain Vocabulary Cures the Genie Problem",
+        "Refuse the Temptation to Guess",
+        "Slop, then rebuild",
+        "Vibe Coding",
+        "Video Demonstration Prompting"
+      ],
+      "summary": "the primetime analyzes streamer xQc's viral week of vibe-coding video games despite having no traditional programming background. Starting around December 10, xQc kicked off with vague prompts (\"make a Roblox game and make no mistakes\") and hit what Primeagen calls the genie problem: AI grants exactly what you asked for, yet nothing you actually wanted.\n\nInstead of quitting out of frustration, xQc got creative on two fronts. First, he recorded himself rolling and acting out moves—and later bought a motion-capture suit—so multimodal AI could replicate the exact animations rather than guessing from prose. Second, after lauren tan (Poteto) told him to \"learn more words, read a dictionary,\" he moved past memes and started actually reading rendering papers and learning precise domain terms like *specular occlusion*, *screen space reflection (SSR)*, *Fresnel*, and *parallax occluded mapping*.\n\nPrimeagen argues that vibe coding hasn't erased the gap between amateurs and engineers—it has exposed how wide the gap of curiosity and excellence has always been. Throwing away 50 failed game prototypes to arrive at one that works, studying exact terminology to cure the genie problem, and bringing childlike wonder to creation matter far more than brute-forcing 100 parallel agents with expensive tokens (\"you just get really mid slop\").",
+      "key_insights": [
+        "The genie problem: vague prompts yield literally what you asked for and nothing you wanted; domain vocabulary and reading papers are the cure.",
+        "Show motion instead of describing it: filming a real roll or wearing a mocap suit gives multimodal AI far sharper intent than adjectives in a text box.",
+        "Learn the dictionary of the domain: precise nouns (*parallax occluded mapping*, *specular highlights*, *box-projected cube maps*) unlock results prose stuffing cannot reach.",
+        "Speedrun throwing away bad ideas: xQc discarded ~50 prototypes before landing on a promising game—high iteration volume beats clinging to a single swarm run.",
+        "Token budget is not taste: mass-swarming expensive models on fast mode produces \"mid slop\"; genuine care and curiosity still drive product quality.",
+        "Sponsored segment noted: includes a Linear sponsorship read and mentions of boot.dev / terminal.shop."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "attention-to-detail-vibe-coding",
+          "title": "Attention to Detail (Vibe Coding)",
+          "e": "🎮"
+        },
+        {
+          "slug": "domain-vocabulary-cures-genie-problem",
+          "title": "Domain Vocabulary Cures the Genie Problem"
+        },
+        {
+          "slug": "refuse-temptation-to-guess",
+          "title": "Refuse the Temptation to Guess"
+        },
+        {
+          "slug": "slop-then-rebuild",
+          "title": "Slop, then rebuild",
+          "e": "📉"
+        },
+        {
+          "slug": "vibe-coding",
+          "title": "Vibe Coding",
+          "e": "🎧"
+        },
+        {
+          "slug": "video-demonstration-prompting",
+          "title": "Video Demonstration Prompting"
+        }
+      ],
+      "conceptCount": 6,
+      "added": "2026-12-26"
     }
   ]
 }

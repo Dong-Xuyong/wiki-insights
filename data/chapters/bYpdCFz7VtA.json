@@ -1,0 +1,38 @@
+{
+ "video_id": "bYpdCFz7VtA",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Agent slowdown and KV cache overview"
+  },
+  {
+   "start_seconds": 61,
+   "title": "Incogni sponsor segment"
+  },
+  {
+   "start_seconds": 126,
+   "title": "Four caching setups compared"
+  },
+  {
+   "start_seconds": 283,
+   "title": "Document tests and GPU overflow"
+  },
+  {
+   "start_seconds": 409,
+   "title": "LMCache server persistence across restarts"
+  },
+  {
+   "start_seconds": 537,
+   "title": "Shuffled prompts and hybrid model limits"
+  },
+  {
+   "start_seconds": 631,
+   "title": "Coding agent benchmarks on hardware"
+  },
+  {
+   "start_seconds": 786,
+   "title": "Restart penalty and final recommendation"
+  }
+ ]
+}

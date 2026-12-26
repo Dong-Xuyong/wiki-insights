@@ -1,0 +1,40 @@
+{
+  "slug": "xqc-is-better-at-prompting-than-you-primetime",
+  "sections": [
+    {
+      "title": "Prompting beyond vague prose",
+      "items": [
+        {
+          "e": "🧞",
+          "q": "What is the 'genie problem' when prompting AI?",
+          "a": "Vague prompts give you **everything you asked for, and nothing you really wanted**—like asking for 'a Roblox game with no mistakes.' Escaping it requires **domain vocabulary** and clear specification."
+        },
+        {
+          "e": "📖",
+          "q": "What single piece of advice did Poteto (Lauren Tan) give xQc?",
+          "a": "**'Learn more words, read a dictionary.'** Naming exact concepts like *specular occlusion* or *parallax occluded mapping*—and reading papers—replaces hand-wavy adjective stuffing."
+        },
+        {
+          "e": "🎥",
+          "q": "How can you get precise motion or behavior without writing long prompts?",
+          "a": "Use **video demonstration prompting**: film yourself doing the exact roll or move (or capture it in a mocap suit) so the AI **copies the motion directly** instead of guessing from text."
+        }
+      ]
+    },
+    {
+      "title": "Iteration, craft, and swarms",
+      "items": [
+        {
+          "e": "🗑️",
+          "q": "Why did throwing away 50 games help more than one giant swarm run?",
+          "a": "**Speedrunning bad ideas** exposes what actually feels good. Mass-swarming expensive models on fast mode just produces **mid slop**, whereas rapid discard-and-retry finds winners."
+        },
+        {
+          "e": "⚡",
+          "q": "What has vibe coding revealed about the gap between beginners and experts?",
+          "a": "It **exposed how wide the gulf has always been**: anyone can speak code into existence, but **curiosity, reading, and caring about excellence** still separate forgettable demos from real products."
+        }
+      ]
+    }
+  ]
+}

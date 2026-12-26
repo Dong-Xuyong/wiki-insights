@@ -1,0 +1,74 @@
+{
+ "video_id": "SHMCGrNJJGc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro & setup"
+  },
+  {
+   "start_seconds": 167,
+   "title": "\"Looks good to me\" isn't a test suite"
+  },
+  {
+   "start_seconds": 297,
+   "title": "Traces vs. evals: the mental model"
+  },
+  {
+   "start_seconds": 510,
+   "title": "Code evals, LLM judges & human review"
+  },
+  {
+   "start_seconds": 717,
+   "title": "Why agents are confidently wrong"
+  },
+  {
+   "start_seconds": 992,
+   "title": "Step 1: Tracing with Phoenix"
+  },
+  {
+   "start_seconds": 2196,
+   "title": "Step 2: Reading your traces"
+  },
+  {
+   "start_seconds": 2601,
+   "title": "The 116% analyst consensus bug"
+  },
+  {
+   "start_seconds": 3036,
+   "title": "Step 3: Code evals"
+  },
+  {
+   "start_seconds": 3371,
+   "title": "Step 4: LLM-as-a-judge"
+  },
+  {
+   "start_seconds": 3630,
+   "title": "Why the correctness eval failed every report"
+  },
+  {
+   "start_seconds": 4241,
+   "title": "Step 5: Writing your own judge"
+  },
+  {
+   "start_seconds": 5085,
+   "title": "Step 6: Testing your judge"
+  },
+  {
+   "start_seconds": 5935,
+   "title": "Step 7: Experiments"
+  },
+  {
+   "start_seconds": 6510,
+   "title": "Upgrading to Claude Haiku 5.5"
+  },
+  {
+   "start_seconds": 6655,
+   "title": "Evals in CI"
+  },
+  {
+   "start_seconds": 6925,
+   "title": "Where to start on Monday"
+  }
+ ]
+}

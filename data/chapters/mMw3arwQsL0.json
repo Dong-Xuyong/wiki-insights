@@ -1,0 +1,62 @@
+{
+ "video_id": "mMw3arwQsL0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 41,
+   "title": "AI failures are rising fast"
+  },
+  {
+   "start_seconds": 95,
+   "title": "Three dimensions of failure"
+  },
+  {
+   "start_seconds": 214,
+   "title": "13 sub-dimensions"
+  },
+  {
+   "start_seconds": 369,
+   "title": "What covers 98% of failures"
+  },
+  {
+   "start_seconds": 432,
+   "title": "Which failures cause the most harm"
+  },
+  {
+   "start_seconds": 583,
+   "title": "Ranking use cases by materiality"
+  },
+  {
+   "start_seconds": 643,
+   "title": "Breaking risk into four parts"
+  },
+  {
+   "start_seconds": 700,
+   "title": "What to test in an agentic system"
+  },
+  {
+   "start_seconds": 794,
+   "title": "Can you trust the evaluator?"
+  },
+  {
+   "start_seconds": 828,
+   "title": "Confirmation bias and failure-driven evals"
+  },
+  {
+   "start_seconds": 920,
+   "title": "Build, break, fix"
+  },
+  {
+   "start_seconds": 1023,
+   "title": "A real chatbot failure"
+  },
+  {
+   "start_seconds": 1110,
+   "title": "Recap"
+  }
+ ]
+}
