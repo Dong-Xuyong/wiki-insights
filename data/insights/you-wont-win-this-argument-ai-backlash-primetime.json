@@ -1,0 +1,45 @@
+{
+  "slug": "you-wont-win-this-argument-ai-backlash-primetime",
+  "sections": [
+    {
+      "title": "Two AI backlash case studies",
+      "items": [
+        {
+          "e": "🎮",
+          "q": "Why was indie game Big Walk disqualified from the Independent Games Festival?",
+          "a": "House House disclosed using LLMs sparingly to debug third-party Unity code — **under 0.1% of the codebase** (~10 modified URP lines) — with **no generative AI art** or other usage."
+        },
+        {
+          "e": "🐛",
+          "q": "What exact bug did House House ask an LLM to help solve?",
+          "a": "Unity URP rendered **shadowcasters behind the camera** at infinite distance, causing a **~50% slowdown for 20 seconds** at sunrise/sunset; even a Unity engineer couldn't find a fix."
+        },
+        {
+          "e": "🖥️",
+          "q": "What drew backlash against Mitchell Hashimoto's Ghostty?",
+          "a": "Critics dismissed libghostty-vt as **'vibe-coded slop'** despite Hashimoto building its architecture **by hand years before** vibe coding existed and advocating careful understanding."
+        }
+      ]
+    },
+    {
+      "title": "Pragmatism vs purity tests",
+      "items": [
+        {
+          "e": "🧩",
+          "q": "Why does ThePrimeagen call the Big Walk fix a 'human-centric' LLM use?",
+          "a": "Caring about the product means **shipping smoother performance and gameplay**, not burning weeks refusing a **10-line debugging hint** after exhausting docs and Unity itself."
+        },
+        {
+          "e": "🐧",
+          "q": "What inconsistency undermines blanket anti-AI boycotts?",
+          "a": "Platforms like Steam likely run on **Linux servers**, and Linus Torvalds has merged **over a thousand AI-assisted security fixes** — nobody demands stopping those."
+        },
+        {
+          "e": "⚖️",
+          "q": "Which anti-AI concern still gives ThePrimeagen genuine pause?",
+          "a": "Not GPU energy use (12h of GTA dwarfs months of prompting), but **copyright and legal accountability** — wanting companies held to the **same standards as individuals**."
+        }
+      ]
+    }
+  ]
+}

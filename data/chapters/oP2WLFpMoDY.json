@@ -1,0 +1,58 @@
+{
+ "video_id": "oP2WLFpMoDY",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: Arca, an AI-native services firm"
+  },
+  {
+   "start_seconds": 79,
+   "title": "Long-horizon vs long-running work"
+  },
+  {
+   "start_seconds": 114,
+   "title": "Example: raising cash for a client's tax bill"
+  },
+  {
+   "start_seconds": 171,
+   "title": "Agents own the outcome end to end"
+  },
+  {
+   "start_seconds": 257,
+   "title": "Following one signal: the journey of an email"
+  },
+  {
+   "start_seconds": 328,
+   "title": "Spaces: where agents pull in people"
+  },
+  {
+   "start_seconds": 368,
+   "title": "Agents watch the world so people don't have to"
+  },
+  {
+   "start_seconds": 412,
+   "title": "Handling a messy real world"
+  },
+  {
+   "start_seconds": 504,
+   "title": "The primitives of long-horizon work"
+  },
+  {
+   "start_seconds": 540,
+   "title": "Emergent complexity, and the last six months"
+  },
+  {
+   "start_seconds": 611,
+   "title": "Why do this? Agents run the business"
+  },
+  {
+   "start_seconds": 675,
+   "title": "Steering the business by steering agents"
+  },
+  {
+   "start_seconds": 748,
+   "title": "Using AI tools vs being AI native"
+  }
+ ]
+}

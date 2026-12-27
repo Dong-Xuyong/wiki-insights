@@ -1,0 +1,54 @@
+{
+ "video_id": "CLve4Nx_RwI",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: three lessons from building the Vault"
+  },
+  {
+   "start_seconds": 71,
+   "title": "Bridgewater's 50-year research process"
+  },
+  {
+   "start_seconds": 155,
+   "title": "Why unstructured data needed the same rigor"
+  },
+  {
+   "start_seconds": 205,
+   "title": "What's in the Vault"
+  },
+  {
+   "start_seconds": 254,
+   "title": "Open web vs the Vault: a side-by-side"
+  },
+  {
+   "start_seconds": 413,
+   "title": "Search for humans vs search for agents"
+  },
+  {
+   "start_seconds": 499,
+   "title": "Benchmarking precision: \"Vault search is bad\""
+  },
+  {
+   "start_seconds": 572,
+   "title": "Fast filtering at scale"
+  },
+  {
+   "start_seconds": 695,
+   "title": "Getting investors to change their habits"
+  },
+  {
+   "start_seconds": 782,
+   "title": "What the Vault enables: analysts, forecasts, signals"
+  },
+  {
+   "start_seconds": 845,
+   "title": "Proactive agents: the investor workbench"
+  },
+  {
+   "start_seconds": 944,
+   "title": "How the Vault compounds what the firm learns"
+  }
+ ]
+}

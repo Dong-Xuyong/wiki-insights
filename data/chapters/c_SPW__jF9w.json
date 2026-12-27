@@ -1,0 +1,66 @@
+{
+ "video_id": "c_SPW__jF9w",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 47,
+   "title": "No benchmark, no experts"
+  },
+  {
+   "start_seconds": 101,
+   "title": "A lesson from a telecom RAG project"
+  },
+  {
+   "start_seconds": 283,
+   "title": "Weekly expert reviews were too slow"
+  },
+  {
+   "start_seconds": 338,
+   "title": "Flip it: write the answer first"
+  },
+  {
+   "start_seconds": 393,
+   "title": "From one test a week to dozens a day"
+  },
+  {
+   "start_seconds": 450,
+   "title": "Supplier contract review"
+  },
+  {
+   "start_seconds": 608,
+   "title": "How the contract agent works"
+  },
+  {
+   "start_seconds": 639,
+   "title": "Five ways to build a test set"
+  },
+  {
+   "start_seconds": 751,
+   "title": "Planting rule violations"
+  },
+  {
+   "start_seconds": 819,
+   "title": "Removing clauses"
+  },
+  {
+   "start_seconds": 882,
+   "title": "Changes that shouldn't matter"
+  },
+  {
+   "start_seconds": 938,
+   "title": "Templates with blanks"
+  },
+  {
+   "start_seconds": 999,
+   "title": "Avoid LLM judges when code can check"
+  },
+  {
+   "start_seconds": 1087,
+   "title": "Use expert feedback to build better tests"
+  }
+ ]
+}

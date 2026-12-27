@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 657,
-  "insightsCount": 644,
-  "conceptCount": 4100,
+  "videoCount": 659,
+  "insightsCount": 646,
+  "conceptCount": 4106,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 183,
+    "agents": 184,
     "systems": 37,
     "build": 76,
     "human": 30,
     "performance": 75,
     "mind": 57,
     "relationships": 80,
-    "other": 111
+    "other": 112
   },
   "videos": [
     {
@@ -50062,6 +50062,120 @@
       ],
       "conceptCount": 6,
       "added": "2026-12-26"
+    },
+    {
+      "slug": "claude-engineering-lead-top-1-percent-felix-rieseberg-nate-herk",
+      "title": "Claude Engineering Lead Explains: How the Top 1% Use Claude",
+      "video_id": "WAgDpy3XecM",
+      "platform": "youtube",
+      "url": "https://youtu.be/WAgDpy3XecM",
+      "duration_min": 38,
+      "creator": "nate-herk",
+      "updated": "2026-12-27",
+      "created": "2026-12-27",
+      "section": "agents",
+      "tags": [
+        "claude",
+        "prompting",
+        "agents",
+        "ai-engineering",
+        "ambition"
+      ],
+      "keywords": [
+        "claude",
+        "prompting",
+        "agents",
+        "ai-engineering",
+        "ambition",
+        "ai engineering",
+        "nate herk",
+        "Four Dimensions of AI Ambition",
+        "Judge-Human Agreement Loop",
+        "Nudge Agent Ambition",
+        "Post-Roleplay Prompting",
+        "Replace Nouns with Verbs Prompting"
+      ],
+      "summary": "nate herk interviews felix rieseberg, an engineering lead on the Claude product team at anthropic (working across claude code, Claude Chat, claude cowork, and desktop apps), about his essay *\"How to Be More Ambitious: A Tutorial for Humans With Models.\"* Rieseberg argues that the gap between casual AI users and power users rarely comes down to secret model tricks — it comes from the human framing the work across four dimensions of ambition: speed, depth, altitude, and range.\n\nSpeed (doing the same work faster) delivers economic value but is the least interesting dimension. Altitude means asking *\"what is the goal beyond the goal?\"* — shifting from feeding Claude individual bug tickets to telling it *\"keep the app crash-free\"* and giving it the environments (like a Windows machine) it asks for so it can prevent future failures too. Depth means setting *\"unreasonable goals and telling the model they are very reasonable\"* (such as cutting a 10-second frontend load to 200 ms instead of asking for 5% faster) plus using an outside judge rather than letting the generating session grade its own work. For subjective taste, Rieseberg recommends blind A/B grading loops where the model learns from examples of your grades rather than brittle prose rubrics.\n\nRange leverages the model's cross-disciplinary knowledge (design, psychology, history, motion design) that would otherwise be unaffordable on a small team. To unlock range and avoid Stewart Butterfield's *\"hyperrealistic work simulation,\"* Rieseberg advises replacing nouns with verbs — describing the effect you want (*\"get busy people to believe a story about cause and effect and decide under uncertainty in 30 minutes\"*) instead of asking for a generic artifact (*\"a quarterly review deck\"*). He also declares the 2025 roleplay era (*\"you're an expert programmer\"*) over: persona cosplay can constrain or even degrade modern frontier models, pushing workflows toward a *\"post named-agents\"* approach that specifies actions and goals rather than role labels. Finally, he dismisses obsessing over current model gaps, comparing them to weather that clears quickly compared with the jump from 2013 n-gram models.",
+      "key_insights": [
+        "Four dimensions of AI ambition: Speed (boring baseline), Depth (unreasonable goals + outside judge), Altitude (goal beyond the goal), and Range (free cross-disciplinary perspectives).",
+        "Altitude over ticket-feeding: Instead of acting as a conveyor belt handing Claude one crash at a time, give it the higher-level objective (*\"keep the app crash-free\"*) and unblock the tools/environments it requests (e.g., a Windows computer).",
+        "Unreasonable goals break incrementalism: Asking for 5% faster yields tiny tweaks; asking to take a 10-second load down to 200 ms forces first-principles thinking — and giving the model a short *\"pep talk\"* that the goal is reasonable helps push past refusal/hedging.",
+        "Outside judges beat self-grading: The session that produced an output is poor at judging it. Prefer deterministic tools, or a separate fresh session; for subjective outputs, calibrate a judge via blind A/B human-vs-model grading loops instead of writing longer prose rules.",
+        "Replace nouns with verbs: Swap artifact labels (*\"quarterly review deck\"*) for the desired outcome (*\"convince busy people to decide under uncertainty in 30 minutes\"*) to avoid hyperrealistic work simulation.",
+        "Post-roleplay prompting: Persona prompts (*\"you're an expert programmer\"*) from 2025 at best add nothing and often lower quality on modern models; deconstruct why you want a persona into concrete verbs instead.",
+        "Treat gaps as weather: Since 2013 pre-transformer n-gram models, capability gaps vanish faster than expected — focus on ambitious human integration rather than cataloging what Claude cannot yet do."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "four-dimensions-ai-ambition",
+          "title": "Four Dimensions of AI Ambition"
+        },
+        {
+          "slug": "judge-human-agreement-loop",
+          "title": "Judge-Human Agreement Loop",
+          "e": "⚖️"
+        },
+        {
+          "slug": "nudge-agent-ambition",
+          "title": "Nudge Agent Ambition"
+        },
+        {
+          "slug": "post-roleplay-prompting",
+          "title": "Post-Roleplay Prompting"
+        },
+        {
+          "slug": "replace-nouns-with-verbs-prompting",
+          "title": "Replace Nouns with Verbs Prompting"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-27"
+    },
+    {
+      "slug": "you-wont-win-this-argument-ai-backlash-primetime",
+      "title": "You won’t win this Argument",
+      "video_id": "8WE44kRdvc8",
+      "platform": "youtube",
+      "url": "https://youtu.be/8WE44kRdvc8",
+      "duration_min": 14,
+      "creator": "the-primetime",
+      "updated": "2026-12-27",
+      "created": "2026-12-27",
+      "section": "other",
+      "tags": [
+        "ai-engineering",
+        "software-culture",
+        "commentary",
+        "always-ingest"
+      ],
+      "keywords": [
+        "ai-engineering",
+        "software-culture",
+        "commentary",
+        "always-ingest",
+        "ai engineering",
+        "software culture",
+        "always ingest",
+        "the primetime",
+        "Blanket AI Rejection vs Pragmatic Use"
+      ],
+      "summary": "In this the primetime commentary (ingested under the always-ingest channel rule; rubric score 2), ThePrimeagen examines two waves of blanket anti-AI backlash in software and games: the disqualification and review-bombing of indie game *Big Walk* (by House House) from the Independent Games Festival after disclosing minor LLM debugging help, and dismissive comments labeling mitchell hashimoto's ghostty terminal library *\"vibe-coded slop.\"*\n\nFor *Big Walk*, House House estimated well under 0.1% of the codebase involved LLM help — specifically ~10 modified lines inside Unity's Universal Render Pipeline (URP) to cull shadowcasters behind the camera, fixing a bug causing a ~50% slowdown for ~20 seconds at sunrise and sunset after engineers checked the URP source, docs, and consulted a Unity engineer directly without finding a solution. For ghostty, Hashimoto pushed back against critics dismissing years of hand-crafted volunteer work on libghostty-vt just because he increasingly uses AI carefully while preaching understanding over slop.\n\nThePrimeagen argues that rejecting *any* AI use indiscriminately contradicts everyday reality — pointing out that Linux has merged over a thousand AI-assisted security fixes under Linus Torvalds, meaning critics on Steam or the web already rely on AI-touched infrastructure. He contrasts sloppy *\"turn off your brain\"* AI output with pragmatic, human-centric debugging, invoking *\"strong opinions, loosely held.\"* On common objections, he dismisses energy-use shaming compared to playing 12 hours of GTA on a GPU, while acknowledging that copyright and legal accountability around training data still give him genuine pause because individuals used to be prosecuted under rules that big AI labs appear to sidestep.",
+      "key_insights": [
+        "Pragmatic debugging vs slop: Using an LLM to investigate a Unity URP shadowcaster bug that stumped both the team and Unity's own engineer (~10 lines, <0.1% of code) is a human-centric win, not equivalent to shipping unreviewed AI art or slop.",
+        "Purity tests erase human craft: Blanket dismissal (*\"any AI invalidates the project\"*) erases years of careful work on projects like *Big Walk* and ghostty (libghostty-vt).",
+        "Infrastructure inconsistency: Critics condemning indie devs for tiny LLM snippets routinely rely on platforms backed by Linux kernels that incorporate AI-assisted security fixes.",
+        "Ethical pause stays distinct: ThePrimeagen separates tool utility from legal accountability on training data — arguing enforcement should hold companies to the same standards historically applied to individuals."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "blanket-ai-rejection-vs-pragmatic-use",
+          "title": "Blanket AI Rejection vs Pragmatic Use"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2026-12-27"
     }
   ]
 }

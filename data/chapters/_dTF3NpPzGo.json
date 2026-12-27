@@ -1,0 +1,54 @@
+{
+ "video_id": "_dTF3NpPzGo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "What is slop?"
+  },
+  {
+   "start_seconds": 161,
+   "title": "Measuring sloppy writing"
+  },
+  {
+   "start_seconds": 229,
+   "title": "Why build another benchmark"
+  },
+  {
+   "start_seconds": 344,
+   "title": "Can a model write like me?"
+  },
+  {
+   "start_seconds": 439,
+   "title": "10 scripts, 5 drafts, 4 judges"
+  },
+  {
+   "start_seconds": 554,
+   "title": "What gets measured"
+  },
+  {
+   "start_seconds": 670,
+   "title": "How the judges score"
+  },
+  {
+   "start_seconds": 758,
+   "title": "Judges prefer their own models"
+  },
+  {
+   "start_seconds": 826,
+   "title": "Human A/B checks"
+  },
+  {
+   "start_seconds": 855,
+   "title": "What it cost"
+  },
+  {
+   "start_seconds": 920,
+   "title": "What we learned"
+  },
+  {
+   "start_seconds": 981,
+   "title": "How to write better with AI"
+  }
+ ]
+}

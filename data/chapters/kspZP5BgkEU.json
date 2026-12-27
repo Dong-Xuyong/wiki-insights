@@ -1,0 +1,54 @@
+{
+ "video_id": "kspZP5BgkEU",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: beyond the AI engineer"
+  },
+  {
+   "start_seconds": 79,
+   "title": "Code got free, so the bottleneck moved"
+  },
+  {
+   "start_seconds": 184,
+   "title": "8x more code, only 30% faster shipping"
+  },
+  {
+   "start_seconds": 279,
+   "title": "Can machines do code review?"
+  },
+  {
+   "start_seconds": 482,
+   "title": "The theory of constraints"
+  },
+  {
+   "start_seconds": 540,
+   "title": "The next bottlenecks: ops and security"
+  },
+  {
+   "start_seconds": 681,
+   "title": "What agents won't eat: deciding what good means"
+  },
+  {
+   "start_seconds": 825,
+   "title": "Essential complexity and the spec"
+  },
+  {
+   "start_seconds": 994,
+   "title": "The product engineer"
+  },
+  {
+   "start_seconds": 1185,
+   "title": "The junior developer problem"
+  },
+  {
+   "start_seconds": 1377,
+   "title": "For people who love the craft"
+  },
+  {
+   "start_seconds": 1511,
+   "title": "What to do now"
+  }
+ ]
+}

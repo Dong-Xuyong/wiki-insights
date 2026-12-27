@@ -1,0 +1,75 @@
+{
+  "slug": "claude-engineering-lead-top-1-percent-felix-rieseberg-nate-herk",
+  "sections": [
+    {
+      "title": "Four dimensions of AI ambition",
+      "items": [
+        {
+          "e": "🧭",
+          "q": "What are Felix Rieseberg's four dimensions of AI ambition?",
+          "a": "**Speed** (faster baseline), **Depth** (higher quality via unreasonable goals + outside judge), **Altitude** (the goal beyond the goal), and **Range** (cross-disciplinary expertise)."
+        },
+        {
+          "e": "🚀",
+          "q": "Why does Felix call speed the most boring dimension?",
+          "a": "Speed keeps you inside your existing workflow with little prompting creativity; the magic shows up when AI does things **previously impossible**, not just **faster**."
+        },
+        {
+          "e": "🏔️",
+          "q": "What does 'altitude' mean when prompting Claude?",
+          "a": "Ask **why you're doing the task** and state the **goal beyond the goal** — e.g. telling Claude to **keep the app crash-free** instead of feeding it one bug at a time."
+        },
+        {
+          "e": "🛠️",
+          "q": "How did Felix's role change once he raised the altitude on crashes?",
+          "a": "Instead of acting as a conveyor belt of bugs, his job shifted to **giving Claude new capabilities** it asked for, like a **Windows computer** to debug Windows crashes."
+        }
+      ]
+    },
+    {
+      "title": "Depth: unreasonable goals and outside judges",
+      "items": [
+        {
+          "e": "🎯",
+          "q": "Why should you ask for unreasonable goals instead of 5% gains?",
+          "a": "Asking for 5% faster yields **minor tweaks**; asking to drop load time from **10 seconds to 200 ms** forces first-principles rethinking (and a quick **pep talk** pushes past hedging)."
+        },
+        {
+          "e": "⚖️",
+          "q": "Why shouldn't the same session judge its own output?",
+          "a": "The session that **produced the result** is consistently weak at grading it; use an **external tool** or at minimum a **fresh separate session** as an outside judge."
+        },
+        {
+          "e": "🧪",
+          "q": "How do you calibrate a judge for subjective taste like editing or PR reviews?",
+          "a": "Run a **blind A/B grading loop** where you and the model grade separately, compare verdicts, and let the judge **learn from examples** instead of trying to spell out taste in prose."
+        }
+      ]
+    },
+    {
+      "title": "Range and post-roleplay prompting",
+      "items": [
+        {
+          "e": "🔄",
+          "q": "Why does Felix advise replacing nouns with verbs in prompts?",
+          "a": "Artifact nouns like 'quarterly review deck' trigger **hyperrealistic work simulation**; verbs force you to state the **actual effect** you want (educate, convince, decide under uncertainty)."
+        },
+        {
+          "e": "🌍",
+          "q": "How do you unlock 'range' in practice?",
+          "a": "Pull in **free outside disciplines** — like asking for Oscar/Emmy-style **motion design** in a slide deck or perspectives from historians and psychologists you don't have on staff."
+        },
+        {
+          "e": "🎭",
+          "q": "Why is 2025-style roleplay prompting ('you're an expert programmer') fading?",
+          "a": "At best it adds nothing and often **degrades frontier model output**; deconstruct why you'd pick a persona into **verb-first instructions** instead."
+        },
+        {
+          "e": "🌦️",
+          "q": "How should you think about today's AI capability gaps?",
+          "a": "Treat gaps **like weather**: since 2013 n-gram models they vanish quickly, so spend energy on **ambitious human integration** rather than cataloging limitations."
+        }
+      ]
+    }
+  ]
+}
