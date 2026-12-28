@@ -1,0 +1,70 @@
+{
+ "video_id": "kiClTcJUnhc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Unix vs. OS/360: the scaling problem"
+  },
+  {
+   "start_seconds": 360,
+   "title": "Meet CJ & Harrison"
+  },
+  {
+   "start_seconds": 420,
+   "title": "Introducing Flows in Claude Managed Agents"
+  },
+  {
+   "start_seconds": 545,
+   "title": "Why single agents hit a wall"
+  },
+  {
+   "start_seconds": 840,
+   "title": "How dynamic workflows work"
+  },
+  {
+   "start_seconds": 1045,
+   "title": "Demo: stock watchlist scanner"
+  },
+  {
+   "start_seconds": 1400,
+   "title": "From console to production: tuning each phase"
+  },
+  {
+   "start_seconds": 1935,
+   "title": "Q&A, round 1"
+  },
+  {
+   "start_seconds": 3885,
+   "title": "Bug Hunter: multi-agent PR review"
+  },
+  {
+   "start_seconds": 4035,
+   "title": "Explainer Studio: flows that make videos"
+  },
+  {
+   "start_seconds": 4335,
+   "title": "Laziness, self-bias & goal drift"
+  },
+  {
+   "start_seconds": 4520,
+   "title": "Agent safety at scale"
+  },
+  {
+   "start_seconds": 4805,
+   "title": "Declare, contain, detect"
+  },
+  {
+   "start_seconds": 4875,
+   "title": "Separating the brain from the hands"
+  },
+  {
+   "start_seconds": 5270,
+   "title": "Credential vaults & locking down tools"
+  },
+  {
+   "start_seconds": 5505,
+   "title": "Wrap-up + Q&A, round 2"
+  }
+ ]
+}

@@ -1,0 +1,62 @@
+{
+ "video_id": "tZycGA_Fbfo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "From experiments to enterprise agents"
+  },
+  {
+   "start_seconds": 88,
+   "title": "Missing production foundations"
+  },
+  {
+   "start_seconds": 174,
+   "title": "The agent and supporting frameworks"
+  },
+  {
+   "start_seconds": 246,
+   "title": "Registration, local development and the paved path"
+  },
+  {
+   "start_seconds": 387,
+   "title": "Review, containers and Kubernetes deployment"
+  },
+  {
+   "start_seconds": 494,
+   "title": "Reviewed custom MCP servers"
+  },
+  {
+   "start_seconds": 587,
+   "title": "MCP gateway authentication and routing"
+  },
+  {
+   "start_seconds": 708,
+   "title": "Logs, traces and gateway metrics"
+  },
+  {
+   "start_seconds": 841,
+   "title": "LangGraph policies and human approval"
+  },
+  {
+   "start_seconds": 1019,
+   "title": "Threads, runs and memory checkpoints"
+  },
+  {
+   "start_seconds": 1188,
+   "title": "Agent tracking and evaluation records"
+  },
+  {
+   "start_seconds": 1407,
+   "title": "Filtering sensitive inputs"
+  },
+  {
+   "start_seconds": 1465,
+   "title": "Context optimization and token reduction demos"
+  },
+  {
+   "start_seconds": 1653,
+   "title": "Build the framework around every agent"
+  }
+ ]
+}

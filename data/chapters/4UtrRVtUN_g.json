@@ -1,0 +1,50 @@
+{
+ "video_id": "4UtrRVtUN_g",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: Greptile and why companies build their own"
+  },
+  {
+   "start_seconds": 82,
+   "title": "What makes a great review agent"
+  },
+  {
+   "start_seconds": 158,
+   "title": "The simple version: sandbox, agent, webhook"
+  },
+  {
+   "start_seconds": 235,
+   "title": "What goes wrong"
+  },
+  {
+   "start_seconds": 362,
+   "title": "Fix 1: Better prompts and fewer nitpicks"
+  },
+  {
+   "start_seconds": 464,
+   "title": "Fix 2: A dataset of historical PRs"
+  },
+  {
+   "start_seconds": 542,
+   "title": "Fix 3: Model inversion"
+  },
+  {
+   "start_seconds": 664,
+   "title": "Fix 4: Codebase context"
+  },
+  {
+   "start_seconds": 756,
+   "title": "Docs, tickets and a living wiki"
+  },
+  {
+   "start_seconds": 866,
+   "title": "Fix 5: Autonomous testing with computer use"
+  },
+  {
+   "start_seconds": 965,
+   "title": "Fix 6: Cheaper models for most subtasks"
+  }
+ ]
+}

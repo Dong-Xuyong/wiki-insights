@@ -1,0 +1,42 @@
+{
+ "video_id": "bU5gDVyu_28",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "\"It depends\" — on what?"
+  },
+  {
+   "start_seconds": 74,
+   "title": "Understanding and execution"
+  },
+  {
+   "start_seconds": 162,
+   "title": "Why structure matters"
+  },
+  {
+   "start_seconds": 287,
+   "title": "The two risks of every change"
+  },
+  {
+   "start_seconds": 416,
+   "title": "Disposable software"
+  },
+  {
+   "start_seconds": 479,
+   "title": "Durable software"
+  },
+  {
+   "start_seconds": 594,
+   "title": "Making software more disposable"
+  },
+  {
+   "start_seconds": 725,
+   "title": "Lowering the cost of rigor"
+  },
+  {
+   "start_seconds": 950,
+   "title": "The answer"
+  }
+ ]
+}
