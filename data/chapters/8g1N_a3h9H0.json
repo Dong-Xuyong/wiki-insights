@@ -1,0 +1,34 @@
+{
+ "video_id": "8g1N_a3h9H0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "A synthetic prompt and the cost of redundant work"
+  },
+  {
+   "start_seconds": 94,
+   "title": "Observe tokens, latency and prompt versions"
+  },
+  {
+   "start_seconds": 146,
+   "title": "Candidate disagreement and production variance"
+  },
+  {
+   "start_seconds": 240,
+   "title": "Prefix caching and optimizing instructions with DSPy and GEPA"
+  },
+  {
+   "start_seconds": 360,
+   "title": "Smaller models and benchmark overfitting"
+  },
+  {
+   "start_seconds": 450,
+   "title": "Three comparisons in a shadow evaluation"
+  },
+  {
+   "start_seconds": 526,
+   "title": "Human review and paired release criteria"
+  }
+ ]
+}

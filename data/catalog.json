@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 659,
-  "insightsCount": 646,
-  "conceptCount": 4106,
+  "videoCount": 663,
+  "insightsCount": 650,
+  "conceptCount": 4123,
   "sections": [
     {
       "id": "architecture",
@@ -54,11 +54,11 @@
     "architecture": 8,
     "agents": 184,
     "systems": 37,
-    "build": 76,
+    "build": 77,
     "human": 30,
     "performance": 75,
-    "mind": 57,
-    "relationships": 80,
+    "mind": 58,
+    "relationships": 82,
     "other": 112
   },
   "videos": [
@@ -50176,6 +50176,258 @@
       ],
       "conceptCount": 1,
       "added": "2026-12-27"
+    },
+    {
+      "slug": "housing-market-freeze-buyers-leverage-graham-stephan",
+      "title": "It’s Official: The Housing Market Is Absolutely F*d",
+      "video_id": "S2JqYQwSf48",
+      "platform": "youtube",
+      "url": "https://youtu.be/S2JqYQwSf48",
+      "duration_min": 17,
+      "creator": "graham-stephan",
+      "updated": "2026-12-29",
+      "created": "2026-12-29",
+      "section": "build",
+      "tags": [
+        "personal-finance",
+        "housing",
+        "investing"
+      ],
+      "keywords": [
+        "personal-finance",
+        "housing",
+        "investing",
+        "personal finance",
+        "graham stephan",
+        "Five Percent Housing Rule",
+        "Housing Purchase Downside Test",
+        "Mortgage Lock-In",
+        "Rent vs Buy Housing"
+      ],
+      "summary": "graham stephan describes the US housing market in late 2026 as a freeze: home sales are near their lowest since the 1990s, mortgage rates reached 7.5%, and sellers outnumber buyers by 73%. Owners with cheaper existing mortgages are reluctant to move, while buyers face high prices and ownership costs.\n\nHe argues that homes do not always appreciate, citing prolonged stagnation in Japan and historical US data, and that conditions differ sharply by city. Renting a starter home was cheaper than buying in all of the largest US metropolitan areas he cites.\n\nFor financially stable buyers who plan to stay 7–10 years, he sees negotiating opportunities with sellers who need to move. He advises making the purchase work without assuming appreciation or refinancing.",
+      "key_insights": [
+        "Distinguish a sudden price crash from a prolonged freeze or sideways correction.",
+        "Evaluate local jobs, migration, housing supply, and price range rather than the national market alone.",
+        "Compare total monthly costs of renting and buying; Graham considers a 10–20% ownership premium reasonable for stability and control.",
+        "Look for sellers motivated by divorce, retirement, inheritance, or relocation.",
+        "Stress-test the purchase with no price appreciation, no refinancing, and ongoing maintenance costs."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "five-percent-housing-rule",
+          "title": "Five Percent Housing Rule",
+          "e": "🏠"
+        },
+        {
+          "slug": "housing-purchase-downside-test",
+          "title": "Housing Purchase Downside Test"
+        },
+        {
+          "slug": "mortgage-lock-in",
+          "title": "Mortgage Lock-In"
+        },
+        {
+          "slug": "rent-vs-buy-housing",
+          "title": "Rent vs Buy Housing",
+          "e": "🏠"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-29"
+    },
+    {
+      "slug": "improve-fascia-health-mobility-pain-andrew-huberman",
+      "title": "Improve Fascia for Health, Mobility & Pain Relief",
+      "video_id": "B4dLttZy77I",
+      "platform": "youtube",
+      "url": "https://youtu.be/B4dLttZy77I",
+      "duration_min": 96,
+      "creator": "andrew-huberman",
+      "updated": "2026-12-29",
+      "created": "2026-12-29",
+      "section": "relationships",
+      "tags": [
+        "health",
+        "mobility",
+        "fascia",
+        "pain"
+      ],
+      "keywords": [
+        "health",
+        "mobility",
+        "fascia",
+        "pain",
+        "andrew huberman",
+        "Couch Stretch Hip Extension",
+        "Fascia Movement Integration",
+        "Fascial Plasticity",
+        "Gentle Gradual Myofascial Release"
+      ],
+      "summary": "andrew huberman explains fascia as a body-wide network of connective tissue surrounding muscles, organs, and other structures. It contains many sensory endings, and its layers need to slide relative to one another. Repeated limited movement, aging, imbalance, and injury can reduce that sliding and contribute to stiffness and pain.\n\nHe compares adaptation of fascia with neuroplasticity: mechanical loading signals fibroblasts to remodel collagen, even though collagen itself turns over slowly. He emphasizes elasticity, posture, and pain reduction rather than flexibility alone.\n\nThe practical tools are brief daily multi-joint end-range movements, bouncing or skipping for elastic recoil, gentle self-myofascial release, and paying attention to bodily sensation. He recommends working both sides and avoiding painful force.",
+      "key_insights": [
+        "At least once a day, bring each knee behind the glutes in a comfortable hip-flexor stretch, using a couch or a stool behind a standing desk.",
+        "Alternate gentle dynamic movement near the end of range with static stretching.",
+        "Movement hydrates the spaces between fascial layers; drinking extra water does not solve local fascial stiffness by itself.",
+        "Use softer tools first on painful areas and only gradually increase pressure.",
+        "Do a couple of minutes of multi-joint movements such as lunges, downward dog, or 90/90 hip stretches before training.",
+        "Add brief bouncing, skipping, or rope jumping, even about 30 seconds a day.",
+        "Notice where tension changes during gentle twisting, and train both sides."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "couch-stretch-hip-extension",
+          "title": "Couch Stretch Hip Extension",
+          "e": "🧘"
+        },
+        {
+          "slug": "fascia-movement-integration",
+          "title": "Fascia Movement Integration",
+          "e": "🪢"
+        },
+        {
+          "slug": "fascial-plasticity",
+          "title": "Fascial Plasticity"
+        },
+        {
+          "slug": "gentle-gradual-myofascial-release",
+          "title": "Gentle Gradual Myofascial Release"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-29"
+    },
+    {
+      "slug": "lessons-at-40-vinh-giang",
+      "title": "I Just Turned 40. If You're In Your 20's or 30's, Watch This",
+      "video_id": "F0Z_13KLyvA",
+      "platform": "youtube",
+      "url": "https://youtu.be/F0Z_13KLyvA",
+      "duration_min": 26,
+      "creator": "vinh-giang",
+      "updated": "2026-12-29",
+      "created": "2026-12-29",
+      "section": "relationships",
+      "tags": [
+        "habits",
+        "relationships",
+        "communication",
+        "personal-growth"
+      ],
+      "keywords": [
+        "habits",
+        "relationships",
+        "communication",
+        "personal-growth",
+        "personal growth",
+        "vinh giang",
+        "Do It Tired",
+        "Friendship = Proximity + Frequency",
+        "Identity Diversification",
+        "Start Connection in the Other Person's World"
+      ],
+      "summary": "vinh giang shares lessons from turning 40, addressing people in their twenties and thirties. He encourages remaining open to new adult friendships, since his friendship with Ali Turay, formed in his late twenties, opened up new interests and a podcast.\n\nSeveral lessons concern bringing life into the present: take small mini-retirements instead of postponing enjoyment until retirement, try things before deciding they are not for you, and schedule three postponed activities. He diversifies his identity beyond work and has returned to strength training to have more energy for other people.\n\nOn relationships, he advises being the first to enter another person's world. Writing his book taught him to show up daily and focus on future readers; when tempted to quit, he distinguishes a loss of meaning from temporary fatigue.",
+      "key_insights": [
+        "Stay open to close friendships made as an adult around shared values.",
+        "Treat every audience or opportunity seriously; you never know who is watching.",
+        "Practice living well now through short trips and breaks.",
+        "Connect by first taking interest in what the other person enjoys.",
+        "Pick three postponed things and put them on the calendar.",
+        "Build an identity with several parts outside work, including activities done only for fun.",
+        "If you want to quit because the work no longer matters, stop; if you are tired or frustrated, rest and return.",
+        "Stay close to the people your work helps, and redefine success for your current stage of life."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "do-it-tired",
+          "title": "Do It Tired"
+        },
+        {
+          "slug": "friendship-proximity-frequency",
+          "title": "Friendship = Proximity + Frequency",
+          "e": "📍"
+        },
+        {
+          "slug": "identity-diversification",
+          "title": "Identity Diversification"
+        },
+        {
+          "slug": "connection-start-in-others-world",
+          "title": "Start Connection in the Other Person's World"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2026-12-29"
+    },
+    {
+      "slug": "radical-surrender-grief-control-anna-lembke-doac",
+      "title": "There's A Hidden Switch Inside You That Ignites Right Before Death! | Dr Anna Lembke",
+      "video_id": "IxI3B_XdulQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/IxI3B_XdulQ",
+      "duration_min": 115,
+      "creator": "anna-lembke",
+      "updated": "2026-12-29",
+      "created": "2026-12-29",
+      "section": "mind",
+      "tags": [
+        "habits",
+        "emotions",
+        "mental-health",
+        "grief"
+      ],
+      "keywords": [
+        "habits",
+        "emotions",
+        "mental-health",
+        "grief",
+        "mental health",
+        "anna lembke",
+        "Addiction to Control",
+        "Controlled Surrender",
+        "Deep Listening",
+        "Pleasure-Pain Balance",
+        "Update the Mind Map to Reality"
+      ],
+      "summary": "steven bartlett talks with psychiatrist anna lembke on the diary of a ceo about her book Radical Surrender. After her infant son Lucas died at six weeks, she spent years trying to control her life and eventually reached a point of surrender, which she describes as accepting uncertainty and regaining vitality.\n\nLembke links spiritual experiences to a network centered on the periaqueductal gray, emphasizing that this research is emerging. She pairs radical surrender with the serenity prayer: accept what cannot be changed and change what can. She explains resistance to reality through the mind's internal maps and argues that people often cling to familiar misery because it is predictable.\n\nSurrender, in her account, leads to action: once reality is acknowledged, take the next right step. For compulsive behavior she suggests recording which habit causes repeated regret, totaling a week's use with timeline followback, and addressing the stress that precedes the habit. She recommends quiet prayer or meditation even for nonbelievers.",
+      "key_insights": [
+        "Separate what you can change from what you must accept.",
+        "When reality conflicts with your mental map, update the map rather than defending it.",
+        "Support someone in distress by being present and listening instead of immediately giving advice.",
+        "Notice familiar misery: predictability can keep an unrewarding pattern alive.",
+        "Track a regretted habit over a full week to see its cumulative time and money cost.",
+        "Address upstream stress; one patient stopped smoking after arranging a calming walk before coming home to her children."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "addiction-to-control",
+          "title": "Addiction to Control",
+          "e": "🎛️"
+        },
+        {
+          "slug": "controlled-surrender",
+          "title": "Controlled Surrender"
+        },
+        {
+          "slug": "deep-listening",
+          "title": "Deep Listening",
+          "e": "👂"
+        },
+        {
+          "slug": "pleasure-pain-balance",
+          "title": "Pleasure-Pain Balance",
+          "e": "⚖️"
+        },
+        {
+          "slug": "mind-map-update-to-reality",
+          "title": "Update the Mind Map to Reality"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2026-12-29"
     }
   ]
 }

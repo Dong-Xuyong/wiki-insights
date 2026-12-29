@@ -1,0 +1,30 @@
+{
+ "video_id": "G_em1hHPnXY",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Kimi K3.1 open model release"
+  },
+  {
+   "start_seconds": 54,
+   "title": "Distillation accusations and defenses"
+  },
+  {
+   "start_seconds": 123,
+   "title": "Coding benchmarks and evaluation harnesses"
+  },
+  {
+   "start_seconds": 166,
+   "title": "Restrictions on cybersecurity capabilities"
+  },
+  {
+   "start_seconds": 231,
+   "title": "Testing 3D horse generation"
+  },
+  {
+   "start_seconds": 329,
+   "title": "Sponsor segment for Mobbin"
+  }
+ ]
+}

@@ -1,0 +1,58 @@
+{
+ "video_id": "dZgA6btnb_s",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 107,
+   "title": "Why LLMs and financial numbers don't mix"
+  },
+  {
+   "start_seconds": 242,
+   "title": "Models cite numbers, code does the math"
+  },
+  {
+   "start_seconds": 270,
+   "title": "Building a citation registry from SEC filings"
+  },
+  {
+   "start_seconds": 363,
+   "title": "How Kepler answers a question end to end"
+  },
+  {
+   "start_seconds": 507,
+   "title": "Structuring facts: value, unit, scale, period"
+  },
+  {
+   "start_seconds": 588,
+   "title": "Hybrid search and re-ranking on turbopuffer"
+  },
+  {
+   "start_seconds": 690,
+   "title": "Tenant isolation and security"
+  },
+  {
+   "start_seconds": 757,
+   "title": "Making every number traceable"
+  },
+  {
+   "start_seconds": 882,
+   "title": "Stripping what can't be verified"
+  },
+  {
+   "start_seconds": 1001,
+   "title": "What plain RAG gets wrong"
+  },
+  {
+   "start_seconds": 1112,
+   "title": "Kepler in action"
+  },
+  {
+   "start_seconds": 1186,
+   "title": "Where the guarantees end"
+  }
+ ]
+}

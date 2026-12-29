@@ -1,0 +1,58 @@
+{
+ "video_id": "5O6jLtoeKrg",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 40,
+   "title": "An agent that escaped its sandbox"
+  },
+  {
+   "start_seconds": 127,
+   "title": "Autonomy vs. blast radius"
+  },
+  {
+   "start_seconds": 184,
+   "title": "The layered defense toolbox"
+  },
+  {
+   "start_seconds": 213,
+   "title": "Identity and trust"
+  },
+  {
+   "start_seconds": 304,
+   "title": "Prompt and input defense"
+  },
+  {
+   "start_seconds": 369,
+   "title": "The rule of two"
+  },
+  {
+   "start_seconds": 396,
+   "title": "Tool and action governance"
+  },
+  {
+   "start_seconds": 461,
+   "title": "The Morse code attack"
+  },
+  {
+   "start_seconds": 518,
+   "title": "Sandboxing and DNS exfiltration"
+  },
+  {
+   "start_seconds": 573,
+   "title": "Data protection and memory"
+  },
+  {
+   "start_seconds": 692,
+   "title": "Governance and observability"
+  },
+  {
+   "start_seconds": 798,
+   "title": "Recap: three priorities"
+  }
+ ]
+}

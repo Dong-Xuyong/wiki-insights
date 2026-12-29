@@ -1,0 +1,50 @@
+{
+ "video_id": "adfw3xJBx1o",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 28,
+   "title": "Monzo by the numbers"
+  },
+  {
+   "start_seconds": 97,
+   "title": "The Slack agent that went viral"
+  },
+  {
+   "start_seconds": 171,
+   "title": "10% of merged PRs, 1,800 tasks a day"
+  },
+  {
+   "start_seconds": 231,
+   "title": "LLMs = lots of little multipliers"
+  },
+  {
+   "start_seconds": 304,
+   "title": "The MCP gateway"
+  },
+  {
+   "start_seconds": 359,
+   "title": "Agent orchestration in a sandbox"
+  },
+  {
+   "start_seconds": 517,
+   "title": "The agent as a building block"
+  },
+  {
+   "start_seconds": 607,
+   "title": "Incident mode and on-call"
+  },
+  {
+   "start_seconds": 732,
+   "title": "Non-engineers shipping changes"
+  },
+  {
+   "start_seconds": 777,
+   "title": "Why keep building it in-house"
+  }
+ ]
+}
