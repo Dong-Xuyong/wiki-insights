@@ -1,0 +1,45 @@
+{
+  "slug": "levent-alpoge-riemann-ai-mathematics-primetime",
+  "sections": [
+    {
+      "title": "The proof and its aftermath",
+      "items": [
+        {
+          "e": "📜",
+          "q": "How was the claimed Riemann hypothesis proof announced?",
+          "a": "With a **four-page note** and **17 million lines of Lean**, rather than a conventional paper written for mathematicians."
+        },
+        {
+          "e": "🗜️",
+          "q": "What happened to the formal proof after release?",
+          "a": "Others reduced it to about **112,000 lines**, then created a roughly **477,000-line** version intended to be more readable."
+        }
+      ]
+    },
+    {
+      "title": "Future of AI mathematics",
+      "items": [
+        {
+          "e": "🏢",
+          "q": "Why could AI concentration change mathematical research?",
+          "a": "If only frontier labs have the best models and compute, **advanced mathematics could become concentrated** inside those labs unless **open models** catch up."
+        },
+        {
+          "e": "🔐",
+          "q": "What dangerous outcome does The Primeagen consider?",
+          "a": "Labs might discover and withhold results such as **much faster factoring**, which could threaten **current cryptography**."
+        },
+        {
+          "e": "🧑‍🏫",
+          "q": "What role does he expect humans to keep?",
+          "a": "Humans can turn **messy but verified machine output** into **understandable ideas** that lead to new methods."
+        },
+        {
+          "e": "⚖️",
+          "q": "Why might further AI progress be hard to judge?",
+          "a": "When leading models solve most everyday tasks, distinguishing improvements requires **strong expertise** and **harder problems**."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,55 @@
+{
+  "slug": "seven-chatgpt-prompts-personal-growth-jay-shetty",
+  "sections": [
+    {
+      "title": "Understanding yourself",
+      "items": [
+        {
+          "e": "🪞",
+          "q": "Why use AI for self-reflection instead of only journaling?",
+          "a": "Introspection tends to produce a **self-serving narrative**. Writing thoughts out and asking AI to challenge them creates **cognitive distance**."
+        },
+        {
+          "e": "📋",
+          "q": "How do you run an AI-assisted life audit?",
+          "a": "Rate each area of life from **1 to 10**, describe it honestly, and ask AI to identify **patterns, areas of self-deception**, and one change per area."
+        },
+        {
+          "e": "🔁",
+          "q": "How can AI help reveal a self-sabotage pattern?",
+          "a": "Describe **five situations** where you stalled or quit and ask for the **shared fear, belief, and hidden payoff**."
+        },
+        {
+          "e": "🧭",
+          "q": "Where should personal principles come from?",
+          "a": "Ask AI to extract **five to seven principles** from your own **regrets, proud moments, and hard lessons**."
+        }
+      ]
+    },
+    {
+      "title": "Conversations, habits, and emotions",
+      "items": [
+        {
+          "e": "💬",
+          "q": "What should you ask AI before a difficult conversation?",
+          "a": "Ask it to clarify **the outcome you need**, suggest honest wording, and **role-play the other person** so you can practice."
+        },
+        {
+          "e": "🌱",
+          "q": "How should an AI accountability partner track a habit?",
+          "a": "Start with a habit **too small to fail**, check in with one specific question, and **adjust the system** when you struggle."
+        },
+        {
+          "e": "🌊",
+          "q": "How do you explore a disproportionate emotional reaction?",
+          "a": "Describe the event, emotion, and intensity, then ask AI to ask **one question at a time** about deeper patterns. AI **does not replace a therapist**."
+        },
+        {
+          "e": "✉️",
+          "q": "What is the purpose of writing a letter you will never send?",
+          "a": "AI reflects back the **core emotions and unmet needs** in an unfiltered draft, helping you put unfinished feelings into words."
+        }
+      ]
+    }
+  ]
+}

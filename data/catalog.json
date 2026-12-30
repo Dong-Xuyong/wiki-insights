@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 663,
-  "insightsCount": 650,
-  "conceptCount": 4123,
+  "videoCount": 668,
+  "insightsCount": 655,
+  "conceptCount": 4134,
   "sections": [
     {
       "id": "architecture",
@@ -52,14 +52,14 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 184,
+    "agents": 185,
     "systems": 37,
     "build": 77,
     "human": 30,
     "performance": 75,
     "mind": 58,
-    "relationships": 82,
-    "other": 112
+    "relationships": 83,
+    "other": 115
   },
   "videos": [
     {
@@ -50428,6 +50428,254 @@
       ],
       "conceptCount": 5,
       "added": "2026-12-29"
+    },
+    {
+      "slug": "claude-code-answer-engine-optimization-nate-herk",
+      "title": "These 5 Claude Skills Are the New SEO",
+      "video_id": "koGxM6asj0U",
+      "platform": "youtube",
+      "url": "https://youtu.be/koGxM6asj0U",
+      "duration_min": 21,
+      "creator": "nate-herk",
+      "updated": "2026-12-30",
+      "created": "2026-12-30",
+      "section": "agents",
+      "tags": [
+        "ai-search",
+        "claude-code",
+        "evals",
+        "marketing"
+      ],
+      "keywords": [
+        "ai-search",
+        "claude-code",
+        "evals",
+        "marketing",
+        "ai search",
+        "claude code",
+        "nate herk",
+        "Answer Engine Optimization",
+        "Claude Code Skills",
+        "Repeated AI Visibility Tracking"
+      ],
+      "summary": "nate herk tested how ChatGPT, Claude, and Perplexity answer his customers' questions. His community was named in nine of nine answers for one question, while his new AI consultant certification was named in none. He explains that AI assistants usually search the web and rely on third-party lists, reviews, forums, and videos.\n\nHe demonstrates a Claude Code project with five skills: set up a business profile and buyer questions, audit whether AI crawlers can read the site, track mentions and citations, draft outreach, and draft page fixes. The workflow stores its context in project files and runs weekly for about $5 in API fees.\n\nHe recommends earning legitimate mentions through verifiable evidence and honest customer reviews, and avoiding fake lists, fake accounts, and hidden prompts.",
+      "key_insights": [
+        "Build a list of buyer questions in the words customers use, mixing best-of, local, comparison, and branded questions.",
+        "Check robots.txt and ensure pages serve real text without requiring JavaScript; Nate found one of his sites returned only eight words.",
+        "Treat llms.txt as optional; he cites a study of about 300,000 sites that found no measurable effect on citations.",
+        "Repeat each question three times per assistant and separate mentions from citations, and branded from unbranded questions.",
+        "For gaps, inspect the pages the AI read and prioritize outreach to pages that named competitors.",
+        "Rewrite weak pages to answer directly, include comparisons, real prices, recent dates, and who is not a good fit.",
+        "Save new business context and experiment logs in the project so the agent does not need repeated explanations."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "answer-engine-optimization",
+          "title": "Answer Engine Optimization"
+        },
+        {
+          "slug": "claude-code-skills",
+          "title": "Claude Code Skills",
+          "e": "📋"
+        },
+        {
+          "slug": "repeated-ai-visibility-tracking",
+          "title": "Repeated AI Visibility Tracking"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-30"
+    },
+    {
+      "slug": "jre-2602-brian-cory-dobbs",
+      "title": "Joe Rogan Experience #2602 - Brian Cory Dobbs",
+      "video_id": "gkJM4dHATmQ",
+      "platform": "youtube",
+      "url": "https://youtu.be/gkJM4dHATmQ",
+      "duration_min": 170,
+      "creator": "joe-rogan",
+      "updated": "2026-12-30",
+      "created": "2026-12-30",
+      "section": "other",
+      "tags": [
+        "podcast",
+        "space",
+        "entertainment"
+      ],
+      "keywords": [
+        "podcast",
+        "space",
+        "entertainment",
+        "joe rogan"
+      ],
+      "summary": "joe rogan talks with brian cory dobbs, director of the documentary *Blue Planet Red*. Dobbs argues that many NASA images of Mars show artificial structures, including the Cydonia face and pyramid-like landforms, and that Viking lander experiments indicated microbial life. These are the guest's claims; the interpretations are speculative and are not established science.\n\nDobbs recounts how he moved from digital media and public relations into presenting other researchers' images. He credits contributors such as Gary and discusses image processing, distinguishing conventional magnification from deconvolved upscaling.\n\nLater they discuss hypotheses he supports about ancient structures on Earth and Mars, a nuclear catastrophe, electrical events, and possible fossil traces. Rogan occasionally questions the images, while both express interest in further investigation.",
+      "key_insights": [
+        "Dobbs interprets Mars landforms such as the Cydonia face and triangular mounds as artificial.",
+        "Dobbs claims the Viking biology experiments detected active microbial life and that a separate organics test led scientists to dismiss the result.",
+        "The conversation touches on how image enhancement, including deconvolution, can affect what viewers think an image shows.",
+        "Dobbs describes his role as promoting and presenting the work of other Mars researchers rather than being a primary researcher.",
+        "The episode is off Dong's eight goals and is recorded because Joe Rogan is an always-ingest channel."
+      ],
+      "has_insights": true,
+      "concepts": [],
+      "conceptCount": 0,
+      "added": "2026-12-30"
+    },
+    {
+      "slug": "levent-alpoge-riemann-ai-mathematics-primetime",
+      "title": "The Biggest Troll in Math",
+      "video_id": "jkAqb_hcqoY",
+      "platform": "youtube",
+      "url": "https://youtu.be/jkAqb_hcqoY",
+      "duration_min": 18,
+      "creator": "the-primetime",
+      "updated": "2026-12-30",
+      "created": "2026-12-30",
+      "section": "other",
+      "tags": [
+        "ai",
+        "math",
+        "formal-verification"
+      ],
+      "keywords": [
+        "ai",
+        "math",
+        "formal-verification",
+        "formal verification",
+        "the primetime",
+        "Machine-Checked but Unexplained Proof",
+        "Math-First AI Capability Frontier"
+      ],
+      "summary": "The Primeagen discusses Levent Alpöge's November 20 announcement of a claimed proof of the Riemann hypothesis: a four-page note accompanied by 14 zip files containing 17 million lines of Lean. The community reportedly reduced the formalization to about 112,000 lines and then produced a roughly 477,000-line, more readable version. On December 7, Alpöge reportedly released eight more claims, including the ABC conjecture.\n\nHe outlines pessimistic outcomes: frontier mathematicians may become concentrated in labs with private models and abundant compute, and labs could withhold dangerous mathematical discoveries, such as faster factoring, that he points out would weaken cryptography.\n\nHe leans toward an optimistic view in which people turn messy machine-checked results into understandable mathematics and gain new insights. He also wonders whether progress will become harder to recognize as strong models become difficult to distinguish without deep expertise.",
+      "key_insights": [
+        "Treat a machine-checked proof and a human-understandable explanation as different deliverables.",
+        "The initial huge formalization became a starting point that others compressed and rewrote.",
+        "Open models matter for keeping advanced AI-assisted research accessible outside frontier labs.",
+        "Comparing capable frontier models requires expertise and difficult problems."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "machine-checked-but-unexplained-proof",
+          "title": "Machine-Checked but Unexplained Proof"
+        },
+        {
+          "slug": "math-first-ai-capability-frontier",
+          "title": "Math-First AI Capability Frontier"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-30"
+    },
+    {
+      "slug": "mac-studio-cluster-local-llm-memory-alex-ziskind",
+      "title": "I Thought 512GB of RAM Was Enough",
+      "video_id": "zeiaiG3zZNs",
+      "platform": "youtube",
+      "url": "https://youtu.be/zeiaiG3zZNs",
+      "duration_min": 16,
+      "creator": "alex-ziskind",
+      "updated": "2026-12-30",
+      "created": "2026-12-30",
+      "section": "relationships",
+      "tags": [
+        "local-ai",
+        "inference",
+        "hardware"
+      ],
+      "keywords": [
+        "local-ai",
+        "inference",
+        "hardware",
+        "local ai",
+        "alex ziskind",
+        "Distributed Local LLM Parallelism",
+        "Local Open-Source Models Mac Studio",
+        "Realistic Local Inference Benchmarking"
+      ],
+      "summary": "alex ziskind tries to run very large local models on a cluster of Mac Studios. A single 512 GB Mac could comfortably load only the smallest of his five chosen models, so he connected multiple machines and used tensor parallelism, splitting every layer across machines over Thunderbolt 5.\n\nUsing a coding task that builds a monitoring dashboard, he compares model quality, reasoning effort, prompt processing, and generation speed across M3 Ultra and M5 Ultra clusters. Some models passed a short benchmark and then failed on the longer task through the MLX server.\n\nAdding two 256 GB machines made a previously working model fail under an even split. He concludes that many coding tasks could be handled by the smaller flash model, which solved three further challenges and was two to four times faster than the larger model, and recommends matching machines when splitting models evenly.",
+      "key_insights": [
+        "Try a smaller or more quantized model first; larger models are not always necessary.",
+        "Lower reasoning effort when a model spends tens of thousands of tokens thinking without producing the requested output.",
+        "Measure prompt processing separately from generation speed.",
+        "Benchmark with realistic multi-thousand-token tasks through the same server used in practice.",
+        "With even splits, the smallest machine limits the cluster; use matching machines or distribute work unevenly.",
+        "Four older Macs were faster than two newer ones on his test but used more than twice the power."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "distributed-local-llm-parallelism",
+          "title": "Distributed Local LLM Parallelism"
+        },
+        {
+          "slug": "local-open-source-models-mac-studio",
+          "title": "Local Open-Source Models Mac Studio",
+          "e": "🖥️"
+        },
+        {
+          "slug": "realistic-local-inference-benchmarking",
+          "title": "Realistic Local Inference Benchmarking"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-30"
+    },
+    {
+      "slug": "seven-chatgpt-prompts-personal-growth-jay-shetty",
+      "title": "Stop Wasting ChatGPT on Emails. 7 Ways to Use It to Change Your Life",
+      "video_id": "pcsOZ3buHtM",
+      "platform": "youtube",
+      "url": "https://youtu.be/pcsOZ3buHtM",
+      "duration_min": 20,
+      "creator": "jay-shetty",
+      "updated": "2026-12-30",
+      "created": "2026-12-30",
+      "section": "other",
+      "tags": [
+        "habits",
+        "self-reflection",
+        "communication",
+        "ai"
+      ],
+      "keywords": [
+        "habits",
+        "self-reflection",
+        "communication",
+        "ai",
+        "self reflection",
+        "jay shetty",
+        "AI Rehearsal for Difficult Conversations",
+        "AI-Assisted Self-Reflection",
+        "Bare-Minimum Habit Floor"
+      ],
+      "summary": "jay shetty argues that ChatGPT is more useful as an external thinking partner than as a tool only for emails and grammar. Citing Emily Pronin's work on the introspection illusion, he says people rationalize their own behavior; writing thoughts down and asking an AI to reorganize and challenge them creates cognitive distance.\n\nHe gives seven prompts: a life audit across major areas, an analysis of five situations of quitting or self-sabotage, a personal code of five to seven principles drawn from lived experience, rehearsal of a difficult conversation, a tiny-habit accountability system, exploration of a strong emotional reaction, and an unsent letter.\n\nHe repeatedly asks the AI to be direct, yet notes that ChatGPT is not a therapist and that depression, trauma, or crisis require professional help. The clip comes from a fuller episode.",
+      "key_insights": [
+        "Rate each life area from 1 to 10, describe it honestly, and ask for patterns, self-deceptions, and one high-momentum change per area.",
+        "Present several failures together and ask what fear, belief, and hidden payoff they share.",
+        "Build a personal operating system from your own regrets, proud moments, and hard lessons rather than generic advice.",
+        "Prepare difficult conversations by identifying the needed outcome, choosing honest wording, and role-playing the other person.",
+        "Set up accountability around a habit too small to fail, one check-in question, and an instruction to adjust the system instead of abandoning it.",
+        "For strong emotions, name the event, feeling, and intensity, and ask the AI to ask one question at a time."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-difficult-conversation-rehearsal",
+          "title": "AI Rehearsal for Difficult Conversations"
+        },
+        {
+          "slug": "ai-assisted-self-reflection",
+          "title": "AI-Assisted Self-Reflection"
+        },
+        {
+          "slug": "bare-minimum-habit-floor",
+          "title": "Bare-Minimum Habit Floor"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-30"
     }
   ]
 }

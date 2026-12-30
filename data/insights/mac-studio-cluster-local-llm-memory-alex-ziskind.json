@@ -1,0 +1,50 @@
+{
+  "slug": "mac-studio-cluster-local-llm-memory-alex-ziskind",
+  "sections": [
+    {
+      "title": "Splitting models across machines",
+      "items": [
+        {
+          "e": "🔗",
+          "q": "What is the difference between pipeline and tensor parallelism?",
+          "a": "**Pipeline parallelism** assigns consecutive layers to each machine. **Tensor parallelism** splits every layer so all machines work on **each token together**."
+        },
+        {
+          "e": "🧠",
+          "q": "Why did adding more memory make a model stop working?",
+          "a": "The model was **split evenly**, so the smaller 256 GB Macs ran out of room. With even splits, the **smallest machine** sets the limit."
+        },
+        {
+          "e": "💻",
+          "q": "What hardware does Alex recommend for an MLX cluster?",
+          "a": "Use **matching Macs** if the runtime splits the model evenly, or modify the distribution so larger machines take **more of the model**."
+        }
+      ]
+    },
+    {
+      "title": "Testing local models",
+      "items": [
+        {
+          "e": "🧪",
+          "q": "Why are short benchmarks insufficient for local models?",
+          "a": "A model can load and pass a **128-token test** yet fail during a **longer real task** or through the serving layer."
+        },
+        {
+          "e": "⏱️",
+          "q": "Which two speeds should be measured separately?",
+          "a": "**Prompt processing** and **token generation**. A newer chip was faster at generating but, with one model, slower at reading prompts."
+        },
+        {
+          "e": "🎚️",
+          "q": "What can help when a reasoning model thinks without producing output?",
+          "a": "Reduce the **reasoning effort**. Lowering it to low let the models finish the dashboard task."
+        },
+        {
+          "e": "🪶",
+          "q": "When is a smaller local model the better choice?",
+          "a": "When it solves the actual task. The smaller flash model solved **three further coding challenges** and ran **two to four times faster**."
+        }
+      ]
+    }
+  ]
+}

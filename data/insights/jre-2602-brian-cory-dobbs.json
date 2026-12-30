@@ -1,0 +1,45 @@
+{
+  "slug": "jre-2602-brian-cory-dobbs",
+  "sections": [
+    {
+      "title": "Claims about Mars",
+      "items": [
+        {
+          "e": "🔴",
+          "q": "What is the main subject of this episode?",
+          "a": "Brian Cory Dobbs presents **Mars images** that he interprets as evidence of **artificial structures and past life**."
+        },
+        {
+          "e": "🔬",
+          "q": "What does Dobbs claim about the Viking experiments?",
+          "a": "He claims the biology experiments indicated **microbial life**, and that a separate **organics test** led to dismissing those results."
+        },
+        {
+          "e": "🏔️",
+          "q": "How does Dobbs argue that the Cydonia face is artificial?",
+          "a": "He cites a **fractal analysis** that he says flagged the face as significantly different from its surroundings, and compares Mars landforms with **pyramids on Earth**."
+        }
+      ]
+    },
+    {
+      "title": "How the images are presented",
+      "items": [
+        {
+          "e": "🖼️",
+          "q": "Why does image processing matter in this discussion?",
+          "a": "Enhancement such as **deconvolution** can change an image's appearance, so viewers should distinguish **original images from enhanced versions**."
+        },
+        {
+          "e": "🎬",
+          "q": "How does Dobbs describe his own role?",
+          "a": "He uses his background in **digital media and public relations** to present and promote the work of **other Mars researchers**."
+        },
+        {
+          "e": "🧭",
+          "q": "How should these claims be treated?",
+          "a": "As **speculative interpretations** by the guest. Asking what a natural geological process would produce helps separate **appearance from evidence**."
+        }
+      ]
+    }
+  ]
+}

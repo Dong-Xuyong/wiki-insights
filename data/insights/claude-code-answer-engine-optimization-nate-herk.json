@@ -1,0 +1,55 @@
+{
+  "slug": "claude-code-answer-engine-optimization-nate-herk",
+  "sections": [
+    {
+      "title": "How AI chooses recommendations",
+      "items": [
+        {
+          "e": "🔎",
+          "q": "Where do AI assistants get information for recommendations?",
+          "a": "They usually **search the web** and draw heavily on **third-party pages** such as comparison articles, reviews, forums, and videos."
+        },
+        {
+          "e": "🤖",
+          "q": "What prevents AI crawlers from reading a website?",
+          "a": "Blocking rules in **robots.txt** or pages whose text appears only after **JavaScript runs**. Serve the real text immediately."
+        },
+        {
+          "e": "📝",
+          "q": "Which questions should you use to test visibility?",
+          "a": "Use the **actual questions buyers type**: best-of, local, comparison, and branded questions, because each type draws on different sources."
+        }
+      ]
+    },
+    {
+      "title": "Measuring and improving",
+      "items": [
+        {
+          "e": "🎲",
+          "q": "Why repeat the same question across AI assistants?",
+          "a": "Answers change between runs. Nate asks **three assistants three times each** and tracks **mentions and citations** separately."
+        },
+        {
+          "e": "📊",
+          "q": "Why separate branded and unbranded questions?",
+          "a": "Questions containing your name inflate visibility. Nate appeared in **61% of all answers** but only **44% of unbranded ones**."
+        },
+        {
+          "e": "🤝",
+          "q": "What should you do when AI never mentions you?",
+          "a": "Find the **pages it cited instead** and offer those authors **verifiable evidence**, such as a demo or real numbers. Keep outreach as drafts for human review."
+        },
+        {
+          "e": "🛠️",
+          "q": "What makes a page easier for AI to use as an answer?",
+          "a": "A **direct answer at the start**, comparisons, real prices, recent dates, and an honest statement of **who it is not for**."
+        },
+        {
+          "e": "🚫",
+          "q": "Which AI visibility tactics should be avoided?",
+          "a": "Avoid **self-promotional fake lists**, fake forum accounts, and **hidden prompt injections**; they manipulate answers and can violate platform rules."
+        }
+      ]
+    }
+  ]
+}

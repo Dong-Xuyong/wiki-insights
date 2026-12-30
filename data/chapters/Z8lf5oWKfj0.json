@@ -1,0 +1,46 @@
+{
+ "video_id": "Z8lf5oWKfj0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 110,
+   "title": "When Coding Agents Clicked"
+  },
+  {
+   "start_seconds": 264,
+   "title": "Tell Agents What You Care About"
+  },
+  {
+   "start_seconds": 579,
+   "title": "Where the Opportunities Are"
+  },
+  {
+   "start_seconds": 895,
+   "title": "Unknown Unknowns & Grill Me"
+  },
+  {
+   "start_seconds": 1183,
+   "title": "How to Stand Out"
+  },
+  {
+   "start_seconds": 1563,
+   "title": "The Spec-Driven Development Failure"
+  },
+  {
+   "start_seconds": 1848,
+   "title": "Models, Harnesses & Effort Levels"
+  },
+  {
+   "start_seconds": 2127,
+   "title": "How to Get Started"
+  },
+  {
+   "start_seconds": 2491,
+   "title": "What's Next for Matt"
+  }
+ ]
+}

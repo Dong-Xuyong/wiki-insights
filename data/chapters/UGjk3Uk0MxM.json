@@ -1,0 +1,94 @@
+{
+ "video_id": "UGjk3Uk0MxM",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Workshop setup"
+  },
+  {
+   "start_seconds": 143,
+   "title": "Why you need to be able to swap models"
+  },
+  {
+   "start_seconds": 188,
+   "title": "The four models"
+  },
+  {
+   "start_seconds": 318,
+   "title": "Benchmarks vs your scenario"
+  },
+  {
+   "start_seconds": 338,
+   "title": "Test 1: counting letters"
+  },
+  {
+   "start_seconds": 468,
+   "title": "Fixing it with prompt engineering"
+  },
+  {
+   "start_seconds": 518,
+   "title": "Test 2: RAG and groundedness"
+  },
+  {
+   "start_seconds": 783,
+   "title": "Test 3: image input"
+  },
+  {
+   "start_seconds": 978,
+   "title": "Switching languages"
+  },
+  {
+   "start_seconds": 1033,
+   "title": "Test 4: tool calling"
+  },
+  {
+   "start_seconds": 1263,
+   "title": "Test 5: tool calling in a loop"
+  },
+  {
+   "start_seconds": 1438,
+   "title": "Agents with LangChain v1"
+  },
+  {
+   "start_seconds": 1577,
+   "title": "Parallel tool calls"
+  },
+  {
+   "start_seconds": 1827,
+   "title": "Evals with string checks"
+  },
+  {
+   "start_seconds": 2022,
+   "title": "Q&A: eval frameworks"
+  },
+  {
+   "start_seconds": 2112,
+   "title": "LLM as a judge"
+  },
+  {
+   "start_seconds": 2407,
+   "title": "ASSERT: evals from a spec"
+  },
+  {
+   "start_seconds": 2612,
+   "title": "ASSERT results across models"
+  },
+  {
+   "start_seconds": 2752,
+   "title": "Prompt optimization with DSPy"
+  },
+  {
+   "start_seconds": 2872,
+   "title": "A DSPy prompt for Mistral"
+  },
+  {
+   "start_seconds": 2962,
+   "title": "Anthropic and citations"
+  },
+  {
+   "start_seconds": 3032,
+   "title": "Wrap-up"
+  }
+ ]
+}

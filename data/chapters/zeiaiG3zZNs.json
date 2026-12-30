@@ -1,0 +1,26 @@
+{
+ "video_id": "zeiaiG3zZNs",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Memory Limits"
+  },
+  {
+   "start_seconds": 241,
+   "title": "Clustering Macs"
+  },
+  {
+   "start_seconds": 434,
+   "title": "Real World Benchmarks"
+  },
+  {
+   "start_seconds": 556,
+   "title": "M3 vs M5"
+  },
+  {
+   "start_seconds": 720,
+   "title": "Scaling Problems"
+  }
+ ]
+}

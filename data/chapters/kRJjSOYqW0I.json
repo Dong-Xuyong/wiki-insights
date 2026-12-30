@@ -1,0 +1,66 @@
+{
+ "video_id": "kRJjSOYqW0I",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: shipping on evidence, not vibes"
+  },
+  {
+   "start_seconds": 88,
+   "title": "What Harbor is"
+  },
+  {
+   "start_seconds": 217,
+   "title": "Architecture: tasks, environments, verifiers"
+  },
+  {
+   "start_seconds": 368,
+   "title": "Trajectories, jobs and oracles"
+  },
+  {
+   "start_seconds": 478,
+   "title": "Example: fixing a failing migration"
+  },
+  {
+   "start_seconds": 648,
+   "title": "Verifiers as black-box integration tests"
+  },
+  {
+   "start_seconds": 861,
+   "title": "Running at scale in parallel sandboxes"
+  },
+  {
+   "start_seconds": 1024,
+   "title": "Harbor with Phoenix"
+  },
+  {
+   "start_seconds": 1237,
+   "title": "How the Phoenix team uses Harbor"
+  },
+  {
+   "start_seconds": 1507,
+   "title": "Q&A: how Harbor orchestrates runs"
+  },
+  {
+   "start_seconds": 1764,
+   "title": "Q&A: complex systems and data size"
+  },
+  {
+   "start_seconds": 2001,
+   "title": "Case study: steering agents to a SQL tool"
+  },
+  {
+   "start_seconds": 2314,
+   "title": "Demo: datasets and experiments in Phoenix"
+  },
+  {
+   "start_seconds": 2650,
+   "title": "Demo: comparing jobs task by task"
+  },
+  {
+   "start_seconds": 2911,
+   "title": "Regression tests and skills"
+  }
+ ]
+}
