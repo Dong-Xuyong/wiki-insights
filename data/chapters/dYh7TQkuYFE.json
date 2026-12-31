@@ -1,0 +1,38 @@
+{
+ "video_id": "dYh7TQkuYFE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Three recurring agent failure modes"
+  },
+  {
+   "start_seconds": 82,
+   "title": "Level one: verify the deliverable"
+  },
+  {
+   "start_seconds": 123,
+   "title": "Level two: independent extraction and source checks"
+  },
+  {
+   "start_seconds": 164,
+   "title": "Level three: adversarial and fresh review"
+  },
+  {
+   "start_seconds": 242,
+   "title": "A memory leak and an overstated fix"
+  },
+  {
+   "start_seconds": 417,
+   "title": "Accounting that balances to the penny"
+  },
+  {
+   "start_seconds": 533,
+   "title": "A demand letter and a missed renewal"
+  },
+  {
+   "start_seconds": 695,
+   "title": "Packaging the review method as agent skills"
+  }
+ ]
+}

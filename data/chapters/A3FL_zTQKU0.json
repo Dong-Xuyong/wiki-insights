@@ -1,0 +1,54 @@
+{
+ "video_id": "A3FL_zTQKU0",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 71,
+   "title": "When the agent ignores your tool"
+  },
+  {
+   "start_seconds": 167,
+   "title": "The harness changes the results"
+  },
+  {
+   "start_seconds": 231,
+   "title": "Public benchmarks vs. your own evals"
+  },
+  {
+   "start_seconds": 334,
+   "title": "Designing evals like a scientist"
+  },
+  {
+   "start_seconds": 425,
+   "title": "Trace the whole pipeline"
+  },
+  {
+   "start_seconds": 530,
+   "title": "Choose what you measure"
+  },
+  {
+   "start_seconds": 588,
+   "title": "Quality gates that actually stop work"
+  },
+  {
+   "start_seconds": 680,
+   "title": "The human review bottleneck"
+  },
+  {
+   "start_seconds": 740,
+   "title": "When the agent's record can't be trusted"
+  },
+  {
+   "start_seconds": 801,
+   "title": "Production is truth"
+  },
+  {
+   "start_seconds": 905,
+   "title": "When to escalate to a human"
+  }
+ ]
+}

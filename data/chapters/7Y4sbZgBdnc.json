@@ -1,0 +1,46 @@
+{
+ "video_id": "7Y4sbZgBdnc",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Is the harness dead?"
+  },
+  {
+   "start_seconds": 69,
+   "title": "From prompt engineer to harness engineer"
+  },
+  {
+   "start_seconds": 122,
+   "title": "What's inside an agent harness"
+  },
+  {
+   "start_seconds": 179,
+   "title": "Peak harness, and the backlash"
+  },
+  {
+   "start_seconds": 300,
+   "title": "What the research says"
+  },
+  {
+   "start_seconds": 376,
+   "title": "The data flywheel"
+  },
+  {
+   "start_seconds": 454,
+   "title": "The harness unlocks the next frontier"
+  },
+  {
+   "start_seconds": 727,
+   "title": "What models can't absorb: infra, trust, efficiency"
+  },
+  {
+   "start_seconds": 861,
+   "title": "What's next for harnesses"
+  },
+  {
+   "start_seconds": 1056,
+   "title": "Long live the harness"
+  }
+ ]
+}

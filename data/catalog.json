@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 668,
-  "insightsCount": 655,
-  "conceptCount": 4134,
+  "videoCount": 671,
+  "insightsCount": 658,
+  "conceptCount": 4142,
   "sections": [
     {
       "id": "architecture",
@@ -55,11 +55,11 @@
     "agents": 185,
     "systems": 37,
     "build": 77,
-    "human": 30,
+    "human": 31,
     "performance": 75,
     "mind": 58,
     "relationships": 83,
-    "other": 115
+    "other": 117
   },
   "videos": [
     {
@@ -50676,6 +50676,163 @@
       ],
       "conceptCount": 3,
       "added": "2026-12-30"
+    },
+    {
+      "slug": "invented-ai-philosopher-cognitive-sovereignty-andrea-colamedici",
+      "title": "I Invented a Philosopher with AI. Critics Loved Him | Andrea Colamedici | TED",
+      "video_id": "Wm_ty0r23iU",
+      "platform": "youtube",
+      "url": "https://youtu.be/Wm_ty0r23iU",
+      "duration_min": 14,
+      "creator": "andrea-colamedici",
+      "updated": "2026-12-31",
+      "created": "2026-12-31",
+      "section": "other",
+      "tags": [
+        "ai",
+        "critical-thinking",
+        "writing"
+      ],
+      "keywords": [
+        "ai",
+        "critical-thinking",
+        "writing",
+        "critical thinking",
+        "andrea colamedici",
+        "AI Writing Slop Traits",
+        "Cognitive Sovereignty"
+      ],
+      "summary": "andrea colamedici shows an audience two passages about hypnocracy, his term for power exercised through overwhelming and contradictory information. The passage full of supposed signs of AI writing was his imitation of a machine; the other was produced by AI in dialogue with him. He concludes that style is an unreliable guide to authorship.\n\nIn 2025 he published a book under the invented name of Jianwei Xun, written with two AI systems that he asked to attack his theses. Critics praised and interviewed the fictional author, and after he revealed the hoax, readers continued to cite the concepts.\n\nHe argues that people increasingly think inside environments designed by others. He calls cognitive sovereignty the ability to recognize and change those conditions, and he encourages using AI while continuing to question its influence.",
+      "key_insights": [
+        "Judge the substance of a text; punctuation, lists of three, and contrasting phrases do not prove who wrote it.",
+        "Ask AI to attack your thesis so that the tool creates friction rather than agreement.",
+        "Before relying on an information environment, ask who designed it, what it makes easier and harder to think, and how you can change it.",
+        "Check whether AI is helping you think or becoming a substitute for your own thinking."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "ai-writing-slop-traits",
+          "title": "AI Writing Slop Traits"
+        },
+        {
+          "slug": "cognitive-sovereignty",
+          "title": "Cognitive Sovereignty"
+        }
+      ],
+      "conceptCount": 2,
+      "added": "2026-12-31"
+    },
+    {
+      "slug": "jre-mma-show-192-john-danaher-gordon-ryan",
+      "title": "JRE MMA Show #192 with John Danaher & Gordon Ryan",
+      "video_id": "aQM9Z-h_VzM",
+      "platform": "youtube",
+      "url": "https://youtu.be/aQM9Z-h_VzM",
+      "duration_min": 172,
+      "creator": "joe-rogan",
+      "updated": "2026-12-31",
+      "created": "2026-12-31",
+      "section": "human",
+      "tags": [
+        "training",
+        "martial-arts",
+        "jiu-jitsu",
+        "mental-fitness"
+      ],
+      "keywords": [
+        "training",
+        "martial-arts",
+        "jiu-jitsu",
+        "mental-fitness",
+        "martial arts",
+        "jiu jitsu",
+        "mental fitness",
+        "joe rogan",
+        "Defense-First Competition Preparation",
+        "Desirable Difficulty Learning",
+        "Sport Skill over Conditioning"
+      ],
+      "summary": "joe rogan talks with john danaher and gordon ryan about jiu-jitsu, their Kingsway academy, injuries, and the growth of professional grappling.\n\nRyan describes preparing for a match by first training escapes from the opponent's best positions and then creating unfamiliar situations for that opponent. Both guests discuss practicing under pressure, treating exchanges as practice rather than defending one's ego, and pacing long matches by increasing intensity gradually.\n\nOn physical preparation, Danaher says that after a basic fitness baseline, domain-specific efficiency matters most for endurance. He recommends general strength, strength endurance, and flexibility, with simple bodyweight exercises for recreational athletes.",
+      "key_insights": [
+        "Begin competition preparation by identifying and defending the opponent's strongest attacks.",
+        "Deliberately start from bad positions to learn both attacks and escapes under stress.",
+        "In long contests, start below maximum intensity and increase it as the opponent tires.",
+        "Improve technique and leverage before assuming fatigue requires more conditioning.",
+        "Combine strength, strength endurance, and flexibility in general preparation."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "defense-first-competition-preparation",
+          "title": "Defense-First Competition Preparation"
+        },
+        {
+          "slug": "desirable-difficulty-learning",
+          "title": "Desirable Difficulty Learning",
+          "e": "🧗"
+        },
+        {
+          "slug": "sport-skill-over-conditioning",
+          "title": "Sport Skill over Conditioning"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-31"
+    },
+    {
+      "slug": "set-goals-2027-goal-wheel-vanessa-van-edwards",
+      "title": "How to Set Goals for 2027 (8 Exercises to Plan Your Year)",
+      "video_id": "nQ82aWmTQvo",
+      "platform": "youtube",
+      "url": "https://youtu.be/nQ82aWmTQvo",
+      "duration_min": 74,
+      "creator": "vanessa-van-edwards",
+      "updated": "2026-12-31",
+      "created": "2026-12-31",
+      "section": "other",
+      "tags": [
+        "goals",
+        "habits",
+        "relationships",
+        "communication"
+      ],
+      "keywords": [
+        "goals",
+        "habits",
+        "relationships",
+        "communication",
+        "vanessa van edwards",
+        "Annual Goal Wheel",
+        "Past Year Review",
+        "Social Wealth and Mutual Support"
+      ],
+      "summary": "vanessa van edwards leads a live class on planning 2027. She begins by naming the past year in one word, noting the support received, and reframing goals as a list of wins: concrete pictures of what success looks like. Her goal wheel covers professional life, social life, family, personal passions, spiritual life, and health.\n\nHer central argument is that relationships support every other goal. Participants rate their social wealth, map the people and conversations behind past turning points, choose whom to invest in, reconnect with, or reset, and audit recent communication. They then score each area of the wheel from 1 to 5 and pick a skill tied to the weakest area.\n\nDr. Emily Wolbers contributes a segment on attention and self-authorship. A substantial part of the second half promotes a course and answers audience questions.",
+      "key_insights": [
+        "Choose one word or phrase that captures the past year, and save it as part of a yearly archive.",
+        "Describe wins in each life area instead of writing only a list of tasks.",
+        "Write down the people and conversations behind each past turning point.",
+        "List people to grow closer to, new kinds of people to meet, and difficult relationships to reset.",
+        "Reach out to someone who repeatedly came to mind during the review and propose spending more time together.",
+        "Improve the technical or people skill most closely tied to the lowest-rated area."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "annual-goal-wheel",
+          "title": "Annual Goal Wheel"
+        },
+        {
+          "slug": "past-year-review",
+          "title": "Past Year Review"
+        },
+        {
+          "slug": "social-wealth-mutual-support",
+          "title": "Social Wealth and Mutual Support"
+        }
+      ],
+      "conceptCount": 3,
+      "added": "2026-12-31"
     }
   ]
 }
