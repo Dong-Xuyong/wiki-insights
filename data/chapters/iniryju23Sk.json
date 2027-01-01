@@ -1,0 +1,58 @@
+{
+ "video_id": "iniryju23Sk",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 43,
+   "title": "When controls fail"
+  },
+  {
+   "start_seconds": 63,
+   "title": "The $900M Revlon payment mistake"
+  },
+  {
+   "start_seconds": 298,
+   "title": "What this has to do with AI agents"
+  },
+  {
+   "start_seconds": 322,
+   "title": "Humans aren’t deterministic either"
+  },
+  {
+   "start_seconds": 367,
+   "title": "Approaches that don’t work"
+  },
+  {
+   "start_seconds": 452,
+   "title": "Control 1: An agent registry"
+  },
+  {
+   "start_seconds": 587,
+   "title": "Control 2: Risk-based review"
+  },
+  {
+   "start_seconds": 707,
+   "title": "Control 3: Tools follow purpose"
+  },
+  {
+   "start_seconds": 882,
+   "title": "Control 4: Shared evals"
+  },
+  {
+   "start_seconds": 977,
+   "title": "Control 5: Ending approval fatigue"
+  },
+  {
+   "start_seconds": 1087,
+   "title": "Putting it all together"
+  },
+  {
+   "start_seconds": 1112,
+   "title": "Why cars have brakes"
+  }
+ ]
+}

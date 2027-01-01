@@ -1,0 +1,38 @@
+{
+ "video_id": "q4WC4TowkBo",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Why \"done\" isn't done"
+  },
+  {
+   "start_seconds": 197,
+   "title": "What it takes to trust agent output"
+  },
+  {
+   "start_seconds": 574,
+   "title": "Give agents goals they can check"
+  },
+  {
+   "start_seconds": 1051,
+   "title": "Closing the feedback loop"
+  },
+  {
+   "start_seconds": 1721,
+   "title": "Making everything feedback-loopable"
+  },
+  {
+   "start_seconds": 2189,
+   "title": "The moment the agent knows it's not done"
+  },
+  {
+   "start_seconds": 2373,
+   "title": "LLM judges and eval baselines"
+  },
+  {
+   "start_seconds": 3212,
+   "title": "Q&A"
+  }
+ ]
+}

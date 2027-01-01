@@ -1,8 +1,8 @@
 {
   "generated": true,
-  "videoCount": 671,
-  "insightsCount": 658,
-  "conceptCount": 4142,
+  "videoCount": 677,
+  "insightsCount": 664,
+  "conceptCount": 4167,
   "sections": [
     {
       "id": "architecture",
@@ -52,13 +52,13 @@
   ],
   "sectionCounts": {
     "architecture": 8,
-    "agents": 185,
+    "agents": 188,
     "systems": 37,
     "build": 77,
-    "human": 31,
-    "performance": 75,
+    "human": 32,
+    "performance": 76,
     "mind": 58,
-    "relationships": 83,
+    "relationships": 84,
     "other": 117
   },
   "videos": [
@@ -50833,6 +50833,373 @@
       ],
       "conceptCount": 3,
       "added": "2026-12-31"
+    },
+    {
+      "slug": "anthropic-claude-desktop-data-collection-primetime",
+      "title": "WTF is Anthropic doing",
+      "video_id": "oyUTSZy9RPo",
+      "platform": "youtube",
+      "url": "https://youtu.be/oyUTSZy9RPo",
+      "duration_min": 15,
+      "creator": "the-primetime",
+      "updated": "2027-01-01",
+      "created": "2027-01-01",
+      "section": "agents",
+      "tags": [
+        "ai",
+        "privacy",
+        "security"
+      ],
+      "keywords": [
+        "ai",
+        "privacy",
+        "security",
+        "the primetime",
+        "Agent Security & Permissions",
+        "Code Review Agent Blueprint (Model Inversion)",
+        "Institutional Trust for Agents",
+        "Local Open-Source Models Mac Studio"
+      ],
+      "summary": "the primetime comments on reports from late December 2026 that the Claude desktop app collected device and system information, including machine identifiers, hardware details, local network information, usernames, working directories, and repository URLs. He places the reports after earlier backlash to restrictions anthropic announced on certain research, and criticizes several public statements by people associated with the company about AI behavior and moral status.\n\nHe reads Anthropic's response: the company said it had removed a fraud-prevention test run on fewer than 10 percent of free, Pro, Max, and Ultra accounts, not on Team or Enterprise accounts; that the test did not read chats, documents, or typed content; and that collected information was being deleted. Anthropic said the purpose was to identify bulk fake accounts and resale of access. The host questions whether deleting original data removes everything learned from it and is critical of wording that described users as confused.\n\nHe speculates that inadequate review of an AI-assisted change could explain the breadth of collection, explicitly presenting this as his own suspicion. He concludes that many competing and local models are now good enough that an individual user can stop relying on one provider.",
+      "key_insights": [
+        "A desktop AI tool may have access to sensitive local context, including usernames and repository URLs; review what it collects.",
+        "Anthropic reported that the test affected fewer than 10 percent of consumer accounts and excluded Team and Enterprise accounts.",
+        "Vague release notes such as enhanced fraud detection make it harder for reviewers and users to see the scope of a change.",
+        "Comparing several hosted and local models reduces dependence on a single AI provider."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-security-permissions",
+          "title": "Agent Security & Permissions",
+          "e": "🔒"
+        },
+        {
+          "slug": "code-review-agent-model-inversion",
+          "title": "Code Review Agent Blueprint (Model Inversion)",
+          "e": "🔄"
+        },
+        {
+          "slug": "institutional-trust-for-agents",
+          "title": "Institutional Trust for Agents"
+        },
+        {
+          "slug": "local-open-source-models-mac-studio",
+          "title": "Local Open-Source Models Mac Studio",
+          "e": "🖥️"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2027-01-01"
+    },
+    {
+      "slug": "build-reputation-for-job-referrals-stephen-oommen",
+      "title": "How to Build a Reputation That Gets You Job Referrals | Stephen Oommen | TED",
+      "video_id": "BydWNvvUuqA",
+      "platform": "youtube",
+      "url": "https://youtu.be/BydWNvvUuqA",
+      "duration_min": 17,
+      "creator": "stephen-oommen",
+      "updated": "2027-01-01",
+      "created": "2027-01-01",
+      "section": "relationships",
+      "tags": [
+        "networking",
+        "communication",
+        "career"
+      ],
+      "keywords": [
+        "networking",
+        "communication",
+        "career",
+        "stephen oommen",
+        "Conversation Starters (Networking)",
+        "Five C's of Referability",
+        "Give First (Networking)",
+        "Social Wealth and Mutual Support"
+      ],
+      "summary": "stephen oommen begins with sales teams that respond to poor results by increasing cold calls and emails. He argues that recipients ignore cold outreach because they do not trust strangers, and that increasing volume does not solve this access problem. Technology can help, but it does not replace human relationships.\n\nDrawing on 25 years in partner networks, he identifies five qualities shared by people who receive warm referrals: character, conviction, clarity, competence, and credibility. He says principles scale while tactics do not, because the same script produces different results depending on who uses it.\n\nHe closes with a conversational exercise: ask who the most influential person is that knows the other person well and whom they respect, ask why they respect that person, and then ask for an introduction. Accept either answer; a refusal can reveal which of the five qualities needs work.",
+      "key_insights": [
+        "Ask potential referrers why they personally would introduce you, rather than listing features of your product or company.",
+        "Practice explaining the problems you solve so that a grandmother or a five-year-old would understand.",
+        "Before a meeting, learn the other person's industry, company, and priorities so you respect their time.",
+        "End a conversation by asking who the person respects, why, and whether they would introduce you to learn from and help that person.",
+        "Treat a no as acceptable feedback: a referral transfers the other person's trust."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "conversation-starters-networking",
+          "title": "Conversation Starters (Networking)",
+          "e": "👋"
+        },
+        {
+          "slug": "five-c-referability",
+          "title": "Five C's of Referability"
+        },
+        {
+          "slug": "give-first-networking",
+          "title": "Give First (Networking)",
+          "e": "🤝"
+        },
+        {
+          "slug": "social-wealth-mutual-support",
+          "title": "Social Wealth and Mutual Support"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2027-01-01"
+    },
+    {
+      "slug": "foundational-weekly-fitness-protocol-huberman-essentials",
+      "title": "Essentials: Fitness Toolkit for Improved Physical Health",
+      "video_id": "LGcT228mV1Y",
+      "platform": "youtube",
+      "url": "https://youtu.be/LGcT228mV1Y",
+      "duration_min": 36,
+      "creator": "andrew-huberman",
+      "updated": "2027-01-01",
+      "created": "2027-01-01",
+      "section": "performance",
+      "tags": [
+        "training",
+        "endurance",
+        "strength",
+        "recovery"
+      ],
+      "keywords": [
+        "training",
+        "endurance",
+        "strength",
+        "recovery",
+        "andrew huberman",
+        "Foundational Weekly Fitness Template",
+        "Galpin Weekly Endurance Protocol",
+        "Hypertrophy Rep Ranges and Failure",
+        "Indirect Second Weekly Muscle Stimulus",
+        "Posture Functional Training Longevity"
+      ],
+      "summary": "andrew huberman presents the weekly fitness template he has used for more than three decades. Each day focuses on one aspect of fitness. Sunday is 60 to 75 minutes of continuous zone 2 work, Monday is a leg session, and Tuesday is reserved for heat and cold contrast without endurance or resistance training.\n\nWednesday trains the pushing and pulling muscles of the torso plus the neck. Thursday is about 30 to 35 minutes of sustained cardio well above zone 2, Friday is high-intensity intervals, and Saturday trains arms, calves, and neck. He alternates three to four weeks of heavier training with a month of moderate repetitions. Friday and Saturday also give the legs and torso a second, indirect stimulus.\n\nHe recommends viewing the plan from the top down: fit in long endurance, moderate cardio, intervals, and hard resistance training for each major area, while spacing demanding sessions apart. Every workout ends with three to five minutes of deliberately slow breathing, a tool he credits to andy galpin. Beginners should start with less and build gradually.",
+      "key_insights": [
+        "Build up gradual long sessions toward 180 to 200 minutes of zone 2 cardio per week; add time or speed as fitness improves.",
+        "After about 10 minutes of warm-up, do 50 to 60 minutes of resistance work ending near or at failure.",
+        "Alternate monthly blocks: 3–4 sets of 4–8 reps with 2–4 minutes rest, then 2–3 sets of 8–12 or up to 15 reps.",
+        "Include light to moderate neck training in all directions; avoid relying on neck bridges.",
+        "Separate high-intensity intervals from hard leg training by two or three days.",
+        "Finish each workout with three to five minutes of slow breathing."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "foundational-weekly-fitness-template",
+          "title": "Foundational Weekly Fitness Template"
+        },
+        {
+          "slug": "galpin-weekly-endurance-protocol",
+          "title": "Galpin Weekly Endurance Protocol",
+          "e": "🏃"
+        },
+        {
+          "slug": "hypertrophy-rep-ranges-failure",
+          "title": "Hypertrophy Rep Ranges and Failure",
+          "e": "💪"
+        },
+        {
+          "slug": "indirect-second-weekly-muscle-stimulus",
+          "title": "Indirect Second Weekly Muscle Stimulus"
+        },
+        {
+          "slug": "posture-functional-training-longevity",
+          "title": "Posture Functional Training Longevity",
+          "e": "🧘"
+        }
+      ],
+      "conceptCount": 5,
+      "added": "2027-01-01"
+    },
+    {
+      "slug": "jre-2603-brian-simpson",
+      "title": "Joe Rogan Experience #2603 - Brian Simpson",
+      "video_id": "-hWPySKS5Xk",
+      "platform": "youtube",
+      "url": "https://youtu.be/-hWPySKS5Xk",
+      "duration_min": 188,
+      "creator": "joe-rogan",
+      "updated": "2027-01-01",
+      "created": "2027-01-01",
+      "section": "agents",
+      "tags": [
+        "podcast",
+        "nature",
+        "technology",
+        "culture"
+      ],
+      "keywords": [
+        "podcast",
+        "nature",
+        "technology",
+        "culture",
+        "joe rogan",
+        "Agent Security & Permissions"
+      ],
+      "summary": "joe rogan talks with comedian brian simpson in a wide-ranging, mostly humorous conversation. They open with secrecy around advanced technology, China and foreign influence, and phones, then discuss psychedelics.\n\nMuch of the episode concerns animals and nature: jaguars and captive big cats, mountain lions near homes, dinosaurs, animal intelligence and camouflage, deep-sea creatures, elephants, the Great Lakes, invasive pythons in Florida, and wildlife management. Other digressions cover political power, fraudulent martial arts and research, food, and speculation about Mars.\n\nThe conversation also touches on privacy through a report about a lawsuit involving a smart knee implant that collected movement data. They end by discussing life in extreme cold, mixed reactions to suspicious sports betting, and prediction markets. Many claims are anecdotal readings or casual recollections.",
+      "key_insights": [
+        "Respect wild animals and avoid approaching them; the conversation describes people getting too close to dangerous wildlife.",
+        "Connected medical devices raise questions about informed consent when they collect and transmit patient data.",
+        "Florida's invasive pythons illustrate how difficult eradication can be once a species is established.",
+        "Unusual betting patterns can attract scrutiny, but ordinary explanations such as different odds markets should also be considered."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-security-permissions",
+          "title": "Agent Security & Permissions",
+          "e": "🔒"
+        }
+      ],
+      "conceptCount": 1,
+      "added": "2027-01-01"
+    },
+    {
+      "slug": "rio-ferdinand-lessons-adaptation-consistency-simon-squibb",
+      "title": "Success Is Hard Until You Learn These 8 Lessons (ft. Rio Ferdinand)",
+      "video_id": "ZojOHYYjVC0",
+      "platform": "youtube",
+      "url": "https://youtu.be/ZojOHYYjVC0",
+      "duration_min": 20,
+      "creator": "simon-squibb",
+      "updated": "2027-01-01",
+      "created": "2027-01-01",
+      "section": "human",
+      "tags": [
+        "habits",
+        "career",
+        "discipline",
+        "leadership"
+      ],
+      "keywords": [
+        "habits",
+        "career",
+        "discipline",
+        "leadership",
+        "simon squibb",
+        "Constructive Criticism (Outside Bubble)",
+        "Habit Automaticity",
+        "Preparing for the Next Career Before Transition",
+        "Tallest Tree Entrepreneur Culture"
+      ],
+      "summary": "simon squibb interviews rio ferdinand about the lessons behind his football career and his transition into business. Ferdinand's parents encouraged him to choose his own identity and try many activities, including athletics, drama, and ballet. His father later told him to focus, and he committed to football.\n\nWhen a coach moved him from attack to defense, Ferdinand initially objected but accepted the change because his real goal was to become a footballer. He learned from his father to examine himself first after a failure and to do unpleasant work that leads somewhere. At Manchester United he saw a higher standard of daily consistency across nutrition, sleep, and training.\n\nFerdinand describes using his eight-month ban to study teams and improve his game, and leading with the belief that the club is bigger than any player. He started a magazine at 28 to prepare for life after football. Squibb adds that organizations should adapt their culture as they grow and allow some time for exploration.",
+      "key_insights": [
+        "Explore widely before committing, then focus to avoid burnout.",
+        "Separate the destination from the imagined route, and accept a different role if it still leads to the goal.",
+        "After a setback, look first at your own responsibility and use the waiting period to prepare.",
+        "Apply consistent standards to ordinary training days, not only to important events.",
+        "Start building a possible next career before the current one ends."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "constructive-criticism-outside-bubble",
+          "title": "Constructive Criticism (Outside Bubble)",
+          "e": "🧪"
+        },
+        {
+          "slug": "habit-automaticity",
+          "title": "Habit Automaticity",
+          "e": "🪥"
+        },
+        {
+          "slug": "prepare-next-career-before-transition",
+          "title": "Preparing for the Next Career Before Transition"
+        },
+        {
+          "slug": "tallest-tree-entrepreneur-culture",
+          "title": "Tallest Tree Entrepreneur Culture",
+          "e": "🪓"
+        }
+      ],
+      "conceptCount": 4,
+      "added": "2027-01-01"
+    },
+    {
+      "slug": "yc-new-rules-skill-file-companies-nate-herk",
+      "title": "Y Combinator CEO Explains: The New Rules of Building a Company",
+      "video_id": "7act2C9Vwm0",
+      "platform": "youtube",
+      "url": "https://youtu.be/7act2C9Vwm0",
+      "duration_min": 12,
+      "creator": "nate-herk",
+      "updated": "2027-01-01",
+      "created": "2027-01-01",
+      "section": "agents",
+      "tags": [
+        "agents",
+        "automation",
+        "claude-code",
+        "business"
+      ],
+      "keywords": [
+        "agents",
+        "automation",
+        "claude-code",
+        "business",
+        "claude code",
+        "nate herk",
+        "Agent Automation Triggers",
+        "Agent Memory Markdown",
+        "Claude Code Skills",
+        "Domain Expertise AI Pivot",
+        "Early Dip in Agent Automation",
+        "Gradual Agent Skill Training",
+        "Value-Based AI Pricing"
+      ],
+      "summary": "nate herk breaks down garry tan's argument that small companies can scale by writing jobs down as Markdown skill files for AI models. Tan says many people use the same models, so the advantage comes from how they organize the work and from domain knowledge that the model lacks.\n\nHerk recommends having AI interview you about your work to find recurring results that businesses would pay for. Choose a result whose quality you can judge immediately and charge for the result. To automate a task, start with the weekly task you dislike most, perform it with the agent, correct it, and save those corrections as a skill. Give the agent background context through a small folder of notes.\n\nAfter a skill succeeds several times in a row, put it on a schedule. Keep human interaction where it is itself the value customers receive. Tan says the first week is clumsy and many people quit in the second week, before the system becomes useful around week four.",
+      "key_insights": [
+        "Ask an AI to interview you about your work and propose three monthly results a business would pay for, naming likely buyers.",
+        "Choose work where you can instantly tell good from bad, and charge for the finished result.",
+        "Show the agent one good and one bad example, and explain specific corrections.",
+        "Read the saved skill as a new intern: every question you would need to ask is a missing rule.",
+        "Keep one context page per customer with their priorities, your promises, and recent conversations.",
+        "Before closing a chat, have the agent update its skill with all corrections from that session.",
+        "Do not automate work whose value depends on personal interaction."
+      ],
+      "has_insights": true,
+      "concepts": [
+        {
+          "slug": "agent-automation-triggers",
+          "title": "Agent Automation Triggers"
+        },
+        {
+          "slug": "agent-memory-markdown",
+          "title": "Agent Memory Markdown",
+          "e": "📝"
+        },
+        {
+          "slug": "claude-code-skills",
+          "title": "Claude Code Skills",
+          "e": "📋"
+        },
+        {
+          "slug": "domain-expertise-ai-pivot",
+          "title": "Domain Expertise AI Pivot",
+          "e": "🏨"
+        },
+        {
+          "slug": "early-agent-automation-dip",
+          "title": "Early Dip in Agent Automation"
+        },
+        {
+          "slug": "gradual-agent-skill-training",
+          "title": "Gradual Agent Skill Training"
+        },
+        {
+          "slug": "value-based-ai-pricing",
+          "title": "Value-Based AI Pricing",
+          "e": "💎"
+        }
+      ],
+      "conceptCount": 7,
+      "added": "2027-01-01"
     }
   ]
 }

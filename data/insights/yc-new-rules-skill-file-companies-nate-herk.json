@@ -1,0 +1,75 @@
+{
+  "slug": "yc-new-rules-skill-file-companies-nate-herk",
+  "sections": [
+    {
+      "title": "Finding the work to automate",
+      "items": [
+        {
+          "e": "📄",
+          "q": "What does Garry Tan mean when he calls a text file an employee?",
+          "a": "A Markdown file describes **how to do one job**, such as extracting commitments and flagging contradictions. An AI model reads it and performs that job repeatedly."
+        },
+        {
+          "e": "🧠",
+          "q": "Where does leverage come from if everyone has the same models?",
+          "a": "It comes from **how you wire the work** and from **domain experience** the model does not have."
+        },
+        {
+          "e": "💡",
+          "q": "How can you find a service to sell with AI?",
+          "a": "Ask AI to interview you and suggest **three results a business would pay for monthly**. Pick one where you can **judge quality instantly**."
+        },
+        {
+          "e": "💰",
+          "q": "Why charge for the finished result?",
+          "a": "If you charge by the hour, **working faster reduces your pay**. Pricing the result lets you charge for **the value delivered**."
+        }
+      ]
+    },
+    {
+      "title": "Teaching the agent",
+      "items": [
+        {
+          "e": "🚲",
+          "q": "Which task should become your first skill?",
+          "a": "Start with **the weekly task you hate most**. Expect the first attempt to be bad and improve it through **quick, specific corrections**."
+        },
+        {
+          "e": "📝",
+          "q": "How do you turn a good output into a skill?",
+          "a": "Ask the agent to save the process and **keep asking questions** until it knows what good and bad look like and **what to do when information is missing**."
+        },
+        {
+          "e": "🧑‍💼",
+          "q": "How can you tell whether a skill is clear enough?",
+          "a": "Read it as **a smart intern on their first day**. Wherever that person would have to ask a question, **a rule is missing**."
+        },
+        {
+          "e": "🗂️",
+          "q": "Why can a well-written skill still produce wrong work?",
+          "a": "The agent may lack **context about the customer**, such as an earlier complaint or promised discount. Start with **one page per customer** and keep it updated."
+        }
+      ]
+    },
+    {
+      "title": "Letting go",
+      "items": [
+        {
+          "e": "🔧",
+          "q": "How do you avoid repeating the same corrections?",
+          "a": "At the end of a chat, ask the agent to **update its file with every correction** so you never need to repeat them."
+        },
+        {
+          "e": "⏰",
+          "q": "When is a skill ready to run on a schedule?",
+          "a": "Schedule it after it has **done the job correctly several times in a row**. Keep human roles where **personal interaction is the value**."
+        },
+        {
+          "e": "🌱",
+          "q": "Why do people quit building agent workflows early?",
+          "a": "The first week takes more time fixing errors than it saves, and many people **quit in week two**. Tan says the system starts paying off around **week four**."
+        }
+      ]
+    }
+  ]
+}

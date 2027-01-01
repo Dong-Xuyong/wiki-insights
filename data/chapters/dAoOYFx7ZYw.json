@@ -1,0 +1,50 @@
+{
+ "video_id": "dAoOYFx7ZYw",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 36,
+   "title": "The line between engineers and everyone else is dissolving"
+  },
+  {
+   "start_seconds": 112,
+   "title": "The classic tool-calling agent"
+  },
+  {
+   "start_seconds": 183,
+   "title": "What is code mode?"
+  },
+  {
+   "start_seconds": 277,
+   "title": "Why code mode works"
+  },
+  {
+   "start_seconds": 371,
+   "title": "How Phoenix uses code mode"
+  },
+  {
+   "start_seconds": 499,
+   "title": "The hidden costs of code mode"
+  },
+  {
+   "start_seconds": 642,
+   "title": "Open problems"
+  },
+  {
+   "start_seconds": 704,
+   "title": "Evaluating code mode with Harbor"
+  },
+  {
+   "start_seconds": 775,
+   "title": "Results: 43% fewer tokens, 31% lower cost"
+  },
+  {
+   "start_seconds": 839,
+   "title": "Takeaways"
+  }
+ ]
+}

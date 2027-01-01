@@ -1,0 +1,60 @@
+{
+  "slug": "anthropic-claude-desktop-data-collection-primetime",
+  "sections": [
+    {
+      "title": "What happened",
+      "items": [
+        {
+          "e": "🖥️",
+          "q": "What data was Claude desktop reported to collect?",
+          "a": "Reports listed device identifiers, hardware details, **local network information**, usernames, working directories, and **repository URLs**, among 128 items."
+        },
+        {
+          "e": "🧪",
+          "q": "How did Anthropic explain the data collection?",
+          "a": "It called it a **fraud-prevention test** on fewer than 10 percent of consumer accounts to detect bulk fake accounts and resale. It said it **did not read chats or documents** and was deleting the data."
+        },
+        {
+          "e": "📢",
+          "q": "What earlier controversy preceded this incident?",
+          "a": "Anthropic announced broader **restrictions on certain research**, which prompted some users to publicly say they were leaving Claude, before new model releases drew attention back."
+        }
+      ]
+    },
+    {
+      "title": "The commentary",
+      "items": [
+        {
+          "e": "🤔",
+          "q": "Why did the host dislike Anthropic's wording?",
+          "a": "Anthropic said the change caused **confusion about what data was collected**. The host argues users were **upset about the collection itself**."
+        },
+        {
+          "e": "🗑️",
+          "q": "What doubt did the host raise about deleting the data?",
+          "a": "He notes that a company could **process data and retain learnings** before deleting the original records."
+        },
+        {
+          "e": "🔍",
+          "q": "What explanation does the host suspect for the broad collection?",
+          "a": "He speculates that **AI-assisted changes were not reviewed carefully** and that a vague changelog hid the scope. He presents this as **his own suspicion**."
+        },
+        {
+          "e": "⚖️",
+          "q": "Which broader views of Anthropic does the host criticize?",
+          "a": "He criticizes public comments about **AI autonomy and AI moral status**, describing the company as surrounded by people who agree with each other."
+        }
+      ]
+    },
+    {
+      "title": "What users can do",
+      "items": [
+        {
+          "e": "🔄",
+          "q": "What is the host's practical conclusion?",
+          "a": "Users can reduce dependence on one provider by trying **alternative hosted models** and improving **local models**. He adds that the main goal is to become **useful and skilled with these tools**."
+        }
+      ]
+    }
+  ]
+}

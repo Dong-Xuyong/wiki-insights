@@ -1,0 +1,54 @@
+{
+ "video_id": "aVbRSIQO2dE",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 70,
+   "title": "Kaggle: from grading humans to grading models"
+  },
+  {
+   "start_seconds": 172,
+   "title": "Why benchmarks are broken"
+  },
+  {
+   "start_seconds": 325,
+   "title": "What reproducing 65 benchmarks revealed"
+  },
+  {
+   "start_seconds": 500,
+   "title": "How Google DeepMind and Kaggle are fixing it"
+  },
+  {
+   "start_seconds": 620,
+   "title": "Why your company should build a benchmark"
+  },
+  {
+   "start_seconds": 704,
+   "title": "LinqAlpha and MandateBench"
+  },
+  {
+   "start_seconds": 752,
+   "title": "Where existing finance benchmarks fall short"
+  },
+  {
+   "start_seconds": 811,
+   "title": "A real analyst task, start to finish"
+  },
+  {
+   "start_seconds": 933,
+   "title": "Grading the reasoning, not just the answer"
+  },
+  {
+   "start_seconds": 1001,
+   "title": "Early results"
+  },
+  {
+   "start_seconds": 1038,
+   "title": "What's next and how to get involved"
+  }
+ ]
+}

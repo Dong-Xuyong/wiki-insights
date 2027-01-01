@@ -1,0 +1,75 @@
+{
+  "slug": "jre-2603-brian-simpson",
+  "sections": [
+    {
+      "title": "Animals and nature",
+      "items": [
+        {
+          "e": "🐆",
+          "q": "What do Rogan and Simpson discuss about big cats?",
+          "a": "They talk about **jaguars and their decline**, privately kept exotic predators, and how to live near **mountain lions**."
+        },
+        {
+          "e": "🚫",
+          "q": "What warning do they repeat about wild animals?",
+          "a": "They discuss videos of people who **approach wildlife as if it were harmless**, despite warnings to keep their distance."
+        },
+        {
+          "e": "🌊",
+          "q": "Which ocean animals caught their attention?",
+          "a": "They discuss **giant squid and sperm whales**, including evidence of squid found in whale stomachs, and predators such as killer whales."
+        },
+        {
+          "e": "🐍",
+          "q": "Why do they discuss Florida's pythons?",
+          "a": "They describe **invasive pythons** as ecologically severe and very difficult to eradicate, and discuss incentives for removing them."
+        },
+        {
+          "e": "🏞️",
+          "q": "What interested them about the Great Lakes?",
+          "a": "They remark on the lakes' **ocean-like size**, the number of shipwrecks, and how **glaciers shaped** the region."
+        }
+      ]
+    },
+    {
+      "title": "Technology and society",
+      "items": [
+        {
+          "e": "📱",
+          "q": "Why do they discuss phones from other countries?",
+          "a": "They compare Chinese technology and phones with what is available in the United States and complain about **personalized advertising** that still misunderstands them."
+        },
+        {
+          "e": "🦵",
+          "q": "What privacy issue arose with a smart knee implant?",
+          "a": "They read about a lawsuit alleging that a patient **did not give informed consent** to an implant that recorded and transmitted **movement information**."
+        },
+        {
+          "e": "🔬",
+          "q": "How do they approach claims of fraud in martial arts and science?",
+          "a": "They are skeptical of extraordinary claims without evidence. When discussing research, one speaker notes that **most scientific research is legitimate**, while incentives can still encourage misconduct."
+        }
+      ]
+    },
+    {
+      "title": "Health, environment, and betting",
+      "items": [
+        {
+          "e": "🍚",
+          "q": "What food topic do they look up during the conversation?",
+          "a": "They look up **resistant starch**, which forms when certain cooked starches cool and is associated with **a smaller rise in blood sugar**."
+        },
+        {
+          "e": "❄️",
+          "q": "What impression did Rogan have of living in very cold places?",
+          "a": "He admires the **self-reliance of people in Alaska** and discusses the dangers of extreme cold and winter conditions."
+        },
+        {
+          "e": "🎲",
+          "q": "Why do they discuss suspicious fight betting?",
+          "a": "They talk about **unusual betting movements** and the temptation of low-paid fighters to accept bribes, while noting that **different bets have different odds**."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+ "video_id": "ImnZ7s68jw8",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro: what does an AI engineer do?"
+  },
+  {
+   "start_seconds": 38,
+   "title": "Karpathy's funnel: who's running thousands of agents"
+  },
+  {
+   "start_seconds": 105,
+   "title": "Rising abstraction, from code to agent factories"
+  },
+  {
+   "start_seconds": 143,
+   "title": "Then vs now: build the loop, not the feature"
+  },
+  {
+   "start_seconds": 211,
+   "title": "Signal: an always-on agent for your traces"
+  },
+  {
+   "start_seconds": 285,
+   "title": "Agents are now the main consumers of telemetry"
+  },
+  {
+   "start_seconds": 319,
+   "title": "What triggers an always-on agent"
+  },
+  {
+   "start_seconds": 361,
+   "title": "Inside a run: context, sandbox, proxy"
+  },
+  {
+   "start_seconds": 431,
+   "title": "What persists and what gets torn down"
+  },
+  {
+   "start_seconds": 493,
+   "title": "Designing durable agents"
+  },
+  {
+   "start_seconds": 554,
+   "title": "Model and harness agnostic"
+  },
+  {
+   "start_seconds": 621,
+   "title": "Writing evals, and evaluating the evaluators"
+  },
+  {
+   "start_seconds": 768,
+   "title": "Trace everything, including your coding agents"
+  },
+  {
+   "start_seconds": 857,
+   "title": "Closing the gap between labs and businesses"
+  }
+ ]
+}
