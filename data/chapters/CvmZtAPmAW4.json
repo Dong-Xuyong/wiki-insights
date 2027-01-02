@@ -1,0 +1,38 @@
+{
+ "video_id": "CvmZtAPmAW4",
+ "chapters_source": "youtube",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Intro"
+  },
+  {
+   "start_seconds": 91,
+   "title": "Bumble's AI photo feedback feature"
+  },
+  {
+   "start_seconds": 158,
+   "title": "1. Users ask for it, then ignore it"
+  },
+  {
+   "start_seconds": 319,
+   "title": "2. The average win hides the tail"
+  },
+  {
+   "start_seconds": 474,
+   "title": "3. Green dashboard, red bill"
+  },
+  {
+   "start_seconds": 637,
+   "title": "4. The win came from the model"
+  },
+  {
+   "start_seconds": 709,
+   "title": "5. There may be no global rollout"
+  },
+  {
+   "start_seconds": 834,
+   "title": "Five questions to ask"
+  }
+ ]
+}

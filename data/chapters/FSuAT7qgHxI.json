@@ -1,0 +1,30 @@
+{
+ "video_id": "FSuAT7qgHxI",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "Recap of the Anthropic controversy"
+  },
+  {
+   "start_seconds": 125,
+   "title": "Reports of data sent to Sift"
+  },
+  {
+   "start_seconds": 311,
+   "title": "Device fingerprinting in Claude desktop"
+  },
+  {
+   "start_seconds": 435,
+   "title": "Creative refusals and copyright restrictions"
+  },
+  {
+   "start_seconds": 560,
+   "title": "Unrequested removal of project features"
+  },
+  {
+   "start_seconds": 621,
+   "title": "Filtering jokes about Anthropic"
+  }
+ ]
+}

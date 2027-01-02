@@ -1,0 +1,30 @@
+{
+ "video_id": "Ka0p5tUUmgg",
+ "chapters_source": "generated",
+ "chapters": [
+  {
+   "start_seconds": 0,
+   "title": "OpenAI announces new mathematical results"
+  },
+  {
+   "start_seconds": 63,
+   "title": "Sponsor message"
+  },
+  {
+   "start_seconds": 125,
+   "title": "Understanding three-SAT problems"
+  },
+  {
+   "start_seconds": 310,
+   "title": "The new sub-exponential algorithm"
+  },
+  {
+   "start_seconds": 433,
+   "title": "Explaining P, NP, and NP-complete"
+  },
+  {
+   "start_seconds": 590,
+   "title": "Implications for encryption and science"
+  }
+ ]
+}
